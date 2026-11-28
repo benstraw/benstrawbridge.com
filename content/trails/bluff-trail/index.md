@@ -23,6 +23,12 @@ keywords = ["Bluff Trail", "Bluff Trail Playa del Rey", "One Westbluff trail", "
   lat = 33.96499
   lon = -118.43175
 
+[[markers]]
+  name = "Neighborhood entrance (South Ocean Bluff Dr)"
+  kind = "access"
+  lat = 33.96464
+  lon = -118.42851
+
 [geo]
   lat = 33.9658
   lon = -118.4291
