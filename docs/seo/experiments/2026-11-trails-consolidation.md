@@ -147,8 +147,8 @@ Run on the same cohorts, windows and queries, and add the results below.
    the control pages, then re-run the rank sample.
 
 The merge date is the PostHog deploy annotation (see
-[posthog-deploy-tracking](../../runbooks/posthog-deploy-tracking.md)). Rollback
-threshold: set before merge, in the PR.
+[posthog-deploy-tracking](../../runbooks/posthog-deploy-tracking.md)). The
+rollback threshold is under Expectations above.
 
 ## Results
 
