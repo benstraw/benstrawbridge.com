@@ -30,7 +30,12 @@ The Bluff Trail is the short path along the bluff just west of LMU, beside the O
 **Route:** Out and back, about 0.9 miles each way (1.8 round trip)
 **Difficulty:** Easy, with only about 30 feet of elevation change
 **Dog-friendly:** Yes
+**Start:** Most people start at the end closer to Lincoln Boulevard, but either end works
 **Parking:** Street parking on West Bluff Trail, or the Sports Park lot in Playa Vista. The [parking section of the Playa Vista Parks Walking Tour](/trails/pv-tour/#where-to-park-for-bluff-creek-trail) covers the Sports Park in detail.
+
+## Ways to Walk It
+
+This trail is flexible. Start at either end and walk out and back, or start in the middle and do a short wiggle in each direction. You can also loop through the neighborhood streets for a small circuit, and since the middle of the trail is open to both sides, that circuit can become a figure 8.
 
 ## What You'll See
 
