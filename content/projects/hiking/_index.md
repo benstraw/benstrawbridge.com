@@ -1,6 +1,7 @@
 +++
 title = 'Hiking'
 date = 2024-03-13T11:21:29-07:00
+description = "The old hiking section. The trail guides now live under Trails, with maps, parking, and stop-by-stop walks starting in Westchester and Playa Vista."
 cardImage = "ben-rhys-bishop-peak.jpg"
 cardImageAlt = "Ben and Rhys at the top of Bishop Peak"
 cardImagePosition = "center"
