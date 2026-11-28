@@ -13,7 +13,6 @@ tags = [
   "easy",
   "short-under-2mi",
   "nature",
-  "paved",
   "dog-friendly"
 ]
 keywords = ["Del Rey Lagoon", "Del Rey Lagoon Park", "Del Rey Lagoon loop", "Playa del Rey park", "dog-friendly park Playa del Rey"]
@@ -35,6 +34,7 @@ Del Rey Lagoon is a 14-acre park in the beach neighborhood of Playa del Rey. It 
 
 **Route:** Loop, about 0.9 miles by the recorded track
 **Difficulty:** Easy, with almost no elevation change
+**Surface:** A mix of dirt, sand, hardpack, and pavement
 **Dog-friendly:** Yes
 **Address:** 6660 Esplanade Place, Playa del Rey, CA 90293
 **Parking:** There is a parking lot at the park.
