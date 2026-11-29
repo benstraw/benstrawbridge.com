@@ -131,7 +131,7 @@ A Worker deploy replaces the whole file list: a file left out is deleted. So:
   files whose fingerprint already matches), so an evicted Actions cache costs a
   ~130 MB download, not a full re-render.
 - `.github/actions/og-remote-cards/action.yml` does restore → pull → generate →
-  save cache → deploy, and skips the deploy when no card changed. Both
+  save cache → deploy, and compares desired filenames and fingerprints with the live manifest before skipping a deploy. Both
   `sync-spotify-data.yml` (before the data push, `continue-on-error`, a failure
   becomes a workflow warning) and `og-cards.yml` (template, adaptor, data or
   generator pushes to `main`, plus `workflow_dispatch` with `force`) use it,

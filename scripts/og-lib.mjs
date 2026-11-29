@@ -50,6 +50,13 @@ export function matchesFilters(card, opts) {
 
 // The card Worker deploy replaces every file, so a deploy from an incomplete
 // .og-remote/ would delete live cards. Returns why a deploy is unsafe, or null.
+export function remoteCardsChanged(desired, live) {
+  return Object.entries(desired).some(([canonical, entry]) => {
+    const published = live?.[canonical];
+    return !published || published.output !== entry.output || published.fingerprint !== entry.fingerprint;
+  });
+}
+
 export function remoteDeployProblem(localCards, liveCards, existingOutputs) {
   const missingFiles = Object.entries(localCards)
     .filter(([, entry]) => !existingOutputs.has(entry.output))

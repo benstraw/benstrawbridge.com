@@ -14,6 +14,7 @@ import {
   outputRelative,
   parseOgArgs,
   remoteDeployProblem,
+  remoteCardsChanged,
   selectMetadataImage,
   selectSourcePriority,
 } from './og-lib.mjs';
@@ -154,4 +155,12 @@ test('JPEG reader returns dimensions and rejects other files', () => {
   ]);
   assert.deepEqual(jpegDimensions(jpeg), { width: WIDTH, height: HEIGHT });
   assert.throws(() => jpegDimensions(Buffer.from('nope')), /not a JPEG/);
+});
+
+test('deploy compares desired cards to the live Worker even on a cache retry', () => {
+  const desired = { '/song/': { output: 'song.jpg', fingerprint: 'abc' } };
+  assert.equal(remoteCardsChanged(desired, {}), true);
+  assert.equal(remoteCardsChanged(desired, { '/song/': { output: 'old.jpg', fingerprint: 'abc' } }), true);
+  assert.equal(remoteCardsChanged(desired, { '/song/': { output: 'song.jpg', fingerprint: 'old' } }), true);
+  assert.equal(remoteCardsChanged(desired, desired), false);
 });

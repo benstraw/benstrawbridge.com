@@ -135,6 +135,7 @@ async function statusFor(cards, manifest) {
   for (const card of cards) {
     const entry = manifest.cards[card.canonical];
     if (!entry) problems.push({ card, reason: 'missing manifest entry' });
+    else if (entry.output !== card.outputRel) problems.push({ card, reason: 'renamed output' });
     else if (entry.fingerprint !== card.fingerprint) problems.push({ card, reason: 'stale render fingerprint' });
     else {
       const invalid = await validateOutput(card);

@@ -65,23 +65,14 @@ runs:
       run: npm run og:remote:pull
 
     - name: Generate stale cards
-      id: generate
       shell: bash
       working-directory: ${{ inputs.working-directory }}
       env:
         FORCE: ${{ inputs.force }}
       run: |
-        before="$(sha256sum .og-remote/manifest.json | cut -d' ' -f1)"
         args=(--remote)
         if [ "$FORCE" = "true" ]; then args+=(--force); fi
         npm run og:generate -- "${args[@]}"
-        after="$(sha256sum .og-remote/manifest.json | cut -d' ' -f1)"
-        if [ "$before" = "$after" ] && [ "$FORCE" != "true" ]; then
-          echo "changed=false" >> "$GITHUB_OUTPUT"
-          echo "No card changed; skipping the deploy."
-        else
-          echo "changed=true" >> "$GITHUB_OUTPUT"
-        fi
 
     - name: Save .og-remote cache
       if: ${{ !cancelled() && steps.cache.outputs.cache-matched-key != format('og-remote-{0}', github.run_id) }}
@@ -91,10 +82,13 @@ runs:
         key: og-remote-${{ github.run_id }}
 
     - name: Deploy the card Worker
-      if: ${{ steps.generate.outputs.changed == 'true' }}
       shell: bash
       working-directory: ${{ inputs.working-directory }}
       env:
         CLOUDFLARE_API_TOKEN: ${{ inputs.cloudflare-api-token }}
         CLOUDFLARE_ACCOUNT_ID: ${{ inputs.cloudflare-account-id }}
-      run: npm run og:remote:deploy
+        FORCE: ${{ inputs.force }}
+      run: |
+        args=()
+        if [ "$FORCE" != "true" ]; then args+=(--if-changed); fi
+        npm run og:remote:deploy -- "${args[@]}"

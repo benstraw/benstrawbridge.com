@@ -11,12 +11,10 @@
   {{- $host = strings.TrimSuffix "/" $host -}}
   {{- $cards := partialCached "og-card/remote-manifest.html" $host $host -}}
   {{- with index $cards . -}}
-    {{- /* .output is the decoded path (musical-genres/kayōkyoku.jpg);
-           GetRemote percent-encodes it for the request, and resources.Copy
-           publishes it under that name, which the encoded og:image URL
-           resolves to. */ -}}
-    {{- $output := .output -}}
-    {{- $url := printf "%s/%s?v=%s" $host $output .fingerprint -}}
+    {{- /* Old manifests used literal %-encoded filenames. Fetch the actual
+           Worker key, but always publish the decoded canonical filename. */ -}}
+    {{- $output := printf "%s.jpg" (urls.PathUnescape (strings.Trim $ "/" )) -}}
+    {{- $url := printf "%s/%s?v=%s" $host (replace .output "%" "%25") .fingerprint -}}
     {{- with try (resources.GetRemote $url) -}}
       {{- with .Err -}}
         {{- warnf "og-remote: can't fetch %s (%s); using the fallback image" $url . -}}

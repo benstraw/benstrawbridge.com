@@ -13,7 +13,7 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { HEIGHT, WIDTH, jpegDimensions, remoteDeployProblem } from './og-lib.mjs';
+import { HEIGHT, WIDTH, jpegDimensions, remoteCardsChanged, remoteDeployProblem } from './og-lib.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const REMOTE_DIR = path.join(ROOT, '.og-remote');
@@ -100,6 +100,11 @@ async function deploy(extraArgs) {
   catch (error) { throw new Error(`can't read the live manifest to check the deploy is safe: ${error.message}`); }
   const problem = remoteDeployProblem(local.cards, live?.cards, await existingOutputs(local));
   if (problem) throw new Error(`refusing to deploy: ${problem}`);
+  if (extraArgs.includes('--if-changed') && !remoteCardsChanged(local.cards, live?.cards)) {
+    console.log('✓ the live Worker already serves the desired cards');
+    return;
+  }
+  extraArgs = extraArgs.filter(arg => arg !== '--if-changed');
   await fs.copyFile(path.join(ROOT, 'og-worker', '_headers'), path.join(REMOTE_DIR, '_headers'));
   console.log(`› deploying ${Object.keys(local.cards).length} card(s) (live: ${live ? Object.keys(live.cards).length : 'none'})`);
   execFileSync('npx', ['wrangler', 'deploy', '--config', path.join('og-worker', 'wrangler.jsonc'), ...extraArgs], { cwd: ROOT, stdio: 'inherit' });
