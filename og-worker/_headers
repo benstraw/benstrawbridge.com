@@ -1,0 +1,5 @@
+# Copied into .og-remote/ by scripts/og-remote.mjs before each deploy.
+/*
+  X-Robots-Tag: noindex
+/manifest.json
+  Cache-Control: no-cache

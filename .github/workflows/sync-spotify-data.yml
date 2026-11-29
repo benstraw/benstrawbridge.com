@@ -8,9 +8,15 @@ on:
     - cron: "0 6 * * 1"
   workflow_dispatch:
 
+# Shared with og-cards.yml: two card Worker deploys must never overlap.
+concurrency:
+  group: og-remote-cards
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     permissions:
       contents: write
 
@@ -19,6 +25,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           path: website
+          submodules: recursive
 
       - name: Checkout obsidian-music-garden
         uses: actions/checkout@v4
@@ -36,6 +43,20 @@ jobs:
         run: |
           bash website/scripts/sync-spotify-data.sh ${{ github.workspace }}/obsidian-music-garden
 
+      # Render and deploy the listening and genre OG cards for the new data
+      # BEFORE the push, so the site build the push triggers finds them on the
+      # card Worker. Never blocks the data push: a failure here costs a week of
+      # fresh cards, not a week of listening data.
+      - name: Generate and deploy OG cards
+        id: cards
+        continue-on-error: true
+        timeout-minutes: 40
+        uses: ./website/.github/actions/og-remote-cards
+        with:
+          working-directory: website
+          cloudflare-api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          cloudflare-account-id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
       # data/spotify/ includes genre_history.json, which the aggregator appends
       # to on every run so published /musical-genres/ pages never drop out.
       - name: Commit and push
@@ -48,5 +69,12 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m "spotify: sync play data $(date -u +%Y-%m-%d)"
+            # The card steps take a few minutes; main may have moved meanwhile.
+            git pull --rebase
             git push
           fi
+
+      - name: Warn if the OG cards failed
+        if: ${{ steps.cards.outcome == 'failure' }}
+        run: |
+          echo "::warning title=OG cards not deployed::The listening and genre OG cards failed to generate or deploy; the data was pushed anyway. Re-run with the OG cards workflow (workflow_dispatch) once fixed. See docs/seo/og-cards.md#remote-cards."

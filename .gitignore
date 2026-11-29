@@ -58,3 +58,6 @@ themes/benstraw/assets/fontawesome/js/v4-shims.min.js
 
 # scripts/aws-teardown.sh inventory snapshots
 /aws-teardown-backup/
+
+# OG cards served by the card Worker (og-worker/), cached in GitHub Actions
+/.og-remote/

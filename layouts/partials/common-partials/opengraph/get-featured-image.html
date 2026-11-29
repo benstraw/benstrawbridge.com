@@ -38,6 +38,12 @@
   {{ end }}
   {{ with resources.Get $generatedPath }}
     {{ $featured = . }}
+  {{ else }}
+    {{/* Listening and genre cards aren't in git: they come from the card
+         Worker (params.og_remote_host), at the same URL. */}}
+    {{ with partialCached "og-card/remote-card.html" $canonical $canonical }}
+      {{ $featured = . }}
+    {{ end }}
   {{ end }}
 {{ end }}
 

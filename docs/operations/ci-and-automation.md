@@ -7,9 +7,20 @@ everything else:
 | Workflow | Trigger | Does | Secrets / vars |
 | --- | --- | --- | --- |
 | `posthog-deploy-annotation.yml` | `check_run` completed: `Workers Builds: benstrawbridge-com`, success, commit on `main` | Creates a deduplicated PostHog deploy annotation; `continue-on-error` so it can never fail a deploy | `POSTHOG_CI_API_KEY` (secret), `POSTHOG_PROJECT_ID`, optional `POSTHOG_HOST` — [runbook](../runbooks/posthog-deploy-tracking.md) |
-| `sync-spotify-data.yml` | Mondays 06:00 UTC; manual | Pulls play data from `benstraw/obsidian-music-garden`, aggregates, commits to `main` | `GARDEN_REPO_TOKEN` — [data/spotify-listening.md](../data/spotify-listening.md) |
+| `sync-spotify-data.yml` | Mondays 06:00 UTC; manual | Pulls play data from `benstraw/obsidian-music-garden`, aggregates, renders and deploys stale listening and genre OG cards (`continue-on-error`, a failure is a warning), commits to `main` | `GARDEN_REPO_TOKEN`, `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` — [data/spotify-listening.md](../data/spotify-listening.md) |
+| `og-cards.yml` | Pushes to `main` touching card templates, listening/genre content, `data/spotify/`, `hugo.toml`, the generator or `og-worker/`; manual with `force` | Renders stale listening and genre OG cards and deploys them to the card Worker | `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` — [seo/og-cards.md](../seo/og-cards.md#remote-cards) |
 | `claude.yml` | `@claude` in an issue, issue comment, PR review or review comment | Runs Claude Code (`anthropics/claude-code-action@v1`) with git-only extra tools | `CLAUDE_CODE_OAUTH_TOKEN` |
 | `claude-code-review.yml` | Manual only (`workflow_dispatch`) | Runs the `code-review` plugin against a PR | `CLAUDE_CODE_OAUTH_TOKEN` |
+
+Both card workflows run `.github/actions/og-remote-cards/action.yml` and share
+the concurrency group `og-remote-cards`, because each card Worker deploy
+replaces its whole file list. GitHub keeps one pending run per group, so a
+third run queued behind two others cancels the older pending one; the next run
+catches up anyway, since it renders whatever is stale. `CLOUDFLARE_API_TOKEN` is
+an account API token (Workers Scripts edit, Account Settings read); never
+commit it or paste it anywhere else. Run `og-cards.yml` with `force` after
+changing a card template in a way the fingerprint can't see (fonts, the
+renderer), or to recover from a bad deploy.
 
 `npm run test:posthog-deploy` statically guards the annotation workflow's
 production filter, pinned action SHA, `continue-on-error`, and dedupe prefix.

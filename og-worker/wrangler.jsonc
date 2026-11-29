@@ -1,0 +1,18 @@
+// The card Worker: a static-assets-only Worker serving the generated OG cards
+// for /listening/ and /musical-genres/ from .og-remote/ (not in git). Only the
+// site build and the card workflows fetch from it; visitors never do.
+// Deploy with `npm run og:remote:deploy`, never a bare `wrangler deploy`: the
+// script refuses a deploy that would delete live cards. See
+// docs/seo/og-cards.md#remote-cards.
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "benstrawbridge-og",
+  "compatibility_date": "2026-11-29",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "../.og-remote",
+    "html_handling": "none",
+    "not_found_handling": "none"
+  }
+}

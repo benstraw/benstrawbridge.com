@@ -22,8 +22,11 @@ const GROUP_LABELS = {
   listening: 'Listening & genres',
   misc: 'Fine print & miscellaneous',
 };
+// Listening and genre cards aren't committed (they're served from the card
+// Worker, docs/seo/og-cards.md#remote-cards), so the committed manifest has
+// none and the galleries leave them out.
 const MAIN_GROUPS = ['posts', 'projects', 'trails', 'recipes', 'links', 'misc'];
-const ALL_GROUPS = [...MAIN_GROUPS.slice(0, -1), 'listening', 'misc'];
+const ALL_GROUPS = MAIN_GROUPS;
 
 function escapeHtml(value) {
   return String(value)
@@ -158,7 +161,6 @@ function genericBlock(items, group) {
 function nav(active) {
   const links = [
     ['main', '/og-tests/', 'Image cards'],
-    ['listening', '/og-tests/listening/', 'Listening'],
     ['generic', '/og-tests/generic/', 'No-image templates'],
   ];
   return `<nav class="nav-links" aria-label="OG test pages">${links.map(([key, href, label]) => `<a href="${href}"${key === active ? ' aria-current="page"' : ''}>${label}</a>`).join('')}</nav>`;
@@ -274,7 +276,6 @@ async function main() {
   ]);
 
   await writeOrCheck('index.html', reviewPage({ listeningOnly: false, images, generics }));
-  await writeOrCheck(path.join('listening', 'index.html'), reviewPage({ listeningOnly: true, images, generics }));
   await writeOrCheck(path.join('generic', 'index.html'), genericPage(generics));
   console.log(`${CHECK ? '✓ checked' : '✓ wrote'} OG test pages (${images.length} image cards, ${generics.length} no-image templates)`);
 }

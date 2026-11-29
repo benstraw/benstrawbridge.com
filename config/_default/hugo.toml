@@ -70,6 +70,10 @@ copyright = '<i class="fa-regular fa-copyright"></i>  2026 benstrawbridge.com'
   # Explicit og_image artwork still wins; setting this false restores the
   # older fallback chain without deleting any cards.
   publish_generated_og_assets = true
+  # Listening and genre cards come from the card Worker, not git
+  # (docs/seo/og-cards.md#remote-cards). Anything that isn't an https:// URL
+  # turns the download off; a failed download falls back, never fails the build.
+  og_remote_host = 'https://benstrawbridge-og.ben-574.workers.dev'
   generated_og_metadata_enabled = true
 logo_firstWord = 'Ben'
   logo_lastWord = 'Strawbridge'

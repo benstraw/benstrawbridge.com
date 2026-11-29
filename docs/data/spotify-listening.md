@@ -17,6 +17,8 @@ data/spotify/genres.json                    copied genre cache, keyed by artist 
                                              data/spotify/weekly/<year>/<YYYY-Www>.json
                                              data/spotify/genre_history.json (append-only)
                                    │
+              og:generate --remote ──▶ card Worker   (listening + genre OG cards,
+                                   │                   never blocks the push)
               commit "spotify: sync play data YYYY-MM-DD" by github-actions[bot], pushed to main
                                    ▼
 Workers Builds deploys ──▶ content adaptors render the pages
@@ -36,6 +38,14 @@ The workflow checks out `benstraw/obsidian-music-garden` with the
 `GARDEN_REPO_TOKEN` secret, runs the sync with Python 3.11, and commits only if
 `data/spotify/` changed. Because it pushes to `main`, every sync is a production
 deploy (and gets a PostHog deploy marker).
+
+Before the push, the same job renders the artist, week and genre OG cards the
+new data made stale and deploys them to the card Worker
+([seo/og-cards.md](../seo/og-cards.md#remote-cards)), so the site build the push
+triggers already has them. Those steps are `continue-on-error`: a failure shows
+as a workflow warning and the data still ships. The cards are not committed.
+After a sync by hand, push and let `og-cards.yml` render them (it runs on
+`data/spotify/**` pushes).
 
 To run it by hand with a local checkout of the garden beside this repo:
 

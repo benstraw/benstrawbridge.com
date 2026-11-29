@@ -20,8 +20,12 @@ import {
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PUBLIC_DIR = path.join(REPO_ROOT, 'public');
-const GENERATED_DIR = path.join(REPO_ROOT, 'assets', 'images', 'og', 'generated');
-const MANIFEST_PATH = path.join(GENERATED_DIR, 'manifest.json');
+const LOCAL_DIR = path.join(REPO_ROOT, 'assets', 'images', 'og', 'generated');
+// --remote cards live outside git and are deployed to the card Worker
+// (og-worker/wrangler.jsonc). Same layout as LOCAL_DIR.
+const REMOTE_DIR = path.join(REPO_ROOT, '.og-remote');
+let GENERATED_DIR = LOCAL_DIR;
+let MANIFEST_PATH = path.join(GENERATED_DIR, 'manifest.json');
 const PREINSTALLED_CHROMIUM = '/opt/pw-browsers/chromium';
 const READY_TIMEOUT_MS = 45_000;
 const MIME = {
@@ -34,7 +38,10 @@ const MIME = {
 
 function build() {
   console.log('› hugo build --cleanDestinationDir --environment development');
-  execFileSync('hugo', ['build', '--cleanDestinationDir', '--environment', 'development'], { cwd: REPO_ROOT, stdio: 'inherit' });
+  // The card HTML doesn't depend on remote cards, so skip downloading them
+  // from the card Worker (get-featured-image.html treats a non-URL host as off).
+  const env = { ...process.env, HUGOxPARAMSxOG_REMOTE_HOST: 'off' };
+  execFileSync('hugo', ['build', '--cleanDestinationDir', '--environment', 'development'], { cwd: REPO_ROOT, stdio: 'inherit', env });
 }
 
 async function walk(dir, name, found = []) {
@@ -62,6 +69,10 @@ async function generatedJpegs(dir = GENERATED_DIR, found = []) {
 async function orphanedAssets(cards) {
   const desired = new Set(cards.map((card) => card.outputRel));
   return (await generatedJpegs()).filter((file) => !desired.has(file));
+}
+
+function scopeHint(opts) {
+  return opts.remote ? ' (--remote covers only the card Worker sections)' : ' (for a listening or genre page, add --remote)';
 }
 
 async function discoverCards(opts) {
@@ -92,9 +103,9 @@ async function discoverCards(opts) {
   if (opts.onlyPaths?.length) {
     const found = new Set(cards.map((card) => card.canonical));
     const missing = opts.onlyPaths.filter((canonical) => !found.has(canonical));
-    if (missing.length) throw new Error(`no eligible card for ${missing.join(', ')}`);
-  } else if (opts.only && cards.length === 0) throw new Error(`no eligible card for ${opts.only}`);
-  if (opts.section && cards.length === 0) throw new Error(`no eligible cards in section ${opts.section}`);
+    if (missing.length) throw new Error(`no eligible card for ${missing.join(', ')}${scopeHint(opts)}`);
+  } else if (opts.only && cards.length === 0) throw new Error(`no eligible card for ${opts.only}${scopeHint(opts)}`);
+  if (opts.section && cards.length === 0) throw new Error(`no eligible cards in section ${opts.section}${scopeHint(opts)}`);
   return cards;
 }
 
@@ -196,7 +207,9 @@ async function writeManifest(manifest) {
 }
 
 async function prune(cards, manifest, targeted) {
-  if (targeted) return [];
+  // Remote cards are never pruned: artist, week and genre pages never go away
+  // (docs/seo/invariants.md), and an orphaned card is harmless.
+  if (targeted || GENERATED_DIR === REMOTE_DIR) return [];
   const desired = new Set(cards.map((card) => card.canonical));
   const removed = [];
   for (const [canonical, entry] of Object.entries(manifest.cards)) {
@@ -233,6 +246,11 @@ async function checkMetadata(cards) {
 
 async function main() {
   const opts = parseOgArgs(process.argv.slice(2));
+  if (opts.remote) {
+    GENERATED_DIR = REMOTE_DIR;
+    MANIFEST_PATH = path.join(GENERATED_DIR, 'manifest.json');
+    console.log(`› remote cards: ${path.relative(REPO_ROOT, GENERATED_DIR)}/`);
+  }
   if (!opts.skipBuild) build();
   const cards = await discoverCards(opts);
   const manifest = await readManifest();
@@ -250,7 +268,9 @@ async function main() {
     const desired = new Set(cards.map((card) => card.canonical));
     const orphans = (opts.only || opts.section) ? [] : Object.keys(manifest.cards).filter((key) => !desired.has(key));
     const assetOrphans = (opts.only || opts.section) ? [] : await orphanedAssets(cards);
-    const metadata = await checkMetadata(cards.filter((card) => !problems.some((p) => p.card.canonical === card.canonical)));
+    // Remote cards reach page metadata only once deployed, so only committed
+    // cards can be checked against the built HTML here.
+    const metadata = opts.remote ? [] : await checkMetadata(cards.filter((card) => !problems.some((p) => p.card.canonical === card.canonical)));
     const total = problems.length + orphans.length + assetOrphans.length + metadata.length;
     for (const problem of problems) console.warn(`⚠ ${problem.card.canonical} — ${problem.reason}`);
     for (const orphan of orphans) console.warn(`⚠ ${orphan} — orphaned generated card`);
@@ -309,6 +329,13 @@ async function main() {
   await writeManifest(manifest);
   console.log(`› wrote ${completed} card(s)`);
   if (failures.length) throw new Error(`${failures.length} card(s) failed; successful cards were retained and the next run will resume`);
+
+  if (opts.remote) {
+    const remaining = await statusFor(cards, manifest);
+    if (remaining.length) throw new Error(`post-generation verification failed (${remaining.length} stale or invalid)`);
+    console.log(`✓ ${cards.length} remote cards current in ${path.relative(REPO_ROOT, GENERATED_DIR)}/; deploy with npm run og:remote:deploy`);
+    return;
+  }
 
   build();
   const rebuilt = await discoverCards(opts);

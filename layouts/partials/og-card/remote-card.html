@@ -1,0 +1,34 @@
+{{- /* The generated card for one page from the card Worker, published at the
+       same URL a committed card would have (/images/og/generated/<path>.jpg).
+       Context: the page's canonical RelPermalink. Called through partialCached,
+       so each card is fetched and copied once per build. Returns "" when the
+       page has no remote card or anything fails; the caller falls through.
+       The ?v=<fingerprint> query means Hugo's file cache can keep a card
+       forever and still picks up a re-rendered one. */ -}}
+{{- $card := "" -}}
+{{- $host := site.Params.og_remote_host | default "" -}}
+{{- if hasPrefix $host "https://" -}}
+  {{- $host = strings.TrimSuffix "/" $host -}}
+  {{- $cards := partialCached "og-card/remote-manifest.html" $host $host -}}
+  {{- with index $cards . -}}
+    {{- $output := .output -}}
+    {{- /* Non-ASCII slugs are stored percent-encoded in the file name itself
+           (musical-genres/kay%C5%8Dkyoku.jpg), so escape the "%" to fetch the
+           literal name. */ -}}
+    {{- $url := printf "%s/%s?v=%s" $host (replace $output "%" "%25") .fingerprint -}}
+    {{- with try (resources.GetRemote $url) -}}
+      {{- with .Err -}}
+        {{- warnf "og-remote: can't fetch %s (%s); using the fallback image" $url . -}}
+      {{- else with .Value -}}
+        {{- if eq .MediaType.SubType "jpeg" -}}
+          {{- $card = resources.Copy (printf "images/og/generated/%s" $output) . -}}
+        {{- else -}}
+          {{- warnf "og-remote: %s is %s, not a JPEG; using the fallback image" $url .MediaType -}}
+        {{- end -}}
+      {{- else -}}
+        {{- warnf "og-remote: %s not found; using the fallback image" $url -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $card -}}

@@ -1,0 +1,26 @@
+{{- /* The card Worker's manifest (docs/seo/og-cards.md#remote-cards), fetched
+       once per build through partialCached. Returns the manifest's "cards" map,
+       or an empty dict when the host is off or unreachable: a failed fetch must
+       never fail the build, so callers fall through to the next image.
+       The query string changes every 10 minutes so Hugo's file cache, which
+       keeps remote resources forever by default, never serves an old manifest
+       to a local build. */ -}}
+{{- $cards := dict -}}
+{{- $host := . -}}
+{{- $url := printf "%s/manifest.json?b=%d" $host (div now.Unix 600) -}}
+{{- with try (resources.GetRemote $url) -}}
+  {{- with .Err -}}
+    {{- warnf "og-remote: can't fetch %s (%s); listening and genre pages use the fallback image" $url . -}}
+  {{- else with .Value -}}
+    {{- with try (transform.Unmarshal .) -}}
+      {{- with .Err -}}
+        {{- warnf "og-remote: %s isn't valid JSON (%s); listening and genre pages use the fallback image" $url . -}}
+      {{- else with .Value -}}
+        {{- with .cards }}{{ $cards = . }}{{ end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- else -}}
+    {{- warnf "og-remote: %s not found; listening and genre pages use the fallback image" $url -}}
+  {{- end -}}
+{{- end -}}
+{{- return $cards -}}
