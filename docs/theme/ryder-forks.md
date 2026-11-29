@@ -11,7 +11,7 @@ diff -u themes/ryder/layouts/_default/list.html layouts/_default/list.html
 | Site override | Forked from | Why |
 | --- | --- | --- |
 | `layouts/partials/utils/taxonomy-string.html` | `themes/ryder/layouts/partials/utils/taxonomy-string.html` | Footer: order by count, cap per group |
-| `layouts/partials/taxonomy-cloud.html` | `themes/ryder/layouts/partials/taxonomy-cloud.html` | Cloud: per-taxonomy count floor, A–Z / Most-used toggle |
+| `layouts/partials/taxonomy-cloud.html` | `themes/ryder/layouts/partials/taxonomy-cloud.html` | Cloud: per-taxonomy count floor, A–Z / Most-used toggle, full-width centred layout |
 | `layouts/partials/card-image.html` | `themes/ryder/layouts/partials/card-category-color.html` | Category card with a lead image |
 | `layouts/_default/list.html` | `themes/ryder/layouts/_default/list.html` | Per-page card type in section lists |
 | `layouts/_default/home.html` | `themes/ryder/layouts/_default/home.html` | Link filtering, injected modules, two theme bugs |
@@ -122,6 +122,18 @@ count) and `order: var(--oc)`, inert while the parent is a block; only
   desc then A–Z with no rank computed.
 - Active state uses `aria-pressed` with Tailwind's `aria-pressed:` variant. Don't
   return a class string from JS — Tailwind never sees it.
+
+On a taxonomy listing the cloud also **breaks out of the page column**. The
+list templates wrap their main column in `max-w-screen-lg` (1024px), which suits
+prose and starves a tag cloud: the chips wrapped into a narrow left-aligned
+block with dead space beside it. The cloud now takes
+`min(100vw - 1.5rem, 80rem)` — wider than the 1008px header image — via
+`left-1/2` + `-translate-x-1/2` against a parent that is itself centred in the
+viewport, and its chips are centred (`text-center` for the A–Z block layout,
+`justify-center` for the count-mode flex row). The 1.5rem off `100vw` is
+scrollbar clearance; drop it and a classic scrollbar turns the breakout into
+horizontal overflow. The `container` class stays on the shortcode embed only —
+on a listing it would re-cap the cloud at the current breakpoint.
 
 Preserve:
 

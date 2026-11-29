@@ -57,9 +57,27 @@
        Active state rides on `aria-pressed` through Tailwind's `aria-pressed:`
        variant rather than a class string returned from the component: Tailwind
        scans templates, so a class assembled in JS is never generated. */ -}}
+{{- /* Width, taxonomy listings only. The page templates wrap their main
+       column in `max-w-screen-lg` (1024px), which is right for prose and wrong
+       for a tag cloud: at 1024px the chips wrap into a narrow left-aligned
+       block with a river of dead space to its right. The cloud breaks out of
+       that column — `left-1/2` plus `-translate-x-1/2` against a parent that is
+       itself centred in the viewport re-centres the child on the viewport — and
+       takes min(viewport, 80rem). The 1.5rem subtracted from 100vw is scrollbar
+       clearance; without it a classic (non-overlay) scrollbar turns the
+       breakout into horizontal overflow.
+
+       Chips are centred rather than left-aligned: `text-center` covers the
+       alphabetical view, where the container is a block box full of
+       inline-block chips, and `justify-center` covers count mode, where the
+       `data-[sort=count]:flex` rules above turn it into a flex row.
+
+       None of this touches the shortcode embed — it all hangs off
+       $isTaxonomyPage — so the in-post cloud keeps the theme's narrow,
+       left-aligned layout. */ -}}
 {{- if $isTaxonomyPage }}
-<div x-data="taxonomyCloudSort">
-  <div x-cloak class="container mb-4 flex items-center gap-2 text-sm">
+<div x-data="taxonomyCloudSort" class="relative left-1/2 -translate-x-1/2 w-[min(100vw-1.5rem,80rem)]">
+  <div x-cloak class="mb-4 flex items-center justify-center gap-2 text-sm">
     <span class="opacity-75">Sort by</span>
     {{- $sortButton := "rounded-full border-2 border-ryder-accent-500 px-3 py-1 font-semibold no-underline focus:outline-none focus:ring-2 focus:ring-ryder-accent-300 aria-pressed:bg-ryder-accent-500 aria-pressed:border-ryder-accent-600 aria-pressed:text-white" }}
     <button type="button" @click="sortAlpha" :aria-pressed="isAlpha" aria-pressed="true"
@@ -68,7 +86,7 @@
             class="{{ $sortButton }}">Most used</button>
   </div>
 {{- end }}
-<div class="container tagcloud{{ if $isTaxonomyPage }} data-[sort=count]:flex data-[sort=count]:flex-wrap data-[sort=count]:items-baseline data-[sort=count]:gap-y-2{{ end }}"
+<div class="tagcloud {{ if $isTaxonomyPage }}w-full text-center data-[sort=count]:flex data-[sort=count]:flex-wrap data-[sort=count]:justify-center data-[sort=count]:items-baseline data-[sort=count]:gap-y-2{{ else }}container{{ end }}"
      {{- if $isTaxonomyPage }} data-sort="alpha" :data-sort="sort"{{ end }}>
 {{- /* .ByCount only to find the displayed range; the render loop below stays
        alphabetical. */ -}}
