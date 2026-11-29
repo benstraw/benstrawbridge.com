@@ -1,0 +1,68 @@
+/* Reading panel (2026-11). Article text sits on a contained "page": a
+   square-cornered sheet with a brand-blue rule across the top, on a gray
+   page color, and its text blocks are capped at about 68 characters per line.
+   Chosen by Ben over a white rounded sheet and a warm cream one, and over
+   full-width text; see docs/content/typography.md.
+
+   The sheet is the article grid on regular pages (theme single.html; the
+   grid that holds .article-header) and the content wrapper on trails
+   (layouts/trails/single.html). Found with :has(), so no template changes. */
+
+:root {
+  --panel-page: #e5e7eb;        /* gray-200 */
+  --panel-bg: #ffffff;
+  --panel-top-color: #075985;   /* brand sky-800 */
+  --panel-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
+}
+
+/* Dark: the sheet has to be clearly lighter than the page to read as a box
+   (zinc-900 on near-black was invisible), plus a faint edge. */
+:root.dark {
+  --panel-page: #09090b;        /* zinc-950 */
+  --panel-bg: #27272a;          /* zinc-800 */
+  --panel-top-color: #7dd3fc;   /* sky-300 */
+  --panel-shadow: 0 0 0 1px #3f3f46; /* zinc-700 edge */
+}
+
+/* Page color behind the sheet, site-wide. body carries bg-neutral-100 and
+   dark:bg-neutral-900; the dark one compiles to `.dark .dark\:bg-neutral-900`
+   (0,2,0), so the dark rule here needs `:root.dark body` (0,2,1) to win. */
+:root body,
+:root.dark body {
+  background-color: var(--panel-page);
+}
+
+/* The sheet. */
+.grid:has(> .article-header),
+div:has(> #trail-content-raw) {
+  background: var(--panel-bg);
+  border-top: 4px solid var(--panel-top-color);
+  box-shadow: var(--panel-shadow);
+  padding: 1.25rem 1rem 2rem;
+  margin-top: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 768px) {
+  .grid:has(> .article-header),
+  div:has(> #trail-content-raw) {
+    padding: 2rem 2.5rem 2.5rem;
+  }
+}
+
+/* Phones: run the sheet edge to edge so it doesn't cost reading width. The
+   post wrapper's side padding is px-3; the trail wrapper is the sheet. */
+@media (max-width: 639px) {
+  .grid:has(> .article-header) {
+    margin-inline: -0.75rem;
+  }
+}
+
+/* Text blocks cap at about 68 characters and center in the sheet; photos,
+   maps, tables and the trail's boxed sections keep the full width. Only
+   direct children of the prose (and of the theme's .content wrapper), so
+   nested lists and boxed sections are left alone. */
+:is(.prose, .prose > .content) > :is(p, ul, ol, h2, h3, h4, h5, h6, blockquote, dl, pre, hr) {
+  max-width: 68ch;
+  margin-inline: auto;
+}
