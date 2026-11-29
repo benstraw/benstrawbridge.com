@@ -57,13 +57,13 @@ This trail is flexible. Start at either end and walk out and back, or start in t
 
 ## What You'll See
 
-{{< float-pic src="images/wetlands-sunset.jpg" overlay="images/bs_full_wordmark.png" alt="Sunset over the Ballona Wetlands from the bluff, with the Santa Monica Mountains on the horizon" title="Sunset over the Ballona Wetlands from the bluff" >}}
+{{< float-pic src="images/wetlands-sunset.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="Sunset over the Ballona Wetlands from the bluff, with the Santa Monica Mountains on the horizon" title="Sunset over the Ballona Wetlands from the bluff" >}}
 
-{{< float-pic src="images/dog-on-the-bluff.jpg" overlay="images/bs_full_wordmark.png" alt="A brown dog sitting on the dirt path at the edge of the bluff, with the wetlands channel behind" title="Rhys on the bluff above the wetlands channel" >}}
+{{< float-pic src="images/dog-on-the-bluff.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="A brown dog sitting on the dirt path at the edge of the bluff, with the wetlands channel behind" title="Rhys on the bluff above the wetlands channel" >}}
 
-{{< float-pic src="images/prickly-pear-wetlands-view.jpg" overlay="images/bs_full_wordmark.png" alt="Prickly pear cactus on the bluff with the wetlands, Marina del Rey and the ocean beyond" title="Prickly pear on the bluff, with the wetlands and marina below" >}}
+{{< float-pic src="images/prickly-pear-wetlands-view.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="Prickly pear cactus on the bluff with the wetlands, Marina del Rey and the ocean beyond" title="Prickly pear on the bluff, with the wetlands and marina below" >}}
 
-{{< float-pic src="images/bluff-canyon.jpg" overlay="images/bs_full_wordmark.png" alt="The bluff and a small canyon above the wetlands, with homes on the ridge to the left" title="The canyon beside the bluff path" >}}
+{{< float-pic src="images/bluff-canyon.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="The bluff and a small canyon above the wetlands, with homes on the ridge to the left" title="The canyon beside the bluff path" >}}
 
 ## Bluff Trail or Bluff Creek Trail?
 
