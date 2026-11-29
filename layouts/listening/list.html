@@ -84,7 +84,7 @@
   {{- if gt (len $recentArtists) 0 -}}
   <section class="mt-8">
     <h2 class="text-2xl font-bold mb-2">Top Recent Artists</h2>
-    <p class="mb-4 text-sm text-neutral-500 dark:text-neutral-400">
+    <p class="mb-4 text-sm text-neutral-600 dark:text-neutral-300">
       Most played since {{ $recentCutoff.Format "Jan 2, 2006" }}.
     </p>
     <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
@@ -103,14 +103,14 @@
           <img src="{{ . }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="{{ $recentName }}"
                class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
           {{- else -}}
-          <div class="w-full h-full flex items-center justify-center text-neutral-400 dark:text-neutral-500">
+          <div class="w-full h-full flex items-center justify-center text-neutral-600 dark:text-neutral-300">
             <i class="fab fa-spotify text-4xl text-emerald-400"></i>
           </div>
           {{- end -}}
         </div>
         <div class="p-2">
           <p class="font-semibold text-sm truncate text-neutral-900 dark:text-neutral-100">{{ index . "name" }}</p>
-          <p class="text-xs text-neutral-500 dark:text-neutral-400">{{ index . "plays" }} recent plays</p>
+          <p class="text-sm text-neutral-600 dark:text-neutral-300">{{ index . "plays" }} recent plays</p>
         </div>
       </a>
       {{- end -}}
@@ -149,7 +149,7 @@
       {{- range first 10 (sort $genreTotals "plays" "desc") -}}
       <a href="{{ relURL (printf "/musical-genres/%s/" .slug) }}" class="block p-3 rounded bg-neutral-100 dark:bg-neutral-800 hover:ring-2 hover:ring-emerald-500 transition">
         <span class="block font-semibold text-sm text-neutral-900 dark:text-neutral-100">{{ .name }}</span>
-        <span class="block text-xs text-neutral-500 dark:text-neutral-400">{{ .plays }} plays · {{ .artist_count }} artists</span>
+        <span class="block text-sm text-neutral-600 dark:text-neutral-300">{{ .plays }} plays · {{ .artist_count }} artists</span>
       </a>
       {{- end -}}
     </div>

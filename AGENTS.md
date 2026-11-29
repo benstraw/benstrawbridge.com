@@ -18,6 +18,7 @@ behaviour changes.
 | Push | [docs/development/checks.md](docs/development/checks.md) |
 | Add or move content | [docs/content/sections.md](docs/content/sections.md) |
 | Write anything — page, link, trail, doc, comment, commit | [docs/content/writing-style.md](docs/content/writing-style.md) |
+| Change fonts, text sizes or text colors | [docs/content/typography.md](docs/content/typography.md) |
 | Build a trail / walking tour | [docs/content/walking-tour-guide-spec.md](docs/content/walking-tour-guide-spec.md), `/new-walking-tour` |
 | Bump Ryder or edit a forked partial | [docs/theme/ryder-forks.md](docs/theme/ryder-forks.md) |
 | Touch titles, descriptions, headings, outputs, robots | [docs/seo/invariants.md](docs/seo/invariants.md) |

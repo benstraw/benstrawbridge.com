@@ -92,9 +92,9 @@
     {{/* ─── Week code + date range ─── */}}
     <div class="flex items-center gap-2 min-w-0">
       <i class="fab fa-spotify text-emerald-600 dark:text-emerald-400 text-sm shrink-0 {{ $v.icon }}"></i>
-      <span class="text-[11px] font-bold uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">{{ .Params.week }}</span>
+      <span class="text-[13px] font-bold uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">{{ .Params.week }}</span>
       {{- with $dates -}}
-      <span class="text-[11px] text-[#8a8271] dark:text-[#8d9a93] truncate {{ $v.dateInline }}">{{ . }}</span>
+      <span class="text-[13px] text-[#5f594c] dark:text-[#b9c6bf] truncate {{ $v.dateInline }}">{{ . }}</span>
       {{- end -}}
     </div>
 
@@ -103,14 +103,14 @@
     </h3>
 
     {{/* ─── Stacked: date · top artist ─── */}}
-    <p class="text-[11px] text-[#8a8271] dark:text-[#8d9a93] truncate {{ $v.narrowLine }}">
+    <p class="text-[13px] text-[#5f594c] dark:text-[#b9c6bf] truncate {{ $v.narrowLine }}">
       {{- with $dates }}{{ . }}{{ end -}}
       {{- with $topArtistName }}{{ with $dates }} · {{ end }}<span class="font-semibold text-[#4a5c54] dark:text-[#b9c6bf]">{{ . }}</span>{{ end -}}
     </p>
 
     {{/* ─── Sleeve: top artist + top 3 artist bars ─── */}}
     {{- with $topArtistName -}}
-    <p class="text-[13px] text-[#6b6455] dark:text-[#8d9a93] {{ $v.topArtist }}">
+    <p class="text-[13px] text-[#4f4a3f] dark:text-[#b9c6bf] {{ $v.topArtist }}">
       Top artist
       {{- with $topArtistSlug }}
       <a href="{{ relURL (printf "/listening/artists/%s/" .) }}"
@@ -131,7 +131,7 @@
         <span class="relative block w-24 h-[3px] shrink-0 bg-[#e2dbc9] dark:bg-[#2c3a35]">
           <span class="absolute inset-y-0 left-0 bg-emerald-600 dark:bg-emerald-400" style="width: {{ $pct }}%"></span>
         </span>
-        <span class="w-8 shrink-0 text-right tabular-nums text-[#6b6455] dark:text-[#8d9a93]">{{ .plays }}×</span>
+        <span class="w-8 shrink-0 text-right tabular-nums text-[#4f4a3f] dark:text-[#b9c6bf]">{{ .plays }}×</span>
       </li>
       {{- end -}}
     </ol>
@@ -143,7 +143,7 @@
       <div class="flex flex-wrap gap-1.5">
         {{- range $i, $g := . -}}
         <a href="{{ relURL (printf "/musical-genres/%s/" ($g.name | urlize)) }}"
-           class="relative {{ if ge $i 2 }}{{ $v.chip3 }} {{ end }}text-[10px] text-[#4a5c54] dark:text-[#b9c6bf]
+           class="relative {{ if ge $i 2 }}{{ $v.chip3 }} {{ end }}text-[12px] text-[#4a5c54] dark:text-[#b9c6bf]
                   border border-[#d3cbb8] dark:border-[#2c3a35] rounded-full px-2.5 py-0.5
                   hover:border-emerald-600 dark:hover:border-emerald-400 transition-colors">{{ $g.name }}</a>
         {{- end -}}
@@ -151,7 +151,7 @@
       {{- end -}}
 
       <div class="flex items-center gap-x-2 gap-y-1 mt-3 pt-3 border-t border-[#e2dbc9] dark:border-[#2c3a35]
-                  text-[11px] tabular-nums text-[#6b6455] dark:text-[#8d9a93]">
+                  text-[13px] tabular-nums text-[#4f4a3f] dark:text-[#b9c6bf]">
         <span><span class="font-bold text-[#14201c] dark:text-[#f0ece1]">{{ .Params.total_plays }}</span> plays</span>
         <span aria-hidden="true">·</span>
         <span><span class="font-bold text-[#14201c] dark:text-[#f0ece1]">{{ .Params.unique_artists }}</span> artists</span>
