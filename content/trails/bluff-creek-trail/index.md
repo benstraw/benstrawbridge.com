@@ -62,13 +62,13 @@ The Bluff Creek Trail is a mostly flat, partially paved path that traverses the 
 
 The Bluff Creek Trail is a 4-mile loop that can be accessed from three locations:
 
-1. **Dunbarton Avenue**: At the end of Dunbarton Avenue in Westchester, where it dead-ends into a cul-de-sac.
+1. **Dunbarton Avenue**: Drive to the end of Dunbarton Avenue in Westchester, where the road turns right onto Altamor Drive. The trail starts at that corner, between the houses.
 2. **Bluff Creek Drive**: Across the street from Yahoo and the Annenberg PetSpace Adoption Center.
 3. **Lincoln Boulevard**: Near the fountain, although there is no parking near this entrance. However, you can usually park easily at the [Sports Park](/trails/pv-tour/#where-to-park-for-bluff-creek-trail) next to Playa Vista Elementary, just down the hill from the trailhead.
 
-{{< float-pic src="images/dunbarton-end-of-street.jpg" overlay="images/bs_full_wordmark.png" alt="The end of a residential cul-de-sac with a gap between two houses where the trail starts, and a street sign reading Altamor Dr" title="The Dunbarton end: the trail starts in the gap between the houses" >}}
+{{< float-pic src="images/dunbarton-end-of-street.jpg" overlay="images/bs_full_wordmark.png" alt="The corner of Altamor Drive, where Dunbarton Avenue turns, with a gap between two houses where the trail starts" title="The Dunbarton entrance, on the corner where Dunbarton Avenue turns onto Altamor Drive" >}}
 
-{{< float-pic src="images/dunbarton-cul-de-sac.jpg" overlay="images/bs_full_wordmark.png" alt="Looking down a quiet residential street toward a cul-de-sac with palm trees and parked cars" title="Looking back down the street toward the Dunbarton entrance" >}}
+{{< float-pic src="images/dunbarton-cul-de-sac.jpg" overlay="images/bs_full_wordmark.png" alt="Looking down a quiet residential street toward the corner where the trail starts, with palm trees and parked cars" title="Looking along Altamor Drive toward the trail entrance" >}}
 
 {{< float-pic src="images/petspace-and-yahoo.jpg" overlay="images/bs_full_wordmark.png" alt="A street intersection with the Wallis Annenberg PetSpace building and a Yahoo sign on the right" title="The Bluff Creek Drive end, with PetSpace and the Yahoo sign across the street" >}}
 
