@@ -92,7 +92,7 @@
     {{/* ─── Week code + date range ─── */}}
     <div class="flex items-center gap-2 min-w-0">
       <i class="fab fa-spotify text-emerald-600 dark:text-emerald-400 text-sm shrink-0 {{ $v.icon }}"></i>
-      <span class="text-[13px] font-bold uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400">{{ .Params.week }}</span>
+      <span class="text-[13px] font-bold uppercase tracking-[0.18em] text-emerald-800 dark:text-emerald-400">{{ .Params.week }}</span>
       {{- with $dates -}}
       <span class="text-[13px] text-[#5f594c] dark:text-[#b9c6bf] truncate {{ $v.dateInline }}">{{ . }}</span>
       {{- end -}}

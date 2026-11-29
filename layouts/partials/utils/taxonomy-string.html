@@ -46,7 +46,7 @@
     {{- end }}
 
     <div class="footer-taxonomy-group">
-      <h4 class="footer-section-title">
+      <h2 class="footer-section-title">
         {{- with $taxonomyPage -}}
         <a href="{{ .RelPermalink }}" class="footer-section-title-link">
           <span>{{ $title }}</span>
@@ -55,7 +55,7 @@
         {{- else -}}
         {{ $title }}
         {{- end -}}
-      </h4>
+      </h2>
       <div class="footer-taxonomy-links">
       {{- range $shown }}
         <a href="{{ printf "%s/%s/" $taxonomy (.Name | urlize) | relURL }}" class="footer-taxonomy-link">{{ .Name }}<sup>{{ .Count }}</sup></a>
