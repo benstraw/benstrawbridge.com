@@ -39,6 +39,8 @@ How it hooks in:
   variable at its own tokens, and gives `prose`, `prose-lg` and `prose-xl`
   one shared size, so every page that uses `prose … dark:prose-invert` reads
   the same without template changes.
+- Code blocks keep their Monokai palette with brighter line numbers and pink
+  syntax tokens for contrast against the dark background.
 - It overrides the theme's label classes (`.article-header-meta-label`,
   `.aside-*-heading`, `.share-module-label`, `.footer-section-title`) by
   selector. These belong upstream as theme settings eventually.

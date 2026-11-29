@@ -160,7 +160,10 @@ header div:has(> .header-artwork) { background-image: none !important; }
 .header-artwork { object-position: center; }
 header .bg-bottom > .header-artwork { object-position: center bottom; }
 
+/* Chroma writes Monokai colors inline. Keep line numbers and pink syntax
+   readable at the article's normal code size on its #272822 background. */
 .highlight pre span[style*="user-select"] { color: #aaa !important; }
+.highlight pre span[style*="#f92672"] { color: #ff608e !important; }
 
 .tagcloud .tagcloud-item { display: inline-block; max-width: 100%; vertical-align: middle; }
 .tagcloud .tagcloud-item > span { max-width: 100%; overflow-wrap: anywhere; }
