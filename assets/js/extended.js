@@ -301,3 +301,52 @@ if (typeof changeBackgroundImage === "function") {
     "https://lh3.googleusercontent.com/pw/ABLVV875N7UIlnDhom-ggcxRAYKB4zGp4tdJlfg92qBNhdq2Ne761IbqOGpIONrThF4OLWnoim_bklMle8y4YRQ_m8ir6Lpemve2p0FRd14wAL2zjHlSZY_yt5bnizUyWuS5lG3vPuCMjZRUxW1-w2-_IPZ8Hw=w1155-h650-s-no-gm?authuser=0",
   ]);
 }
+
+// Preview-only typography picker (2026-11 type refresh). Renders only when
+// head carries <meta name="ryder-type-preview">, which extend_head.html emits
+// while site.Params.typePreview is on. Plain DOM code, not an Alpine
+// component, so it needs no markup in any theme partial. The choice is kept
+// in localStorage so it survives navigation. Delete with the param.
+const TYPE_PREVIEW_OPTIONS = [
+  ['', 'Atkinson'],
+  ['atkinson-titillium', 'Atkinson + Titillium headings'],
+  ['source', 'Source Sans 3'],
+  ['source-titillium', 'Source Sans 3 + Titillium headings'],
+]
+
+const initTypePreview = () => {
+  if (!document.querySelector('meta[name="ryder-type-preview"]')) return
+  const root = document.documentElement
+  const key = 'ryder-type-preview'
+  const apply = (value) => {
+    if (value) root.dataset.type = value
+    else delete root.dataset.type
+  }
+  let current = ''
+  try { current = localStorage.getItem(key) || '' } catch (e) { current = '' }
+  apply(current)
+
+  const panel = document.createElement('label')
+  panel.className = 'type-picker'
+  panel.textContent = 'Type '
+  const select = document.createElement('select')
+  TYPE_PREVIEW_OPTIONS.forEach(([value, label]) => {
+    const option = document.createElement('option')
+    option.value = value
+    option.textContent = label
+    option.selected = value === current
+    select.appendChild(option)
+  })
+  select.addEventListener('change', () => {
+    apply(select.value)
+    try { localStorage.setItem(key, select.value) } catch (e) { /* private mode */ }
+  })
+  panel.appendChild(select)
+  document.body.appendChild(panel)
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initTypePreview)
+} else {
+  initTypePreview()
+}

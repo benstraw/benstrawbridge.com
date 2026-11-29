@@ -11,3 +11,8 @@
 {{- if site.Params.publish_generated_og_assets }}
   {{- partialCached "og-card/publish-generated-assets.html" site "generated-og-assets" -}}
 {{- end }}
+{{- /* Preview-only typography picker (assets/js/extended.js). Remove
+       typePreview from hugo.toml before this branch merges. */ -}}
+{{- if site.Params.typePreview }}
+  <meta name="ryder-type-preview" content="on" />
+{{- end }}

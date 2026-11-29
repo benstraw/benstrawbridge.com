@@ -65,9 +65,9 @@
         <li class="flex items-start justify-between gap-4 text-sm py-1 border-b border-neutral-100 dark:border-neutral-800">
           <div>
             <a href="{{ .spotify_url }}" target="_blank" rel="noopener" class="hover:underline">{{ .name }}</a>
-            {{- with .album -}}<span class="block text-xs text-neutral-500 dark:text-neutral-400">{{ . }}</span>{{- end -}}
+            {{- with .album -}}<span class="block text-sm text-neutral-600 dark:text-neutral-300">{{ . }}</span>{{- end -}}
           </div>
-          <span class="shrink-0 text-neutral-500 dark:text-neutral-400">{{ .plays }}×</span>
+          <span class="shrink-0 text-neutral-600 dark:text-neutral-300">{{ .plays }}×</span>
         </li>
         {{- end -}}
       </ol>
@@ -91,11 +91,11 @@
 
   <nav class="flex justify-between items-center mt-8 pt-4 border-t border-neutral-200 dark:border-neutral-700 text-sm">
     {{- if $prev -}}
-    <a href="{{ $prev.RelPermalink }}" class="hover:underline text-neutral-600 dark:text-neutral-400">← {{ $prev.Title }}</a>
+    <a href="{{ $prev.RelPermalink }}" class="hover:underline text-neutral-600 dark:text-neutral-300">← {{ $prev.Title }}</a>
     {{- else -}}<span></span>{{- end -}}
-    <a href="{{ relURL "/listening/artists/" }}" class="text-neutral-500 hover:underline">All Artists</a>
+    <a href="{{ relURL "/listening/artists/" }}" class="text-neutral-600 dark:text-neutral-300 hover:underline">All Artists</a>
     {{- if $next -}}
-    <a href="{{ $next.RelPermalink }}" class="hover:underline text-neutral-600 dark:text-neutral-400">{{ $next.Title }} →</a>
+    <a href="{{ $next.RelPermalink }}" class="hover:underline text-neutral-600 dark:text-neutral-300">{{ $next.Title }} →</a>
     {{- else -}}<span></span>{{- end -}}
   </nav>
 </div>
