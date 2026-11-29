@@ -11,3 +11,8 @@
 {{- if site.Params.publish_generated_og_assets }}
   {{- partialCached "og-card/publish-generated-assets.html" site "generated-og-assets" -}}
 {{- end }}
+{{- /* Preview-only reading-panel picker (assets/js/extended.js). Remove
+       panelPreview from hugo.toml before this branch merges. */ -}}
+{{- if site.Params.panelPreview }}
+  <meta name="ryder-panel-preview" content="on" />
+{{- end }}

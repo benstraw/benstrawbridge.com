@@ -252,3 +252,55 @@ if (typeof changeBackgroundImage === "function") {
     "https://lh3.googleusercontent.com/pw/ABLVV875N7UIlnDhom-ggcxRAYKB4zGp4tdJlfg92qBNhdq2Ne761IbqOGpIONrThF4OLWnoim_bklMle8y4YRQ_m8ir6Lpemve2p0FRd14wAL2zjHlSZY_yt5bnizUyWuS5lG3vPuCMjZRUxW1-w2-_IPZ8Hw=w1155-h650-s-no-gm?authuser=0",
   ]);
 }
+
+// Preview-only reading-panel picker (2026-11). Renders only when head carries
+// <meta name="ryder-panel-preview">, which extend_head.html emits while
+// site.Params.panelPreview is on. Plain DOM code so it needs no markup in any
+// theme partial. Each choice is kept in localStorage so it survives
+// navigation. Delete with the param; see assets/css/extended/reading-panel.css.
+const PANEL_PREVIEW_CONTROLS = [
+  ['panel', 'Page', [['', 'None (today)'], ['white', 'White paper'], ['warm', 'Warm paper'], ['accent', 'Sheet with accent']]],
+  ['measure', 'Width', [['', 'Full'], ['narrow', 'Narrow text']]],
+]
+
+const initPanelPreview = () => {
+  if (!document.querySelector('meta[name="ryder-panel-preview"]')) return
+  const root = document.documentElement
+  const box = document.createElement('div')
+  box.className = 'panel-picker'
+  box.setAttribute('role', 'group')
+  box.setAttribute('aria-label', 'Reading panel preview')
+  PANEL_PREVIEW_CONTROLS.forEach(([attr, name, options]) => {
+    const key = `ryder-${attr}-preview`
+    const apply = (value) => {
+      if (value) root.dataset[attr] = value
+      else delete root.dataset[attr]
+    }
+    let current = ''
+    try { current = localStorage.getItem(key) || '' } catch (e) { current = '' }
+    apply(current)
+    const label = document.createElement('label')
+    label.textContent = `${name} `
+    const select = document.createElement('select')
+    options.forEach(([value, text]) => {
+      const option = document.createElement('option')
+      option.value = value
+      option.textContent = text
+      option.selected = value === current
+      select.appendChild(option)
+    })
+    select.addEventListener('change', () => {
+      apply(select.value)
+      try { localStorage.setItem(key, select.value) } catch (e) { /* private mode */ }
+    })
+    label.appendChild(select)
+    box.appendChild(label)
+  })
+  document.body.appendChild(box)
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initPanelPreview)
+} else {
+  initPanelPreview()
+}

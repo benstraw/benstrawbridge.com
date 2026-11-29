@@ -1,0 +1,149 @@
+/* Reading panel (PREVIEW, 2026-11). A contained "page" behind article text,
+   in three styles, plus an optional narrower text measure. Driven by
+   <html data-panel="white|warm|accent"> and <html data-measure="narrow">,
+   which the preview-only dropdowns in assets/js/extended.js set. With
+   neither attribute nothing here applies and pages look as they did.
+
+   The panel is the article grid on regular pages (theme single.html; the
+   grid that holds .article-header) and the content wrapper on trails
+   (layouts/trails/single.html). Found with :has() so no template changes. */
+
+:root {
+  --panel-page: transparent;
+  --panel-bg: transparent;
+  --panel-border: transparent;
+  --panel-top: 0;
+  --panel-top-color: transparent;
+  --panel-radius: 12px;
+  --panel-shadow: none;
+}
+
+:root[data-panel="white"] {
+  --panel-page: #e7e5e4;        /* stone-200 */
+  --panel-bg: #ffffff;
+  --panel-border: #d6d3d1;      /* stone-300 */
+  --panel-shadow: 0 1px 2px rgb(0 0 0 / 0.06);
+}
+:root.dark[data-panel="white"] {
+  --panel-page: #0c0a09;        /* stone-950 */
+  --panel-bg: #1c1917;          /* stone-900 */
+  --panel-border: #292524;      /* stone-800 */
+  --panel-shadow: none;
+}
+
+:root[data-panel="warm"] {
+  --panel-page: #ebe5d8;
+  --panel-bg: #fffcf5;
+  --panel-border: #ddd3bf;
+  --panel-shadow: 0 1px 2px rgb(60 40 0 / 0.07);
+}
+:root.dark[data-panel="warm"] {
+  --panel-page: #11100e;
+  --panel-bg: #1f1d19;
+  --panel-border: #2e2a24;
+  --panel-shadow: none;
+}
+
+:root[data-panel="accent"] {
+  --panel-page: #e5e7eb;        /* gray-200 */
+  --panel-bg: #ffffff;
+  --panel-border: transparent;
+  --panel-top: 4px;
+  --panel-top-color: #075985;   /* brand sky-800 */
+  --panel-radius: 0;
+  --panel-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
+}
+:root.dark[data-panel="accent"] {
+  --panel-page: #0a0a0a;
+  --panel-bg: #18181b;          /* zinc-900 */
+  --panel-top-color: #7dd3fc;   /* sky-300 */
+  --panel-shadow: none;
+}
+
+/* Page color behind the panel. Beats body's bg-neutral-100 /
+   dark:bg-neutral-900 utilities on specificity. */
+:root[data-panel] body {
+  background-color: var(--panel-page);
+}
+
+/* The panel itself. */
+:root[data-panel] .grid:has(> .article-header),
+:root[data-panel] div:has(> #trail-content-raw) {
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-top: max(var(--panel-top), 1px) solid
+    var(--panel-top-color, var(--panel-border));
+  border-radius: var(--panel-radius);
+  box-shadow: var(--panel-shadow);
+  padding: 1.25rem 1rem 2rem;
+  margin-top: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+:root[data-panel]:not([data-panel="accent"]) .grid:has(> .article-header),
+:root[data-panel]:not([data-panel="accent"]) div:has(> #trail-content-raw) {
+  border-top-color: var(--panel-border);
+}
+
+@media (min-width: 768px) {
+  :root[data-panel] .grid:has(> .article-header),
+  :root[data-panel] div:has(> #trail-content-raw) {
+    padding: 2rem 2.5rem 2.5rem;
+  }
+}
+
+/* Phones: run the panel edge to edge so it doesn't cost reading width. The
+   wrappers' side padding is px-3 (posts) and px-4 (trails). */
+@media (max-width: 639px) {
+  :root[data-panel] .grid:has(> .article-header) {
+    margin-inline: -0.75rem;
+    border-radius: 0;
+    border-inline: 0;
+  }
+  :root[data-panel] div:has(> #trail-content-raw) {
+    border-radius: 0;
+    border-inline: 0;
+  }
+}
+
+/* ---- Narrow measure ---------------------------------------------------- */
+
+/* Text blocks cap at about 68 characters and center in the column; photos,
+   maps, tables and the trail's boxed sections keep the full width. Only
+   direct children of the prose (and of the theme's .content wrapper), so
+   nested lists and boxed sections are left alone. */
+:root[data-measure="narrow"] :is(.prose, .prose > .content) > :is(p, ul, ol, h2, h3, h4, h5, h6, blockquote, dl, pre, hr) {
+  max-width: 68ch;
+  margin-inline: auto;
+}
+
+/* ---- Preview-only picker (assets/js/extended.js) ----------------------- */
+
+.panel-picker {
+  position: fixed;
+  right: 0.5rem;
+  bottom: 0.5rem;
+  z-index: 60;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  padding: 0.35rem 0.6rem;
+  border-radius: 0.5rem;
+  border: 1px solid #94a3b8;
+  background: #ffffff;
+  color: #111827;
+  font: 600 13px/1.3 ui-sans-serif, system-ui, sans-serif;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 0.2);
+}
+
+.panel-picker select {
+  font: inherit;
+  background: transparent;
+  color: inherit;
+  border: 0;
+}
+
+:root.dark .panel-picker {
+  background: #1f2937;
+  color: #f3f4f6;
+}
