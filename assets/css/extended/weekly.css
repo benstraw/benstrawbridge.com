@@ -1,4 +1,9 @@
 .weekly-cell { container-type: inline-size; min-width: 0; }
+.weekly-cell:not(.weekly-feature) .weekly-cover {
+  height: auto;
+  aspect-ratio: 2.2;
+}
+.weekly-cell:not(.weekly-feature) .weekly-cover img { object-position: center 35%; }
 .weekly-detail { display: none; }
 @container (min-width: 28rem) {
   .weekly-feature .weekly-card { flex-direction: row; }
