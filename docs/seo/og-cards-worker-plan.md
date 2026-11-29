@@ -151,6 +151,11 @@ Previews use the same production manifest, so they get real cards too.
   `og:generate --remote` (`--force` if the cache was missing), deploy the card
   Worker, save the cache. Then push. The site build that the push triggers
   finds the new cards already deployed.
+  **The card steps must never block the data push.** Mark them
+  `continue-on-error` (or run them in a separate job the push doesn't depend
+  on) and surface a failure as a workflow warning. An expired token or a
+  Cloudflare outage should cost fresh cards for a week, not a week of
+  listening data.
 - **New `og-cards.yml`** on pushes to `main` that touch card templates,
   `content/listening/**`, `content/musical-genres/**`, the adaptors or the
   generator, plus `workflow_dispatch` with a `force` input. It runs the same
