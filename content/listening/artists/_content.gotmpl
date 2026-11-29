@@ -94,7 +94,11 @@
     "spotifyId" $artist.id
     "spotifyImages" $artist.images
     "topTracks" $artist.top_tracks
+    "schemaType" "WebPage"
   }}
+  {{/* schemaType: a listening log, not an article. Ryder v0.5.2+ marks regular
+       pages BlogPosting unless this is set. A section cascade does not reach
+       adapter pages here (checked 2026-11-29, Hugo 0.167), so it is set per page. */}}
   {{/* Top level of the page dict, NOT inside $params: .Description is a reserved
        page field, and the theme's head-seo.html reads .Description. A
        "description" key in params lands on .Params.description only, which

@@ -4,6 +4,12 @@ Easy to break, expensive to notice. Verify against **built HTML** in `public/`,
 not templates — several are decided by fallback chains.
 
 - **Meta descriptions resolve `.Description` → `.Summary` → `params.description`.**
+  Since Ryder v0.5.2 one partial (`utils/page-description.html`) supplies the
+  meta tag, `og:description`, `twitter:description` and the JSON-LD, so they
+  can no longer disagree; before that, 856 pages had a per-term meta
+  description and the site sentence in Open Graph. A summary fallback is cut at
+  the last full sentence within 160 characters, but it is still whatever the
+  body starts with: give every hand-written page a real `description`.
   A root-level `description` in `hugo.toml` is **silently discarded**; only the
   one under `[params]` is read. That fallback must read as a real sentence — it
   was the 19-character `'Dot Com Consulting'` on 1,091 of 3,005 built pages
@@ -40,9 +46,17 @@ not templates — several are decided by fallback chains.
   page on the first attempt.
 - **Previews are noindex** (`X-Robots-Tag` added by `cf-build.sh`). Production
   must never get that header.
-- **Structured data:** site-wide `Person` (`params.schema.type`); per-page extras
-  (trail `TouristTrip`, etc.) in `layouts/partials/head/schema-extra.html`.
-  Validate with Google's Rich Results test after changing it.
+- **Structured data:** site-wide `Person` (`params.schema.type`), which is also
+  every page's `publisher` by `@id` (`/#person`); the home page is `WebSite`.
+  Ryder v0.5.2 picks the page type by kind: sections, taxonomies and terms are
+  `CollectionPage`, regular pages `BlogPosting`. Artist and weekly listening
+  pages set `schemaType = "WebPage"` in their content adapters
+  (`content/listening/*/_content.gotmpl`), because they are logs, not
+  articles; a section `[[cascade]]` did not reach adapter pages on Hugo 0.167.
+  Measured 2026-11-29: 1,093 `WebPage`, 881 `CollectionPage`, 69 `BlogPosting`.
+  Per-page extras (trail `TouristTrip`, etc.) are in
+  `layouts/partials/head/schema-extra.html`. Validate with Google's Rich
+  Results test after changing it.
 - **`/llms.txt`** is a home output format (`LLMSTxt`). Keep it in
   `[outputs] home` — outputs aren't inherited from the theme.
 
