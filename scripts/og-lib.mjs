@@ -102,7 +102,17 @@ export function normalizeCanonical(value) {
 export function outputRelative(canonical) {
   const normalized = normalizeCanonical(canonical);
   if (normalized === '/') return 'home.jpg';
-  return `${normalized.slice(1, -1)}.jpg`;
+  // Canonicals are URL paths, so non-ASCII slugs arrive percent-encoded
+  // (/musical-genres/kay%C5%8Dkyoku/). Name the file with the decoded path:
+  // a request for the encoded URL is decoded before the file lookup, so a file
+  // literally named kay%C5%8Dkyoku.jpg is never found (it 404ed until
+  // 2026-11-29). get-featured-image.html decodes the same way.
+  const rel = normalized.slice(1, -1).split('/').map(safeDecode).join('/');
+  return `${rel}.jpg`;
+}
+
+function safeDecode(segment) {
+  try { return decodeURIComponent(segment); } catch { return segment; }
 }
 
 export function fingerprintHtml(html) {

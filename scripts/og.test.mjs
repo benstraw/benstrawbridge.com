@@ -23,6 +23,8 @@ test('canonical paths and outputs are deterministic', () => {
   assert.equal(normalizeCanonical('https://example.com/posts/example/'), '/posts/example/');
   assert.equal(outputRelative('/'), 'home.jpg');
   assert.equal(outputRelative('/posts/example/'), 'posts/example.jpg');
+  assert.equal(outputRelative('/musical-genres/kay%C5%8Dkyoku/'), 'musical-genres/kayōkyoku.jpg');
+  assert.equal(outputRelative('/musical-genres/musique-concr%C3%A8te/'), 'musical-genres/musique-concrète.jpg');
 });
 
 test('layout selection follows image shape', () => {

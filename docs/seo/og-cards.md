@@ -111,10 +111,13 @@ weekly sync / og-cards.yml (GitHub Actions)
 - **Cost:** none measurable. A production build with a cold cache took 5.6 s
   with the download and 8.7 s with it off (the fallback image is processed per
   page), on a Mac, Hugo 0.167.0.
-- **Non-ASCII slugs:** the generator writes a percent-encoded file name
-  (`musical-genres/kay%C5%8Dkyoku.jpg`, literally), so the fetch escapes `%` as
-  `%25`. The published URL keeps the literal `%C5%8D`, which a browser decodes,
-  so those og:image URLs 404 on the site. That predates the card Worker.
+- **Non-ASCII slugs:** card files are named with the decoded path
+  (`musical-genres/kayōkyoku.jpg`). The og:image URL is percent-encoded
+  (`…/kay%C5%8Dkyoku.jpg`), and the request is decoded before the file lookup,
+  so the two must differ this way. `outputRelative()` in `og-lib.mjs` decodes
+  each segment, and `get-featured-image.html` decodes the canonical with
+  `urls.PathUnescape`. Until 2026-11-29 the files were named with the encoded
+  string literally, and those og:image URLs 404ed.
 
 ### Deploys
 
