@@ -36,3 +36,7 @@
 /projects/hiking/westchester-playa-vista-playa-del-rey-hiking-guide/ballona-wetlands/ /trails/ballona-wetlands/ 301
 /projects/hiking/westchester-playa-vista-playa-del-rey-hiking-guide/del-rey-lagoon/ /trails/del-rey-lagoon/ 301
 /projects/hiking/westchester-playa-vista-playa-del-rey-hiking-guide/ballona-creek-bike-path/ /trails/ballona-creek-bike-path/ 301
+
+# Slug typo fixes. Both old URLs had search impressions, so they 301.
+/trails/wisdon-tree-and-lake-hollywood/ /trails/wisdom-tree-and-lake-hollywood/ 301
+/trails/san-gabriel-mount-dissapointment-lowe-markham/ /trails/san-gabriel-mount-disappointment-lowe-markham/ 301
