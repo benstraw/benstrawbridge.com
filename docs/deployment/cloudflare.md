@@ -68,7 +68,7 @@ local run, treated as production). Previews differ in three ways:
 - `PUBLIC_POSTHOG_KEY` is blanked — preview traffic never reaches analytics.
 - `baseURL` is `/` (override with `CF_PREVIEW_BASEURL`); absolute `www` URLs
   would fail CSP `'self'` on `*.workers.dev`.
-- `X-Robots-Tag: noindex` is appended to `public/_headers`.
+- `X-Robots-Tag: noindex` shares the catch-all rule with the framing policy in `public/_headers`.
 
 Test both paths locally or in a cloud session:
 

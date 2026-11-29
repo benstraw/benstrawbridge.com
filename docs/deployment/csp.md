@@ -8,9 +8,9 @@ blocks the request and the page just looks wrong.
 
 ## How it's built
 
-The policy is a `<meta http-equiv="Content-Security-Policy">` tag emitted by the
-theme (`themes/ryder/layouts/partials/head/csp.html`), not a response header —
-Cloudflare doesn't touch it. The theme's base policy covers its own assets,
+Cloudflare sends `Content-Security-Policy: frame-ancestors 'none'` on all paths
+through Ryder's `static/_headers`. The theme emits the resource policy in
+`layouts/partials/head/csp.html`. Browsers enforce both policies. The theme's base policy covers its own assets,
 Google Fonts and the configured analytics provider. The site extends it under
 `[params.csp]`, merged across environments:
 
@@ -25,7 +25,7 @@ Production policy as rendered on 2026-10-04:
 default-src 'self'; script-src 'self' https://t.benstrawbridge.com 'unsafe-inline';
 style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com;
 img-src 'self' data: …tiles… https://i.scdn.co; connect-src 'self' https://t.benstrawbridge.com;
-frame-ancestors 'none'; form-action 'self'; base-uri 'self'; object-src 'none';
+form-action 'self'; base-uri 'self'; object-src 'none';
 ```
 
 Available keys: `imgSrc`, `scriptSrc`, `styleSrc`, `connectSrc`, `fontSrc`,
@@ -70,3 +70,8 @@ fonts.
   `cspLint.js` flags them in development.
 - **Previews** use `baseURL = /` precisely so `'self'` matches on
   `*.workers.dev`.
+
+The pinned Alpine CSP package has a small patch in `patches/` to avoid
+reading Chrome's deprecated fenced-frame getter during global enumeration.
+Fence objects remain restricted. Recheck Chrome's deprecation audit and the
+weekly disclosure controls when updating Alpine.

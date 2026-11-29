@@ -1,0 +1,18 @@
+{{- $a := .artist -}}
+{{- $img := partial "spotify-image.html" (dict "images" $a.images "width" 96) -}}
+{{- $pct := div (mul $a.plays 100) (math.Max 1 .maxPlays) -}}
+<li class="flex items-center gap-3">
+  <span class="text-sm text-neutral-600 dark:text-neutral-300 w-5 text-right shrink-0 tabular-nums font-medium">{{ $.rank }}</span>
+  <div class="wk-notch-sm w-12 h-12 shrink-0 overflow-hidden bg-neutral-200 dark:bg-neutral-700">
+    {{- with $img.url -}}<img {{ if $.deferred }}data-src="{{ . }}"{{ else }}src="{{ . }}"{{ end }} loading="lazy" width="{{ $img.width }}" height="{{ $img.height }}" alt="" class="w-full h-full object-cover">
+    {{- else -}}<div class="w-full h-full flex items-center justify-center"><i class="fab fa-spotify text-emerald-400 text-sm"></i></div>{{- end -}}
+  </div>
+  <div class="flex-1 min-w-0">
+    <a href="{{ relURL (printf "/listening/artists/%s/" $a.slug) }}"
+       class="text-sm font-semibold hover:text-emerald-500 transition-colors truncate block leading-snug">{{ $a.name }}</a>
+    <div class="mt-1.5 h-0.5 bg-neutral-200 dark:bg-neutral-700 rounded-full overflow-hidden">
+      <div class="h-full bg-emerald-400 rounded-full" style="width: {{ $pct }}%"></div>
+    </div>
+  </div>
+  <span class="text-sm text-neutral-600 dark:text-neutral-300 shrink-0 tabular-nums">{{ $a.plays }}×</span>
+</li>

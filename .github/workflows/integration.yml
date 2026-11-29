@@ -1,0 +1,44 @@
+name: Site integration
+on:
+  pull_request:
+    paths:
+      - 'assets/**'
+      - 'config/**'
+      - 'content/**'
+      - 'data/**'
+      - 'layouts/**'
+      - 'static/**'
+      - 'scripts/**'
+      - 'themes/ryder'
+      - 'patches/**'
+      - 'package*.json'
+      - 'wrangler.jsonc'
+      - '.github/actions/og-remote-cards/**'
+      - '.github/workflows/integration.yml'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run og:test
+      - run: npx playwright install --with-deps chromium
+      - run: npm run cf:build
+        env:
+          WORKERS_CI_BRANCH: integration
+      - name: Check the built preview
+        run: |
+          npx wrangler dev --local --port 8878 > "$RUNNER_TEMP/wrangler.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          curl --silent --fail --output /dev/null --retry 90 --retry-delay 2 --retry-connrefused http://127.0.0.1:8878/ || { cat "$RUNNER_TEMP/wrangler.log"; exit 1; }
+          npm run test:integration

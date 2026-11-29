@@ -1,8 +1,12 @@
 # Checks and quality gates
 
-There is no CI test job: Cloudflare's build is the only automated gate, and it
-only proves the site builds. Everything below is run by hand (or by the agent)
-before pushing. All of it works in a Claude Code cloud session.
+The integration PR check builds a preview and runs the OG unit tests and browser
+checks against Wrangler. To run it locally, build with
+`WORKERS_CI_BRANCH=integration npm run cf:build`, start
+`npx wrangler dev --local --port 8878`, then run `npm run test:integration`.
+Set `CF_BUILD_DIR` and Wrangler's `--assets` to the same separate directory
+when a development server is already writing to `public/`. Lighthouse medians
+are measured against deployments.
 
 ## Before every push that changes code or content
 

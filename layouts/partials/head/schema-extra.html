@@ -30,7 +30,6 @@
           "name" $.Title
           "description" $.Description
           "url" $.Permalink
-          "touristType" (slice "Dog owners" "Hikers" "Families")
           "provider" (dict
             "@type" "Person"
             "name" "Ben Strawbridge"
@@ -53,6 +52,12 @@
           )
     -}}
 
+    {{- $audiences := $.Params.touristType | default slice -}}
+    {{- with index (dict "Bike Path" "Cyclists" "Hiking Tour" "Hikers" "Walking Tour" "Walkers" "Nature Walk" "Walkers" "Park Loop" "Walkers") ($.Params.tourType | default "") -}}
+      {{- $audiences = $audiences | append . -}}
+    {{- end -}}
+    {{- if in $.Params.tags "dog-friendly" }}{{ $audiences = $audiences | append "Dog owners" }}{{ end -}}
+    {{- with $audiences }}{{ $trip = merge $trip (dict "touristType" (uniq .)) }}{{ end -}}
     {{- with $.Params.stops }}
       {{- $items := slice -}}
       {{- range . }}

@@ -1,0 +1,7 @@
+{{- /* Smallest available image at least as wide as the requested slot.
+       Fall back to the largest if none reaches that width. */ -}}
+{{- $selected := dict -}}
+{{- range sort (.images | default slice) "width" "asc" -}}
+  {{- if and .url (lt ($selected.width | default 0) $.width) }}{{ $selected = . }}{{ end -}}
+{{- end -}}
+{{- return $selected -}}

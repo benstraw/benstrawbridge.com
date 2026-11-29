@@ -12,7 +12,7 @@
 
 :root {
   --type-sans-atkinson: "Atkinson Hyperlegible Next", ui-sans-serif, system-ui, sans-serif;
-  --type-titillium: "Titillium Web", ui-sans-serif, system-ui, sans-serif;
+  --type-titillium: "Titillium Web", "Titillium Wordmark Fallback", ui-sans-serif, system-ui, sans-serif;
 
   --type-prose: var(--type-sans-atkinson);
   --type-heading: var(--type-prose);
@@ -145,3 +145,25 @@ h1, h2, h3 {
 .aside-taxonomy-link {
   font-size: 0.9375rem;         /* 15px */
 }
+
+/* The picture replaces the CSS background and inherits its crop position. */
+header div:has(> .header-artwork) { background-image: none !important; }
+.header-artwork, .header-artwork img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background-position: inherit;
+}
+.header-artwork img { object-fit: cover; object-position: inherit; }
+.header-artwork { object-position: center; }
+header .bg-bottom > .header-artwork { object-position: center bottom; }
+
+/* Chroma writes Monokai colors inline. Keep line numbers and pink syntax
+   readable at the article's normal code size on its #272822 background. */
+.highlight pre span[style*="user-select"] { color: #aaa !important; }
+.highlight pre span[style*="#f92672"] { color: #ff608e !important; }
+
+.tagcloud .tagcloud-item { display: inline-block; max-width: 100%; vertical-align: middle; }
+.tagcloud .tagcloud-item > span { max-width: 100%; overflow-wrap: anywhere; }

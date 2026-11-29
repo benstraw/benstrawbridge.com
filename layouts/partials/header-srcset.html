@@ -1,0 +1,6 @@
+{{- $sources := slice -}}
+{{- range uniq (slice (math.Min 480 .Width | int) (math.Min 800 .Width | int) (math.Min 1280 .Width | int)) -}}
+  {{- $img := $.Resize (printf "%dx webp q80" .) -}}
+  {{- $sources = $sources | append (printf "%s %dw" $img.RelPermalink $img.Width) -}}
+{{- end -}}
+{{- return (delimit $sources ", " | safeHTMLAttr) -}}

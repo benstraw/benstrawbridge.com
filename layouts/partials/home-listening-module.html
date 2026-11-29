@@ -1,11 +1,3 @@
-{{/* Home page listening module — the latest weekly listening card, double wide,
-     plus a link into the weekly archive. Mirrors home-links-module.html.
-
-     "listening" is in params.excludedSections, so weekly pages never reach the
-     Latest stuff feed; this module is the only place they surface on the home
-     page. The inner grid is md:grid-cols-2 and the card is asked to go wide from
-     md up, so it spans both columns as a single full-width sleeve. */}}
-
 {{- $weeks := where .Site.RegularPages "Type" "listening-weekly" }}
 {{- $latest := "" }}
 {{- with $weeks }}
@@ -25,8 +17,8 @@
       </a>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 p-3">
-      {{- partial "card-weekly.html" (dict "page" . "wideFrom" "md") -}}
+    <div class="p-3">
+      {{- partial "card-weekly.html" (dict "page" . "featured" true) -}}
     </div>
   </div>
 </div>

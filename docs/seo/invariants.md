@@ -103,3 +103,6 @@ grep -rl --include=index.html "$(grep -oP "description = '\K[^']+" config/_defau
 # pages with zero or multiple h1
 for f in $(find public -name index.html); do c=$(grep -o '<h1' "$f" | wc -l); [ "$c" -ne 1 ] && echo "$c $f"; done | sort | uniq -c | head
 ```
+
+Trail TouristTrip audiences come from the page's touristType, tourType and
+dog-friendly tag. Check the built JSON-LD when updating the trail description.

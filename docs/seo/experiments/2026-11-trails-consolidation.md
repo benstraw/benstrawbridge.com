@@ -2,8 +2,7 @@
 
 Issue [#114](https://github.com/benstraw/benstrawbridge.com/issues/114), PR
 [#150](https://github.com/benstraw/benstrawbridge.com/pull/150). The baseline
-below was taken on **2026-11-28, before merge**. Add the merge date and the
-after-numbers at the bottom when the checks come due.
+below was taken on **2026-11-28, before merge**. Production shipped at 10:41 p.m. Eastern on November 28, after the 10:34 p.m. merge. The [PostHog annotation step succeeded](https://github.com/benstraw/benstrawbridge.com/actions/runs/46221512225).
 
 ## What changes
 
@@ -144,9 +143,9 @@ Console's average position.
 
 Run on the same cohorts, windows and queries, and add the results below.
 
-1. About 2 weeks after merge: redirects resolve, old URLs start dropping out, the new
+1. December 12, 2026 (two weeks): redirects resolve, old URLs start dropping out, the new
    pages are indexed (Search Console URL Inspection).
-2. About 8 weeks after merge: compare 28 and 90 day windows against this baseline and
+2. January 23, 2027 (eight weeks): compare 28 and 90 day windows against this baseline and
    the control pages, then re-run the rank sample.
 
 The merge date is the PostHog deploy annotation (see
@@ -155,4 +154,4 @@ rollback threshold is under Expectations above.
 
 ## Results
 
-_Not yet run._
+2026-11-29: all nine hiking redirects returned one 301 followed by a 200 at the intended destination. Search Console indexing and the traffic comparison are pending.

@@ -13,10 +13,7 @@
   {{- if not $found -}}{{- $prev = . -}}{{- end -}}
 {{- end -}}
 
-{{- $heroImg := dict -}}
-{{- range $weekData.topArtistImages -}}
-  {{- if gt .width ($heroImg.width | default 0) -}}{{- $heroImg = . -}}{{- end -}}
-{{- end -}}
+{{- $heroImg := partial "spotify-image.html" (dict "images" $weekData.topArtistImages "width" 640) -}}
 
 {{- $topArtistSlug := "" -}}
 {{- with $weekData.top_artists -}}
@@ -49,7 +46,7 @@
 
     {{- with $heroImg.url -}}
     <div class="absolute right-0 top-0 bottom-0 w-1/2 md:w-5/12 pointer-events-none select-none">
-      <img src="{{ . }}" alt="{{ $weekData.topArtistName }}" class="w-full h-full object-cover object-top">
+      <img src="{{ . }}" width="{{ $heroImg.width }}" height="{{ $heroImg.height }}" alt="{{ $weekData.topArtistName }}" class="w-full h-full object-cover object-top">
       <div class="absolute inset-0 bg-gradient-to-r from-neutral-900 via-neutral-900/20 to-transparent"></div>
     </div>
     {{- end -}}
@@ -109,7 +106,7 @@
 
     {{- with $weekData.top_artists -}}
     <section class="wk-notch-md bg-neutral-100 dark:bg-neutral-800 p-5"
-             x-data="{ expanded: false }">
+             x-data="weeklyDisclosure">
       <div class="flex items-baseline justify-between mb-4">
         <span class="text-sm font-bold uppercase tracking-[0.18em] text-neutral-600 dark:text-neutral-300">Artists</span>
         <span class="text-sm text-neutral-600 dark:text-neutral-300 tabular-nums">{{ len . }} this week</span>
@@ -118,63 +115,21 @@
       {{- /* First 8 — always visible */ -}}
       <ol class="space-y-3">
         {{- range $i, $a := $topArtists -}}
-        {{- $img := dict -}}
-        {{- range $a.images -}}
-          {{- if and (le .width 320) (gt .width ($img.width | default 0)) -}}{{- $img = . -}}{{- end -}}
-        {{- end -}}
-        {{- if and (not $img.url) $a.images (gt (len $a.images) 0) -}}{{- $img = index $a.images 0 -}}{{- end -}}
-        {{- $pct := 0 -}}
-        {{- if gt $maxPlays 0 -}}{{- $pct = div (mul $a.plays 100) $maxPlays -}}{{- end -}}
-        <li class="flex items-center gap-3">
-          <span class="text-sm text-neutral-600 dark:text-neutral-300 w-5 text-right shrink-0 tabular-nums font-medium">{{ add $i 1 }}</span>
-          <div class="wk-notch-sm w-12 h-12 shrink-0 overflow-hidden bg-neutral-200 dark:bg-neutral-700">
-            {{- with $img.url -}}<img src="{{ . }}" alt="{{ $a.name }}" class="w-full h-full object-cover">
-            {{- else -}}<div class="w-full h-full flex items-center justify-center"><i class="fab fa-spotify text-emerald-400 text-sm"></i></div>{{- end -}}
-          </div>
-          <div class="flex-1 min-w-0">
-            <a href="{{ relURL (printf "/listening/artists/%s/" $a.slug) }}"
-               class="text-sm font-semibold hover:text-emerald-500 transition-colors truncate block leading-snug">{{ $a.name }}</a>
-            <div class="mt-1.5 h-0.5 bg-neutral-200 dark:bg-neutral-700 rounded-full overflow-hidden">
-              <div class="h-full bg-emerald-400 rounded-full" style="width: {{ $pct }}%"></div>
-            </div>
-          </div>
-          <span class="text-sm text-neutral-600 dark:text-neutral-300 shrink-0 tabular-nums">{{ $a.plays }}×</span>
-        </li>
+        {{- partial "weekly-artist-row.html" (dict "artist" $a "rank" (add $i 1) "maxPlays" $maxPlays "deferred" false) -}}
         {{- end -}}
       </ol>
 
       {{- /* Rest in a single x-show wrapper — only 1 Alpine binding */ -}}
       {{- with $moreArtists -}}
-      <div x-show="expanded" x-cloak x-transition>
+      <div id="more-artists" x-show="expanded" x-cloak x-transition>
         <ol class="space-y-3 mt-3">
           {{- range $i, $a := . -}}
-          {{- $img := dict -}}
-          {{- range $a.images -}}
-            {{- if and (le .width 320) (gt .width ($img.width | default 0)) -}}{{- $img = . -}}{{- end -}}
-          {{- end -}}
-          {{- if and (not $img.url) $a.images (gt (len $a.images) 0) -}}{{- $img = index $a.images 0 -}}{{- end -}}
-          {{- $pct := 0 -}}
-          {{- if gt $maxPlays 0 -}}{{- $pct = div (mul $a.plays 100) $maxPlays -}}{{- end -}}
-          <li class="flex items-center gap-3">
-            <span class="text-sm text-neutral-600 dark:text-neutral-300 w-5 text-right shrink-0 tabular-nums font-medium">{{ add $i 9 }}</span>
-            <div class="wk-notch-sm w-12 h-12 shrink-0 overflow-hidden bg-neutral-200 dark:bg-neutral-700">
-              {{- with $img.url -}}<img src="{{ . }}" alt="{{ $a.name }}" class="w-full h-full object-cover">
-              {{- else -}}<div class="w-full h-full flex items-center justify-center"><i class="fab fa-spotify text-emerald-400 text-sm"></i></div>{{- end -}}
-            </div>
-            <div class="flex-1 min-w-0">
-              <a href="{{ relURL (printf "/listening/artists/%s/" $a.slug) }}"
-                 class="text-sm font-semibold hover:text-emerald-500 transition-colors truncate block leading-snug">{{ $a.name }}</a>
-              <div class="mt-1.5 h-0.5 bg-neutral-200 dark:bg-neutral-700 rounded-full overflow-hidden">
-                <div class="h-full bg-emerald-400 rounded-full" style="width: {{ $pct }}%"></div>
-              </div>
-            </div>
-            <span class="text-sm text-neutral-600 dark:text-neutral-300 shrink-0 tabular-nums">{{ $a.plays }}×</span>
-          </li>
+          {{- partial "weekly-artist-row.html" (dict "artist" $a "rank" (add $i 9) "maxPlays" $maxPlays "deferred" true) -}}
           {{- end -}}
         </ol>
       </div>
-      <button @click="expanded = !expanded"
-              class="mt-4 w-full py-2 text-sm font-bold uppercase tracking-[0.18em] text-emerald-500 hover:text-emerald-400 border-t border-neutral-200 dark:border-neutral-700 transition-colors">
+      <button aria-controls="more-artists" type="button" @click="toggle" :aria-expanded="expanded" aria-expanded="false"
+              class="mt-4 w-full py-2 text-sm font-bold uppercase tracking-[0.18em] text-emerald-800 hover:underline dark:text-emerald-300 border-t border-neutral-200 dark:border-neutral-700 transition-colors">
         <span x-show="!expanded">+ {{ len . }} more artists</span>
         <span x-show="expanded" x-cloak>↑ show fewer</span>
       </button>
@@ -184,7 +139,7 @@
 
     {{- with $weekData.top_tracks -}}
     <section class="wk-notch-md bg-neutral-100 dark:bg-neutral-800 p-5"
-             x-data="{ expanded: false }">
+             x-data="weeklyDisclosure">
       <div class="flex items-baseline justify-between mb-4">
         <span class="text-sm font-bold uppercase tracking-[0.18em] text-neutral-600 dark:text-neutral-300">Tracks</span>
         <span class="text-sm text-neutral-600 dark:text-neutral-300 tabular-nums">{{ len . }} this week</span>
@@ -209,7 +164,7 @@
 
       {{- /* Rest in single wrapper */ -}}
       {{- with $moreTracks -}}
-      <div x-show="expanded" x-cloak x-transition>
+      <div id="more-tracks" x-show="expanded" x-cloak x-transition>
         <ol class="divide-y divide-neutral-200 dark:divide-neutral-700">
           {{- range $i, $t := . -}}
           <li class="flex items-start gap-2.5 py-2">
@@ -226,8 +181,8 @@
           {{- end -}}
         </ol>
       </div>
-      <button @click="expanded = !expanded"
-              class="mt-4 w-full py-2 text-sm font-bold uppercase tracking-[0.18em] text-emerald-500 hover:text-emerald-400 border-t border-neutral-200 dark:border-neutral-700 transition-colors">
+      <button aria-controls="more-tracks" type="button" @click="toggle" :aria-expanded="expanded" aria-expanded="false"
+              class="mt-4 w-full py-2 text-sm font-bold uppercase tracking-[0.18em] text-emerald-800 hover:underline dark:text-emerald-300 border-t border-neutral-200 dark:border-neutral-700 transition-colors">
         <span x-show="!expanded">+ {{ len . }} more tracks</span>
         <span x-show="expanded" x-cloak>↑ show fewer</span>
       </button>

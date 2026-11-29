@@ -54,6 +54,7 @@ copyright = '<i class="fa-regular fa-copyright"></i>  2026 benstrawbridge.com'
   showHomeTitle = true
   TocOpen = true
   loadLeaflet = false
+  leafletOnDemand = true
   # UseHugoToc = true
   # enabledebugpanel = true 
   # navbar_fixed = true
@@ -92,7 +93,7 @@ logo_firstWord = 'Ben'
   # Titillium Web stays only in the wordmark (logo_fontClass). Sizes and colors
   # live in assets/css/extended/typography.css; see docs/content/typography.md.
   [params.fonts]
-    googleFontsFamily = "Titillium+Web:wght@400;600;700&family=Atkinson+Hyperlegible+Next:wght@400;500;700"
+    disableGoogleFonts = true
   [params.twClasses]
     # The theme default adds font-titillium; typography.css sets the body face.
     body = "bg-neutral-100 text-neutral-900"
