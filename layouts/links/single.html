@@ -14,13 +14,13 @@
         {{ .Title }}
         <i class="fa-solid fa-arrow-up-right-from-square text-base flex-shrink-0"></i>
       </a>
-      <div class="mt-2 text-sm text-neutral-400 break-all">
+      <div class="mt-2 text-sm text-neutral-600 dark:text-neutral-300 break-all">
         <i class="fa-solid fa-link mr-1"></i>{{ .Params.link_url }}
       </div>
       {{- if .Params.description -}}
-      <p class="mt-3 text-neutral-600 dark:text-neutral-400">{{ .Params.description }}</p>
+      <p class="mt-3 text-neutral-600 dark:text-neutral-300">{{ .Params.description }}</p>
       {{- end -}}
-      <div class="mt-4 text-sm text-neutral-500">
+      <div class="mt-4 text-sm text-neutral-600 dark:text-neutral-300">
         <i class="fa-regular fa-calendar mr-2"></i>Added {{ .Date.Format "January 2, 2006" }}
       </div>
       {{- if .Params.tags -}}
@@ -28,7 +28,7 @@
         {{- range .Params.tags -}}
         <a
           href="{{ "/links/" | relURL }}?tag={{ . | urlquery }}"
-          class="px-3 py-1 bg-neutral-100 text-neutral-600 dark:bg-neutral-800 dark:text-neutral-400 rounded text-sm hover:bg-neutral-200 dark:hover:bg-neutral-700"
+          class="px-3 py-1 bg-neutral-100 text-neutral-600 dark:bg-neutral-800 dark:text-neutral-300 rounded text-sm hover:bg-neutral-200 dark:hover:bg-neutral-700"
         >#{{ . }}</a>
         {{- end -}}
       </div>

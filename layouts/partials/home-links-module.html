@@ -36,14 +36,14 @@
              class="text-rose-600 hover:text-rose-800 dark:text-rose-400 dark:hover:text-rose-200 font-medium text-sm leading-snug line-clamp-2 flex-1">
             {{- .Title -}}
           </a>
-          <i class="fa-solid fa-arrow-up-right-from-square text-xs text-neutral-400 shrink-0 mt-0.5"></i>
+          <i class="fa-solid fa-arrow-up-right-from-square text-sm text-neutral-600 dark:text-neutral-300 shrink-0 mt-0.5"></i>
         </div>
-        <div class="mt-1 text-xs text-neutral-400">{{ .Date.Format "Jan 2, 2006" }}</div>
+        <div class="mt-1 text-sm text-neutral-600 dark:text-neutral-300">{{ .Date.Format "Jan 2, 2006" }}</div>
         {{- with $visibleTags }}
         <div class="mt-1.5 flex flex-wrap gap-1">
           {{- range first 3 . }}
           <a href="{{ "/links/" | relURL }}?tag={{ . | urlquery }}"
-             class="px-1.5 py-0.5 text-xs bg-neutral-100 text-neutral-500 dark:bg-neutral-800 dark:text-neutral-400 rounded hover:bg-rose-100 hover:text-rose-600 dark:hover:bg-rose-900 dark:hover:text-rose-300 transition-colors"
+             class="px-1.5 py-0.5 text-sm bg-neutral-100 text-neutral-600 dark:bg-neutral-800 dark:text-neutral-300 rounded hover:bg-rose-100 hover:text-rose-600 dark:hover:bg-rose-900 dark:hover:text-rose-300 transition-colors"
           >#{{ . }}</a>
           {{- end }}
         </div>

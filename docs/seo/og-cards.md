@@ -5,6 +5,9 @@ under `assets/images/og/generated/` and tracked in `manifest.json` there
 (1,575 cards as of 2026-10-04). Hugo can't composite images like this, so a
 card is a **screenshot of a Hugo-rendered page**.
 
+> **Planned (2026-11-29):** listening and genre cards move out of git to a
+> free card Worker. See [og-cards-worker-plan.md](og-cards-worker-plan.md).
+
 ## Pipeline
 
 1. The `OGCard` output format (`config/_default/hugo.toml`) renders

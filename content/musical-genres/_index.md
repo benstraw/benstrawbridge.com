@@ -9,7 +9,11 @@ cardImagePosition = "center"
 tags = ["musical-genres"]
 # showTOC = true
 
+# The tagline under the wordmark, in the header and on OG cards. Set here
+# for this page and in the cascade for everything under it.
+logo_tagline = "MUSIC BRAIN"
 [cascade]
+  logo_tagline = "MUSIC BRAIN"
   sectionTitle = "Benstraw's Music Brain"
   homeFeatureIcon = "fa-solid fa-headphones"
   featured_image = "musical-genre_featured.webp"

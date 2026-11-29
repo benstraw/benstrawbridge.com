@@ -17,6 +17,7 @@ with PostHog and Google Search Console.
 | | [development/checks.md](development/checks.md) | pushing — the quality gates and what each one guards |
 | Content | [content/sections.md](content/sections.md) | adding or moving content; archetypes, front matter, taxonomies |
 | | [content/writing-style.md](content/writing-style.md) | writing a post, link, trail, doc, code comment or commit message |
+| | [content/typography.md](content/typography.md) | changing fonts, text sizes or text colors |
 | | [content/walking-tour-guide-spec.md](content/walking-tour-guide-spec.md) | building a `/trails/` page (also the `new-walking-tour` command) |
 | Theme | [theme/ryder-forks.md](theme/ryder-forks.md) | bumping Ryder, or editing a forked partial |
 | | [theme/ryder-issue-footer-taxonomy.md](theme/ryder-issue-footer-taxonomy.md) | filing the upstream taxonomy issue (draft) |

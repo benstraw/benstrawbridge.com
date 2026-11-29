@@ -56,6 +56,16 @@ not templates — several are decided by fallback chains.
   used to paginate 24 per page (pages 1–40). Rules in `static/_redirects` send
   `page/1/` to `/listening/artists/` and every other `page/:n/` to
   `/listening/a-z/`. Don't remove them when "cleaning up" the redirects file.
+- **`/musical-genres/<genre>/` pages never drop out once published.** Spotify
+  re-tags artists (E-40 went from "west coast rap" to "west coast hip hop"),
+  which used to delete the old genre's term page and turn ranked URLs into 404s
+  (`/musical-genres/west-coast-rap/` had 142 impressions in 180 days when it
+  went). Each artist page now carries its current genres plus every genre it
+  has ever had, from the append-only `data/spotify/genre_history.json`
+  ([data/spotify-listening.md](../data/spotify-listening.md#genre-pages-never-drop-out)).
+  Never remove entries from that file. `npm run test:genre-pages` (after a
+  build) fails if any genre in it has no page. A 301 in `static/_redirects` is
+  only for a genre that truly can't be kept.
 
 ## Redirects vs aliases
 

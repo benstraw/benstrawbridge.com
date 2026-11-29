@@ -84,7 +84,14 @@ logo_firstWord = 'Ben'
   [params.author]
     email = 'ben@benstrawbridge.com'
     name = 'Ben Strawbridge'
+  # Typography (2026-11 refresh): reading text is Atkinson Hyperlegible Next;
+  # Titillium Web stays only in the wordmark (logo_fontClass). Sizes and colors
+  # live in assets/css/extended/typography.css; see docs/content/typography.md.
+  [params.fonts]
+    googleFontsFamily = "Titillium+Web:wght@400;600;700&family=Atkinson+Hyperlegible+Next:wght@400;500;700"
   [params.twClasses]
+    # The theme default adds font-titillium; typography.css sets the body face.
+    body = "bg-neutral-100 text-neutral-900"
     headerBackgroundFrameOuter = "bg-gradient-to-r to-sky-300 from-indigo-300 dark:from-violet-950 dark:to-gray-900 border-b border-fuchsia-600 text-violet-950 dark:text-neutral-100"
     headerBackgroundFrameInner = "bg-header-sunset-sf-coke dark:bg-header-artist-date-two h-[200px] sm:h-[250px] bg-cover bg-bottom"
     footerBackground = "bg-gradient-to-r from-slate-950 via-neutral-950 to-zinc-900 border-emerald-500"
