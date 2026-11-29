@@ -1,6 +1,7 @@
 +++
 title = 'Hiking'
 date = 2024-03-13T11:21:29-07:00
+description = "The old hiking section. The trail guides now live under Trails, with maps, parking, and stop-by-stop walks starting in Westchester and Playa Vista."
 cardImage = "ben-rhys-bishop-peak.jpg"
 cardImageAlt = "Ben and Rhys at the top of Bishop Peak"
 cardImagePosition = "center"
@@ -15,6 +16,8 @@ listRecursive = true
     headerBackgroundFrameInner = "bg-[url('/images/header-bg/ben-mt-wilson-summit-by-thomas.webp')] bg-cover bg-bottom h-[300px]"
     headerBackgroundFrameOuter = "bg-gradient-to-r from-blue-600 to-violet-600 text-neutral-200"
 +++
+
+> The trail guides have moved to [Trails](/trails/): maps, parking, and stop-by-stop walks, starting in Westchester and Playa Vista.
 
   {{< picture
     alt="Ben and Rhys on Bishop Peak"

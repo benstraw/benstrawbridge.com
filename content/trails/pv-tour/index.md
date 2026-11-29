@@ -4,6 +4,8 @@ date = 2026-03-22
 lastmod = 2026-04-02
 description = "A self-guided walking tour of Playa Vista's best parks and green spaces — with maps, dog park reviews, parking tips, and the local's guide to parking for Bluff Creek Trail."
 tour = true
+area = "local"
+weight = 2
 gpx = "playa-vista-parks-walking-tour.gpx"
 # The full title wraps to two lines on the OG card and crowds the map.
 ogTitleText = "Playa Vista Parks Walking Tour"
@@ -211,15 +213,15 @@ The park is still technically inside Playa Vista despite feeling like it's been 
 
 *Crescent Park Drive, Playa Vista, CA 90094*
 
-{{< float-pic src="images/crescent-park.jpg" overlay="images/bs_full_wordmark.png" alt="Crescent Park, ringed by apartment towers on all sides" title="Crescent Park, ringed by apartment towers on all sides" >}}
+{{< float-pic src="images/crescent-park.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="Crescent Park, ringed by apartment towers on all sides" title="Crescent Park, ringed by apartment towers on all sides" >}}
 
 Crescent Park is the one that surprises people. It's a long, curved green space surrounded on all sides by 5–6 story apartment buildings — which is unusual enough for this part of LA that it reads almost like a New York pocket park. The street wraps all the way around it with parking on both sides, and those spots are often available even when the Sports Park lot is full.
 
 The park has three promenades — Spyglass Park, Vista Park, and Sunset Park — that jut out from the main green toward Lincoln Boulevard, each one overlooking the Ballona Wetlands. The wetlands are the largest remaining migratory bird stopover in this part of the country. The viewpoints have benches and at least one has a fixed telescope for bird spotting; one arm has an oversized public hammock.
 
-{{< float-pic src="images/crescent-park-hammock.jpg" overlay="images/bs_full_wordmark.png" alt="The public hammock on one of Crescent Park's wetland promenades" title="The public hammock on one of Crescent Park's wetland promenades">}}
+{{< float-pic src="images/crescent-park-hammock.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="The public hammock on one of Crescent Park's wetland promenades" title="The public hammock on one of Crescent Park's wetland promenades">}}
 
-{{< float-pic src="images/crescent-park-japanese-house.jpg" overlay="images/bs_full_wordmark.png" alt="Japanese-style structure along the Crescent Park promenade" title="Japanese-style structure along the Crescent Park promenade" >}}
+{{< float-pic src="images/crescent-park-japanese-house.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="Japanese-style structure along the Crescent Park promenade" title="Japanese-style structure along the Crescent Park promenade" >}}
 
 On the south side of the park there's a free public putting green — bring a putter and a ball, no reservation required. One of the promenades even has a chess set structure for kids.
 
@@ -235,7 +237,7 @@ This is also a good parking backup for the Bluff Creek Trail. Street parking cir
 
 The Sports Park sits at the corner of Lincoln Boulevard and Playa Vista Boulevard and is the largest public park in the neighborhood. The main feature is a full competition-size soccer field with professional artificial turf, prepainted for youth configurations that subdivide it into two or four smaller fields. There's also a baseball diamond, a playground with outdoor musical instruments (genuinely noisy, genuinely fun for kids), and the last two surviving tennis courts in Playa Vista — the rest having been converted to pickleball.
 
-{{< float-pic src="images/world-trail.jpg" overlay="images/bs_full_wordmark.png" alt="The Bluff Creek Trail path near the Lincoln Boulevard trailhead" title="The Bluff Creek Trail path near the Lincoln Boulevard trailhead" >}}
+{{< float-pic src="images/world-trail.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="The Bluff Creek Trail path near the Lincoln Boulevard trailhead" title="The Bluff Creek Trail path near the Lincoln Boulevard trailhead" >}}
 
 The free parking lot off Lincoln is the largest in PV but fills completely during soccer events. The [Bluff Creek Trail](/trails/bluff-creek-trail/) enters from the south side of the park, where the path runs along the creek below the LMU bluff. That lower trail through the Ballona Wetlands extension is closed to foot traffic — it's an ecological preserve — so stay on the main path. For birders: the park sits directly across Lincoln from the large Ballona Wetlands ecological preserve, and you often see migratory species overhead.
 
@@ -247,11 +249,11 @@ Playa Vista Elementary (LAUSD) sits between the Sports Park and Ballona Discover
 
 *Near Playa Vista Elementary, Playa Vista Boulevard, Playa Vista, CA 90094*
 
-{{< float-pic src="images/discovery-park.jpg" overlay="images/bs_full_wordmark.png" alt="Ballona Discovery Park's native plant trail" title="Ballona Discovery Park's native plant trail" >}}
+{{< float-pic src="images/discovery-park.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="Ballona Discovery Park's native plant trail" title="Ballona Discovery Park's native plant trail" >}}
 
 Ballona Discovery Park is where the tour shifts from neighborhood-green to actual ecological content. Built in collaboration with the Friends of Ballona Wetlands, it functions as an interpretive space — native plants labeled throughout, informational panels on the Tongva people who lived on this land (including a sculpture honoring the village of Guashna), and exhibits designed to be touched and climbed on, not just read.
 
-{{< float-pic src="images/discovery-park-world-trail.jpg" overlay="images/bs_full_wordmark.png" alt="WorldTour outdoor fitness station at Ballona Discovery Park" title="WorldTour outdoor fitness station at Ballona Discovery Park">}}
+{{< float-pic src="images/discovery-park-world-trail.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="WorldTour outdoor fitness station at Ballona Discovery Park" title="WorldTour outdoor fitness station at Ballona Discovery Park">}}
 
 Despite being compact, it feels like a woodsy nature trail rather than a neighborhood park. The path winds through dense plantings and on a morning with low light it reads as remarkably removed from the apartment buildings 50 feet away. The parallel bars and dip station here are part of the WorldTour outdoor fitness system that runs through several stops on this walk — beginner through advanced instructions on each station.
 
@@ -261,7 +263,7 @@ Despite being compact, it feels like a woodsy nature trail rather than a neighbo
 
 *12334 Bluff Creek Drive, Playa Vista, CA 90094*
 
-{{< float-pic src="images/rhys-magnet-pv-trail.jpg" overlay="images/bs_full_wordmark.png" alt="Rhys on the approach path to Oberreider Dog Park" title="Rhys on the approach path to Oberreider Dog Park" >}}
+{{< float-pic src="images/rhys-magnet-pv-trail.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="Rhys on the approach path to Oberreider Dog Park" title="Rhys on the approach path to Oberreider Dog Park" >}}
 
 Oberreider is the best dog park in Playa Vista, and it's not particularly close. The surface is wood chips (not artificial turf), which makes it cooler underfoot in summer and easier on older dogs. Dogs move differently here than at the turf parks — more running, more sniffing, less standing around. My dog Rhys has been coming here since he was a puppy.
 
@@ -269,7 +271,7 @@ Along the path approaching Oberreider, several viewing balconies jut out over th
 
 The park used to have a tennis court. It doesn't anymore — first casualty of the pickleball wars. The two basketball courts on the same parcel are back-to-back half courts, rims facing away from each other.
 
-{{< float-pic src="images/oberreider-basketball-court.jpg" overlay="images/bs_full_wordmark.png" alt="Back-to-back half courts adjacent to Oberreider Dog Park" title="Back-to-back half courts adjacent to Oberreider Dog Park">}}
+{{< float-pic src="images/oberreider-basketball-court.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="Back-to-back half courts adjacent to Oberreider Dog Park" title="Back-to-back half courts adjacent to Oberreider Dog Park">}}
 
 ---
 
@@ -277,13 +279,13 @@ The park used to have a tennis court. It doesn't anymore — first casualty of t
 
 *Bluff Creek Drive at Seabreeze Park Drive, Playa Vista, CA 90094*
 
-{{< float-pic src="images/randy-johnson-park.jpg" overlay="images/bs_full_wordmark.png" alt="Randy Johnson Park, along the eastern edge of Bluff Creek" title="Randy Johnson Park, along the eastern edge of Bluff Creek" >}}
+{{< float-pic src="images/randy-johnson-park.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="Randy Johnson Park, along the eastern edge of Bluff Creek" title="Randy Johnson Park, along the eastern edge of Bluff Creek" >}}
 
 Randy Johnson Park runs along the eastern edge of Bluff Creek itself, which is fenced off as a protected ecosystem — no entry into the riparian zone, but you can stand right at the edge and hear the frogs, watch the birds, and look into the actual creek corridor in a way that feels rare for a neighborhood park in Los Angeles.
 
 The park has two playgrounds (one for younger kids with climbing rocks, one older-kids structure with monkey bars), pull-up and push-up bars as part of the WorldTour fitness system, four bathrooms, a water fountain, and multiple separate picnic areas. Geometric wooden shade sculptures are scattered through the space. The main soccer field here is Bluff Creek Field — professional-grade artificial turf, reserved by club teams, impeccably maintained. The dog park at this end is what I call "the bubble park" for its three large artificial hills inside the fenced area; dogs love running them. The stream feature that runs through the middle is charming in concept — skip letting your dog wade in it.
 
-{{< float-pic src="images/bluff-creek-dog-park.jpg" overlay="images/bs_full_wordmark.png" alt="The bubble park dog area at Randy Johnson Park, with Bluff Creek Field behind" title="The bubble park dog area at Randy Johnson Park, with Bluff Creek Field behind">}}
+{{< float-pic src="images/bluff-creek-dog-park.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="The bubble park dog area at Randy Johnson Park, with Bluff Creek Field behind" title="The bubble park dog area at Randy Johnson Park, with Bluff Creek Field behind">}}
 
 ---
 
@@ -291,13 +293,13 @@ The park has two playgrounds (one for younger kids with climbing rocks, one olde
 
 *McConnell Avenue at Runway Drive, Playa Vista, CA 90094*
 
-{{< float-pic src="images/the-lawn-picnic.jpg" overlay="images/bs_full_wordmark.png" alt="Picnic area at The Lawn" title="Picnic area at The Lawn">}}
+{{< float-pic src="images/the-lawn-picnic.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="Picnic area at The Lawn" title="Picnic area at The Lawn">}}
 
 The Lawn sits directly across from The Runway — Playa Vista's outdoor mall, which runs along the main commercial strip and has a Whole Foods, CVS, Cedars-Sinai urgent care, dance studios, and a stretch of restaurants. The Lawn is the park counterpart to all of that: a long green strip that splits into two halves on either side of the street, one natural grass and one artificial turf.
 
 There's a small duck pond here that attracts more birds than you'd expect for a park this close to a shopping center. The playground is one of the bigger setups in the neighborhood — a genuinely large jungle gym apparatus that draws kids from well outside the immediate blocks.
 
-{{< float-pic src="images/the-lawn.jpg" overlay="images/bs_full_wordmark.png" alt="The Lawn, across from The Runway shopping strip" title="The Lawn, across from The Runway shopping strip" >}}
+{{< float-pic src="images/the-lawn.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="The Lawn, across from The Runway shopping strip" title="The Lawn, across from The Runway shopping strip" >}}
 
 The Runway wraps around the east end of Millennium Town Center, and the private Resort facility faces the park from across McConnell Avenue.
 
@@ -309,7 +311,7 @@ The Runway wraps around the east end of Millennium Town Center, and the private 
 
 Just off The Runway and next to the private residential club called The Resort — indoor pool, gym, residents only — this small park is easy to overlook. There's not much to it: a nice patch of green, good benches, a pleasant few minutes in a quiet spot between the commercial activity of The Runway and the residential towers. It earns its place on the route as a breath between the denser stops on the east side of the tour.
 
-{{< float-pic src="images/the-resort.jpg" overlay="images/bs_full_wordmark.png" alt="The Resort Park, a quiet green next to The Runway" title="The Resort Park, a quiet green next to The Runway" >}}
+{{< float-pic src="images/the-resort.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="The Resort Park, a quiet green next to The Runway" title="The Resort Park, a quiet green next to The Runway" >}}
 
 ---
 
@@ -317,11 +319,11 @@ Just off The Runway and next to the private residential club called The Resort �
 
 *Fountain Park Drive between Seabreeze Park Drive & McConnell Avenue, Playa Vista, CA 90094*
 
-{{< float-pic src="images/hammock-lane.jpg" overlay="images/bs_full_wordmark.png" alt="Hammock Lane, tucked between condo rows" title="Hammock Lane, tucked between condo rows" >}}
+{{< float-pic src="images/hammock-lane.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="Hammock Lane, tucked between condo rows" title="Hammock Lane, tucked between condo rows" >}}
 
 Head north from The Resort Park and you drop into Hammock Lane — a narrow linear park tucked between condo rows that most non-residents walk right past because the only entry is through a gap between buildings that doesn't look like a park entrance from the street. It's small and genuinely quiet even on busy days.
 
-{{< float-pic src="images/the-resort-sculpture.jpg" overlay="images/bs_full_wordmark.png" alt="Bronze relief map of Playa Vista, embedded in Hammock Lane" title="Bronze relief map of Playa Vista, embedded in Hammock Lane">}}
+{{< float-pic src="images/the-resort-sculpture.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="Bronze relief map of Playa Vista, embedded in Hammock Lane" title="Bronze relief map of Playa Vista, embedded in Hammock Lane">}}
 
 The detail that makes it worth stopping: there's a small bronze relief sculpture here of Barry Allen Burkis, the developer behind Playa Vista — depicted with his shoes and studying materials, a low-key memorial that most people never notice. There's also a relief map sculpture of the entire neighborhood, every building rendered in miniature, embedded right there in the lane. If you're doing this walk with someone who grew up in PV, mention either one and watch them immediately know exactly where it is.
 

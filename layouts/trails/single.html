@@ -90,7 +90,7 @@
     color: #4ade80 !important; /* green-400 */
   }
 
-  /* ── "About This Tour" info card ─────────────────────────────────── */
+  /* ── "About This …" info card ─────────────────────────────────── */
   .trail-about-section {
     background-color: #f9fafb; /* neutral-50 */
     border: 1px solid #e5e7eb; /* neutral-200 */
@@ -121,40 +121,42 @@
     border-bottom-color: #064e3b;
   }
 
-  /* Make the about-section list look like a specs table */
+  /* Specs table: one row per fact, label on the left, value on the right.
+     The JS below builds the rows from "**Label:** value" lines or a bullet list. */
   .trail-about-section ul {
     list-style: none !important;
     padding: 0 !important;
     margin: 0 !important;
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 0.35rem;
-  }
-
-  @media (min-width: 640px) {
-    .trail-about-section ul {
-      grid-template-columns: 1fr 1fr;
-    }
   }
 
   .trail-about-section ul li {
-    font-size: 0.9rem;
-    padding: 0.4rem 0;
-    border-bottom: 1px solid #f3f4f6;
-    display: flex;
-    align-items: flex-start;
-    gap: 0.5rem;
+    display: grid;
+    grid-template-columns: 6.5rem 1fr;
+    column-gap: 1rem;
+    align-items: baseline;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    padding: 0.55rem 0;
+    margin: 0 !important;
+    border-bottom: 1px solid #e5e7eb;
   }
 
-  .trail-about-section ul li::before {
-    content: "→";
+  .trail-about-section ul li::before { content: none !important; }
+  .trail-about-section ul li:last-child { border-bottom: 0; padding-bottom: 0; }
+
+  .trail-about-section .about-label {
     color: #2D6A4F;
     font-weight: 700;
-    flex-shrink: 0;
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
   }
 
-  .dark .trail-about-section ul li {
-    border-bottom-color: #262626;
+  .dark .trail-about-section .about-label { color: #4ade80; }
+  .dark .trail-about-section ul li { border-bottom-color: #262626; }
+
+  @media (min-width: 640px) {
+    .trail-about-section ul li { grid-template-columns: 9rem 1fr; }
   }
 
   /* ── Stops section H2 ─────────────────────────────────────────────── */
@@ -396,7 +398,7 @@
     {{/*
       We post-process .Content with JS to:
         1. Wrap the "Where to Park" H2 + its content in .trail-parking-section
-        2. Wrap the "About This Tour" H2 + its content in .trail-about-section
+        2. Wrap the "About This …" H2 (Tour, Trail, Walk, Loop, Path) + its content in .trail-about-section
       This avoids duplicating logic in the template or requiring shortcodes.
     */}}
 
@@ -447,7 +449,33 @@
   // Wrap FAQ first so "Where to Park" h2 is still a direct child when parking wraps
   wrapSection('Frequently Asked Questions', 'trail-faq-section');
   wrapSection('Where to Park', 'trail-parking-section');
-  wrapSection('About This Tour', 'trail-about-section');
+  wrapSection('About This', 'trail-about-section');
+
+  // Build the specs rows. Pages write the facts either as a bullet list or as
+  // "**Label:** value" lines in one paragraph (soft line breaks); normalize both.
+  (function() {
+    const card = content.querySelector('.trail-about-section');
+    if (!card) return;
+    card.querySelectorAll(':scope > p').forEach(function(p) {
+      if (!p.querySelector('strong')) return;
+      const ul = document.createElement('ul');
+      p.innerHTML.split(/\n(?=\s*<strong>)/).forEach(function(chunk) {
+        const li = document.createElement('li');
+        li.innerHTML = chunk.trim();
+        ul.appendChild(li);
+      });
+      p.replaceWith(ul);
+    });
+    card.querySelectorAll('li').forEach(function(li) {
+      const label = li.firstElementChild;
+      if (!label || label.tagName !== 'STRONG') return;
+      label.className = 'about-label';
+      label.textContent = label.textContent.replace(/:\s*$/, '');
+      const val = document.createElement('span');
+      while (label.nextSibling) val.appendChild(label.nextSibling);
+      li.appendChild(val);
+    });
+  })();
 
   // ── Convert FAQ h3+p pairs into accordion items ──────────────────────
   var faqSection = content.querySelector('.trail-faq-section');
