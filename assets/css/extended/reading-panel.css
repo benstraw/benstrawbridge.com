@@ -61,8 +61,13 @@ div:has(> #trail-content-raw) {
 /* Text blocks cap at about 68 characters and center in the sheet; photos,
    maps, tables and the trail's boxed sections keep the full width. Only
    direct children of the prose (and of the theme's .content wrapper), so
-   nested lists and boxed sections are left alone. */
+   nested lists and boxed sections are left alone.
+
+   The cap is in body-text units, not `ch`: `ch` resolves against each
+   element's own font size, so a 68ch h2 was ~1.5x wider than a 68ch
+   paragraph and centered on a different line, leaving headings looking
+   left-aligned. 37.75em of body text is 68 Atkinson zeros. */
 :is(.prose, .prose > .content) > :is(p, ul, ol, h2, h3, h4, h5, h6, blockquote, dl, pre, hr) {
-  max-width: 68ch;
+  max-width: calc(var(--type-body-size) * 37.75);
   margin-inline: auto;
 }
