@@ -26,7 +26,7 @@ keywords = ["Bluff Trail", "Bluff Trail Playa del Rey", "One Westbluff trail", "
 [[markers]]
   name = "Neighborhood entrance"
   kind = "access"
-  lat = 33.96482
+  lat = 33.96487
   lon = -118.42851
 
 [geo]
