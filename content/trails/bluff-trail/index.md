@@ -12,21 +12,21 @@ tags = ["Bluff-Trail", "Dog-Friendly", "Playa-del-Rey", "Westchester"]
 images = ["images/wetlands-sunset.jpg"]
 keywords = ["Bluff Trail", "Bluff Trail Playa del Rey", "One Westbluff trail", "LMU bluff walk", "Westchester walk with ocean views", "dog-friendly trail Playa del Rey"]
 [[markers]]
-  name = "Start (Lincoln Blvd end)"
+  name = "Start"
   kind = "start"
   lat = 33.96483
   lon = -118.42638
 
 [[markers]]
-  name = "Other end"
+  name = "End"
   kind = "finish"
   lat = 33.96499
   lon = -118.43175
 
 [[markers]]
-  name = "Neighborhood entrance (South Ocean Bluff Dr)"
+  name = "Neighborhood entrance"
   kind = "access"
-  lat = 33.96464
+  lat = 33.96482
   lon = -118.42851
 
 [geo]
