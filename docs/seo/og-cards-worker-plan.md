@@ -22,9 +22,29 @@ them from that Worker, so every card URL stays exactly what it is today.
   2026-08-03 and 2026-11-23), 52 weeks and new genres. At about 78 KB a card,
   that's about 57 MB a year.
 
-Authored pages, trails included, keep committed cards (87 files, 8 MB). Trail
-cards need map tiles, and it's unproven that a GitHub runner can load them
-(see [og-cards.md](og-cards.md#trail-cards-generate-locally)).
+## What stays in git, and when it should move
+
+Authored pages keep committed cards: 87 files and 8 MB (projects 36,
+posts 20, trails 10, and section and taxonomy pages). They're a different kind
+of file:
+
+- **They only change when Ben edits.** Six commits touched them between
+  2026-09-13 and 2026-11-28. A weekly sync changes none of them.
+- **The card is live the moment the post is.** It's committed with the post, so
+  the first deploy already has it. If cards were generated after the push, a
+  new post would ship with the generic card. Facebook, LinkedIn and Slack cache
+  the first image they see, so sharing a post right after publishing would
+  stick the generic card to that share.
+- **Cards can be reviewed before publishing.** A branch preview and
+  `og:review-preview` show the real card in the PR. Remote cards are generated
+  only from `main`.
+- **Trail cards need map tiles.** No one has tested whether a GitHub runner
+  can load them ([og-cards.md](og-cards.md#trail-cards-generate-locally)).
+
+Move them too (phase 6) once all of these hold: a trail card renders on a
+GitHub runner; the card workflow starts a site rebuild after deploying new
+cards, so a new post gets its card within minutes; and Ben accepts that cards
+don't appear in PR previews, or the workflow also deploys preview cards.
 
 ## Why not R2
 
@@ -48,7 +68,7 @@ cards ever stop being regenerable from git.
 | --- | --- | --- |
 | Card Worker static assets | 20,000 files per version, 25 MiB per file; [asset requests "free and unlimited"](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/) | ~1,700 files now, +~730 a year: about 25 years of room |
 | Workers Free daily request limit (100,000) | Doesn't apply to asset-only requests | No Worker script, so nothing counts |
-| GitHub Actions | Standard runners are free for public repos (confirm in phase 0) | Weekly sync plus occasional template pushes |
+| GitHub Actions | Standard runners are [free for public repos](https://docs.github.com/en/billing/concepts/product-billing/github-actions) | Weekly sync plus occasional template pushes |
 | Actions cache | 10 GB per repo; entries unused for 7 days are evicted | ~130 MB, read and written every week |
 | Workers Builds | 3,000 build minutes a month, 20-minute timeout | The main build gains a download of ~130 MB (measure in phase 3) |
 
@@ -152,10 +172,55 @@ shrink the 306 MB already in history. Rewriting history (`git filter-repo`
 plus a force push) would, but GitHub keeps PR refs, so the remote barely
 shrinks. Don't do it without Ben deciding to.
 
+## Phase 0: credentials (Ben)
+
+Only phase 4 needs these. Phases 1–3 can use `npx wrangler login` on the Mac.
+
+**Cloudflare account API token.** Use an account API token, not a user token.
+Cloudflare calls account tokens
+"[ideal for scenarios like CI/CD](https://developers.cloudflare.com/fundamentals/api/get-started/account-owned-tokens/)",
+and they keep working if user logins change.
+
+1. Open [Account API tokens](https://dash.cloudflare.com/?to=/:account/api-tokens)
+   (dashboard: **Manage account** → **Account API tokens**) → **Create Token**.
+2. Start from the **Edit Cloudflare Workers** template
+   ([template permissions](https://developers.cloudflare.com/fundamentals/api/reference/template/)).
+   It grants more than a deploy needs. Delete these rows: Workers R2 Storage,
+   Workers KV Storage, Workers Tail and Workers Routes. Keep **Workers Scripts:
+   Edit** and **Account Settings: Read**. Cloudflare doesn't publish a minimum
+   permission list for `wrangler deploy`. If the first deploy fails with an
+   authentication error, add rows back one at a time.
+3. Name it `benstrawbridge-og deploy (GitHub Actions)`. Leave the expiration
+   empty or set a reminder.
+4. **Continue to summary** → **Create Token**. Copy the `cfat_…` value now; it
+   is shown only once.
+
+**Account ID.** In the dashboard press `Cmd+K`, type `Copy account ID` and pick
+it. Or use **Workers & Pages** → **Account Details** → copy next to
+**Account ID**
+([how to find it](https://developers.cloudflare.com/fundamentals/account/find-account-and-zone-ids/)).
+
+**GitHub secrets.** Both are repository secrets, as Cloudflare's
+[GitHub Actions guide](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/)
+expects.
+
+- In the browser:
+  [repo Settings → Secrets and variables → Actions](https://github.com/benstraw/benstrawbridge.com/settings/secrets/actions)
+  → **New repository secret**, once for `CLOUDFLARE_API_TOKEN` and once for
+  `CLOUDFLARE_ACCOUNT_ID`.
+- Or with the CLI, which prompts for the value so it never lands in shell
+  history: `gh secret set CLOUDFLARE_API_TOKEN --repo benstraw/benstrawbridge.com`,
+  then the same for `CLOUDFLARE_ACCOUNT_ID`. Check with
+  `gh secret list --repo benstraw/benstrawbridge.com`.
+
+Never paste the token into a chat, a commit or a file. Actions minutes on
+standard runners are
+[free for public repositories](https://docs.github.com/en/billing/concepts/product-billing/github-actions),
+and this repo is public.
+
 ## Phases
 
-0. **Ben:** create the Cloudflare API token and add both GitHub secrets.
-   Confirm free Actions minutes for public repos on GitHub's billing page.
+0. **Ben:** the credentials above.
 1. Create the card Worker and do a first deploy from a full local
    `og:generate --remote --force`. Check a few URLs on `*.workers.dev`.
 2. Generator `--remote` mode, tests in `og.test.mjs`, `.gitignore`.
@@ -166,8 +231,8 @@ shrinks. Don't do it without Ben deciding to.
 4. Workflows. Test with `workflow_dispatch`, then watch one real Monday sync.
 5. Delete the cards from git. Update `og-cards.md`, `spotify-listening.md`,
    `cloudflare.md`, `ci-and-automation.md` and `checks.md`. Delete this page.
-6. Optional: run a trail card on a GitHub runner. If tiles load, consider
-   moving every card.
+6. Authored cards, when the conditions in "What stays in git" hold: test a
+   trail card on a GitHub runner, add the post-deploy rebuild, then move them.
 
 ## Rollback
 
