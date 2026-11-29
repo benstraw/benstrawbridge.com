@@ -67,4 +67,4 @@ This trail is flexible. Start at either end and walk out and back, or start in t
 
 ## Bluff Trail or Bluff Creek Trail?
 
-The two are easy to mix up because they are close together and both follow the bluff above the wetlands. The Bluff Trail is the western one, below One Westbluff. For the longer 4-mile loop with the dog parks and the three access points, see the [Bluff Creek Trail](/trails/bluff-creek-trail/). To pair a walk here with a day in the neighborhood, the [Playa Vista Parks Walking Tour](/trails/pv-tour/) covers the parks below the bluffs.
+The two are easy to mix up because they are close together and both follow the bluff above the wetlands. The Bluff Trail is the western one, below One Westbluff. For the longer 4.5-mile loop with the dog parks and the three access points, see the [Bluff Creek Trail](/trails/bluff-creek-trail/). To pair a walk here with a day in the neighborhood, the [Playa Vista Parks Walking Tour](/trails/pv-tour/) covers the parks below the bluffs.

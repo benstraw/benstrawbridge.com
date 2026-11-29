@@ -2,7 +2,7 @@
 title = "Bluff Creek Trail"
 date = 2026-04-01
 lastmod = 2026-04-02
-description = "A 4-mile loop trail on the bluffs below LMU with mountain, ocean, and city views — plus access points, parking, and dog-friendly info."
+description = "A 4.5-mile loop trail on the bluffs below LMU with mountain, ocean, and city views — plus access points, parking, and dog-friendly info."
 gpx = "Bluff Creek Trail.gpx"
 tour = true
 area = "local"
@@ -43,7 +43,7 @@ keywords = ["Bluff Creek Trail", "Bluff Creek Trail Los Angeles", "LMU trail", "
   lon = -118.42070
 +++
 
-The Bluff Creek Trail is a mostly flat, partially paved path that traverses the bluff just below LMU, on the border between Westchester and [Playa Vista](/trails/pv-tour/). It works best as a 4-mile loop — a couple miles on the trail, then a couple miles walking back through Playa Vista past Oberreider park. Accessible from three points: the end of Dunbarton Avenue, across from the Annenberg PetSpace on Bluff Creek Drive, and near the fountain on Lincoln Boulevard. Views include snow-covered mountains on one side, the ocean on the other, and at one spot the Hollywood Sign. The lower trail through the wetlands is closed to foot traffic year-round.
+The Bluff Creek Trail is a mostly flat, partially paved path that traverses the bluff just below LMU, on the border between Westchester and [Playa Vista](/trails/pv-tour/). It works best as a 4.5-mile loop — a couple miles on the trail, then a couple miles walking back through Playa Vista past Oberreider park. Accessible from three points: the end of Dunbarton Avenue, across from the Annenberg PetSpace on Bluff Creek Drive, and near the fountain on Lincoln Boulevard. Views include snow-covered mountains on one side, the ocean on the other, and at one spot the Hollywood Sign. The lower trail through the wetlands is closed to foot traffic year-round.
 
 <!--more-->
 
@@ -51,7 +51,7 @@ The Bluff Creek Trail is a mostly flat, partially paved path that traverses the 
 
 ## About This Trail
 
-**Distance:** ~4 miles (loop)
+**Distance:** 4.47 miles (loop)
 **Difficulty:** Easy to moderate — mostly flat, partially paved/dirt
 **Dog-friendly:** Yes — connects to multiple off-leash dog parks in Playa Vista
 **Access points:** Dunbarton Avenue (Westchester), Bluff Creek Drive (PetSpace), Lincoln Boulevard (Sports Park)
@@ -60,7 +60,7 @@ The Bluff Creek Trail is a mostly flat, partially paved path that traverses the 
 
 ## AKA LMU Trail, AKA Westchester fireroad trail
 
-The Bluff Creek Trail is a 4-mile loop that can be accessed from three locations:
+The Bluff Creek Trail is a 4.5-mile loop that can be accessed from three locations:
 
 1. **Dunbarton Avenue**: Drive to the end of Dunbarton Avenue in Westchester, where the road turns right onto Altamor Drive. The trail starts at that corner, between the houses.
 2. **Bluff Creek Drive**: Across the street from Yahoo and the Annenberg PetSpace Adoption Center.
@@ -74,7 +74,7 @@ The Bluff Creek Trail is a 4-mile loop that can be accessed from three locations
 
 ## Bluff Creek Trail or Bluff Trail?
 
-People mix these up all the time, and the names don't help: they are two different trails near each other. The Bluff Creek Trail is the longer one described on this page, the roughly 4-mile loop with the three access points, the dog parks, and the Playa Vista loop back. The [Bluff Trail](/trails/bluff-trail/) is a short path along the bluff just west of LMU, beside the One Westbluff neighborhood, about 0.9 miles each way. If you searched for "Bluff Trail" in Playa del Rey and wound up here, the Bluff Trail page has the map, the start, and the parking for that walk.
+People mix these up all the time, and the names don't help: they are two different trails near each other. The Bluff Creek Trail is the longer one described on this page, the roughly 4.5-mile loop with the three access points, the dog parks, and the Playa Vista loop back. The [Bluff Trail](/trails/bluff-trail/) is a short path along the bluff just west of LMU, beside the One Westbluff neighborhood, about 0.9 miles each way. If you searched for "Bluff Trail" in Playa del Rey and wound up here, the Bluff Trail page has the map, the start, and the parking for that walk.
 
 ## Explore the Neighborhood on Foot
 
