@@ -404,9 +404,9 @@
 
 
   // Simple labeled pins from the page's [[markers]] front matter (name, lat, lon, kind).
-  // kind: start | finish | access. Separate from [[stops]], which drive the guided tour.
+  // kind: start | finish | access | dog. Separate from [[stops]], which drive the guided tour.
   (JSON.parse({{ $pins | jsonify }}) || []).forEach(function(m) {
-    var colors = { start: '#2D6A4F', finish: '#b91c1c', access: '#d97706' };
+    var colors = { start: '#2D6A4F', finish: '#b91c1c', access: '#d97706', dog: '#2563eb' };
     var c = colors[m.kind] || '#2D6A4F';
     var icon = L.divIcon({
       className: '',
