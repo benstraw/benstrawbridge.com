@@ -1,7 +1,6 @@
 +++
 title = 'A Night of Site Work: New Type, a Reading Page, and 116 MB Out of Git'
 date = 2026-11-29T06:30:00-08:00
-draft = true
 summary = "Eighteen pull requests merged between 7:30 in the evening and 6:20 the next morning. New body type, a contained reading page, a stack of SEO repairs, and 1,521 generated images moved out of the repository."
 description = "Eighteen pull requests in one night: Atkinson Hyperlegible Next, a 68-character reading page, schema and description fixes, and 1,521 OG cards moved to a free Worker."
 homeFeatureIcon = "fa-solid fa-code-branch"
