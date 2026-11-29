@@ -1,5 +1,6 @@
 +++
 title = 'chill-dogs'
+description = "chill-dogs.com, my Astro site of cooling and calming gear for dogs, built to test affiliate marketing with fast static pages that each do one job."
 date = 2026-03-09T00:00:00-08:00
 tags = [
   "astro",

@@ -1,5 +1,6 @@
 +++
 title = 'Hugo Snippets'
+description = "Short Hugo template snippets I reuse: get the first matching page resource, read a param from config or front matter, and split and rejoin a string."
 date = 2024-02-12T12:46:55-08:00
 # draft = true
 tags = [

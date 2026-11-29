@@ -1,5 +1,6 @@
 +++
 title = 'Content Adaptor Projects'
+description = "My experiments with Hugo content adapters, new in v0.126.0, which build pages at build time from remote data such as an API, starting with a book store demo."
 date = 2024-06-25T13:31:10-07:00
 # draft = true
 # I like this by default now... keeps the page full width with tags below.

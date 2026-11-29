@@ -1,5 +1,6 @@
 +++
 title = 'Ironcove Solutions Orchestration Engine'
+description = "Case study: I led product development of Ironcove Solutions' Orchestration Engine, which onboards and offboards staff through the Okta and Zendesk APIs."
 date = 2024-03-05T14:00:47-08:00
 cardImage = "orchestration-engine-okta-zendesk-zoom-microsoft-google-workspace-slack-cloud-application-workflow.png"
 cardImageAlt = "Diagram of the Ironcove onboarding orchestration workflow"

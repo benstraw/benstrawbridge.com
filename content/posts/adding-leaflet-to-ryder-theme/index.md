@@ -1,5 +1,6 @@
 +++
 title = 'Adding Leaflet to Ryder Theme'
+description = "A quick Hugo shortcode that adds Leaflet.js maps to the Ryder theme: where I got Leaflet, how I load it in the head, and the shortcode itself."
 date = 2024-05-10T14:19:38-07:00
 cardImage = "ryder-theme-og_feature.jpg"
 cardImageAlt = "A Ryder theme page displaying an interactive Leaflet map"

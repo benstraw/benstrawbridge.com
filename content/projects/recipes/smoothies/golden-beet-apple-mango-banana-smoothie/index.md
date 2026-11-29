@@ -1,5 +1,6 @@
 +++
 title = 'Golden Beet, Apple, Mango, Banana Smoothie'
+description = "A golden beet, apple, mango and banana smoothie blended with orange juice, nut milk or coconut water; it makes one big cup in about 10 minutes."
 date = 2024-04-24T22:51:44-07:00
 # draft = true
 tags = [

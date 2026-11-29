@@ -1,5 +1,6 @@
 +++
 title = 'Styling a RSS feed With XSL'
+description = "Make your RSS feed readable in a browser by styling it with XSLT, using Matt Webb's free About Feeds stylesheet, and how I added it to a Hugo site."
 date = 2024-02-18T23:14:08-08:00
 # draft = true
 tags = [

@@ -1,5 +1,6 @@
 +++
 title = 'Book Store Sample Data'
+description = "A book store demo built with Hugo content adapters from the example in the Hugo docs, with an Amazon search link by ISBN on each book's page."
 date = 2024-05-17T13:36:56-07:00
 cardImage = "books-section-with-content-adaptor_feature.jpg"
 cardImageAlt = "A sample bookstore page generated with a Hugo content adapter"

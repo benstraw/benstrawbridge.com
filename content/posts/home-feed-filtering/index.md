@@ -1,5 +1,6 @@
 +++
 title = 'Home Feed Filtering and Colorization'
+description = "Keep pages off a Ryder theme home page by section, category or tag with three params in hugo.toml, and how the home.html loop applies them."
 date = 2024-06-10T20:41:19-07:00
 # draft = true
 # summary = ""

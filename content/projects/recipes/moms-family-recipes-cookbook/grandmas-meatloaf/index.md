@@ -1,5 +1,6 @@
 +++
 title = "Grandma Kreider's Meatloaf"
+description = "Grandma Kreider's meatloaf: ground beef, an egg, oats or bread for filler and any tomato sauce you have, with no fixed amounts, in about 40 minutes."
 date = 2024-05-06T14:24:29-07:00
 cardImage = "images/moms-family-recipes-cookbook/family_recipes_06.webp"
 cardImageAlt = "Handwritten family cookbook page for Grandma Kreider's meatloaf"

@@ -1,5 +1,6 @@
 +++
 title = 'Mushrooms'
+description = "Recipes on benstrawbridge.com that use mushrooms, including Grandma Kreider's meatloaf and the tarragon beets salad, with a photo of oyster mushrooms."
 date = 2024-05-29T23:24:31-07:00
 cardImage = "oyster_feature.jpg"
 cardImageAlt = "A cluster of pale oyster mushrooms"

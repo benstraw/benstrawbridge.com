@@ -1,5 +1,6 @@
 +++
 title = 'Mashies'
+description = "Mashies, my mom's name for mashed potatoes: one potato a person, any kind, skins on or off, with butter, milk, salt and pepper."
 date = 2024-05-06T14:43:16-07:00
 cardImage = "images/moms-family-recipes-cookbook/family_recipes_07.webp"
 cardImageAlt = "Handwritten family cookbook page for Mashies"

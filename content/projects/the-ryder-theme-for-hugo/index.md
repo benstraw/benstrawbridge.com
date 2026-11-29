@@ -1,5 +1,6 @@
 +++
 title = 'The Ryder Theme for Hugo'
+description = "Ryder, my open-source Hugo theme built from scratch with Tailwind CSS, Alpine.js and Font Awesome, for this site, client sites and anyone learning themes."
 date = 2024-02-19T22:19:09-08:00
 cardImage = "ryder-theme-og.jpg"
 cardImageAlt = "The Ryder Hugo theme wordmark with a portrait of Ryder"

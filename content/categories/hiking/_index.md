@@ -1,5 +1,6 @@
 +++
 title = "Hiking"
+description = "The older hiking pages on benstrawbridge.com, from before the trail guides moved; the current hikes and walking tours are all under Trails."
 date = 2024-02-12T15:16:41-08:00
 # draft = true
 [cascade]

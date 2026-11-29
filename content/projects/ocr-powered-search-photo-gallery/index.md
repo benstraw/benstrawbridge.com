@@ -1,5 +1,6 @@
 +++
 title = 'Building OCR-Powered Search for a Family Photo Gallery'
+description = "How I made 3,416 scanned family photo album pages searchable with OCR and client-side JavaScript on a static Hugo gallery, and why good enough was enough."
 date = 2026-01-15T10:00:00-08:00
 homeFeatureIcon = "fa-solid fa-magnifying-glass"
 tags = [

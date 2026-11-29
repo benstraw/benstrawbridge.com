@@ -1,5 +1,6 @@
 +++
 title = 'Screenshot-a-Day'
+description = "Plans for Screenshot-a-Day, a service that screenshots a URL on a schedule and adds each one to an animated GIF, so you can watch a site change over time."
 date = 2024-05-20T13:50:27-07:00
 tags = [
   "saas",

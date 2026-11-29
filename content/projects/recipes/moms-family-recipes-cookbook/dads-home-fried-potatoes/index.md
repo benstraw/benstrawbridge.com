@@ -1,5 +1,6 @@
 +++
 title = 'Dads Home Fried Potatoes'
+description = "My dad's home fried potatoes with onion in olive oil, the way he made them for big family breakfasts on weekends; serves 4 in about 40 minutes."
 date = 2024-05-06T14:38:54-07:00
 cardImage = "images/moms-family-recipes-cookbook/family_recipes_07.webp"
 cardImageAlt = "Handwritten family cookbook page for Dad's home fried potatoes"

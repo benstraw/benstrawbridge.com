@@ -1,5 +1,6 @@
 +++
 title = "Mom's Carrots and Onions"
+description = "My mom's carrots and onions: three carrots and half an onion cooked in a little oil, a simple 20-minute side from our family cookbook."
 date = 2024-05-14T15:50:33-07:00
 cardImage = "images/moms-family-recipes-cookbook/family_recipes_08.webp"
 cardImageAlt = "Handwritten family cookbook page for Mom's carrots and onions"

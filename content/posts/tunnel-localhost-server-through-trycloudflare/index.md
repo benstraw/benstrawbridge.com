@@ -1,5 +1,6 @@
 +++
 title = 'Tunnel Localhost Server Through Cloudflare'
+description = "Share a local dev server on a public URL with a free Cloudflare quick tunnel (trycloudflare.com), plus the trick of binding Hugo to 0.0.0.0."
 date = 2024-02-14T14:06:29-08:00
 # draft = true
 tags = [

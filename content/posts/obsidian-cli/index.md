@@ -1,5 +1,6 @@
 +++
 title = 'Obsidian CLI'
+description = "The new Obsidian CLI lets you script vault operations from the shell, which opens the door to project notes written by CI pipelines and shell scripts."
 date = 2026-03-03T07:35:00+00:00
 # draft = true
 # summary = ""

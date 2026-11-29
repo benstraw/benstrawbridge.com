@@ -1,5 +1,6 @@
 +++
 title = 'Tarragon Beets Salad'
+description = "My take on the Bristol Farms tarragon beets salad, with farro, walnuts, apple, celery and mushrooms in balsamic; it makes 4 quarts and keeps a week."
 date = 2023-08-04T11:56:15-08:00
 cardImage = "images/recipes/tarragon-beets-salad/beets-salad.jpg"
 cardImageAlt = "Finished tarragon beet salad with mushrooms, celery, grains, and seeds"

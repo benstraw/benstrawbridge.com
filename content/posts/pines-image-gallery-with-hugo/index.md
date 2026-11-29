@@ -1,5 +1,6 @@
 +++
 title = 'Pines Image Gallery With Hugo'
+description = "How I turned DevDojo's open-source Pines image gallery, built on Alpine.js and Tailwind, into a Hugo partial that also optimizes the images."
 date = 2024-03-13T12:15:57-07:00
 tags = [
   "hugo",

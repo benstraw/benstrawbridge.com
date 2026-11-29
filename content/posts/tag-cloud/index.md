@@ -1,5 +1,6 @@
 +++
 title = 'Tag Cloud'
+description = "A Hugo tag cloud partial adapted from Mert Bakir's version, how I'm using it on this site, and the plan to make it work with any taxonomy, not just tags."
 date = 2024-05-30T00:19:52-07:00
 # draft = true
 # summary = ""

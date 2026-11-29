@@ -1,5 +1,6 @@
 +++
 title = 'Privacy Policy'
+description = "How benstrawbridge.com handles your information: what's collected through cookies and server logs, how it's used, and what's never shared without consent."
 date = 2024-06-05T22:20:28-07:00
 # draft = true
 # summary = ""

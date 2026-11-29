@@ -1,5 +1,6 @@
 +++
 title = 'Federal Disaster Emergency Preparedness Kit Digitized'
+description = "A digital FEMA Emergency Financial First Aid Kit: key documents scanned offline onto an encrypted USB key, with a simple static site on the key to browse them."
 date = 2024-06-08T11:57:29-07:00
 cardImage = "fema-logo-blue.svg"
 cardImageAlt = "Federal Emergency Management Agency logo"

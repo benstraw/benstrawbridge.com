@@ -1,5 +1,6 @@
 +++
 title = "Aunt Mary's LemonMint"
+description = "Aunt Mary's lemon mint: a fresh mint and lemon syrup you keep in the fridge and mix half and half with ice water, all summer long."
 date = 2024-04-24T23:15:52-07:00
 cardImage = "images/moms-family-recipes-cookbook/family_recipes_03.webp"
 cardImageAlt = "Handwritten family cookbook page for Aunt Mary's LemonMint"
