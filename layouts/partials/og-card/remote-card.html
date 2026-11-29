@@ -11,11 +11,12 @@
   {{- $host = strings.TrimSuffix "/" $host -}}
   {{- $cards := partialCached "og-card/remote-manifest.html" $host $host -}}
   {{- with index $cards . -}}
+    {{- /* .output is the decoded path (musical-genres/kayōkyoku.jpg);
+           GetRemote percent-encodes it for the request, and resources.Copy
+           publishes it under that name, which the encoded og:image URL
+           resolves to. */ -}}
     {{- $output := .output -}}
-    {{- /* Non-ASCII slugs are stored percent-encoded in the file name itself
-           (musical-genres/kay%C5%8Dkyoku.jpg), so escape the "%" to fetch the
-           literal name. */ -}}
-    {{- $url := printf "%s/%s?v=%s" $host (replace $output "%" "%25") .fingerprint -}}
+    {{- $url := printf "%s/%s?v=%s" $host $output .fingerprint -}}
     {{- with try (resources.GetRemote $url) -}}
       {{- with .Err -}}
         {{- warnf "og-remote: can't fetch %s (%s); using the fallback image" $url . -}}
