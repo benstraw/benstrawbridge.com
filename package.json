@@ -12,6 +12,7 @@
     "og:review-preview": "node scripts/build-og-review-preview.mjs",
     "og:trails": "node scripts/generate-og.mjs --section trails",
     "test:list-cards": "node scripts/check-list-cards.mjs",
+    "test:genre-pages": "node scripts/check-genre-pages.mjs",
     "card:shot": "node scripts/screenshot-card.mjs",
     "test:aws-teardown": "bash scripts/aws-teardown/tests/run-tests.sh",
     "test:posthog-deploy": "node --test scripts/posthog-deploy-annotation.test.mjs"

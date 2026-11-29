@@ -6153,7 +6153,7 @@
     },
     "/musical-genres/asian-american-hip-hop/": {
       "output": "musical-genres/asian-american-hip-hop.jpg",
-      "fingerprint": "41fc0d265b71da077e8e67f8f2634ed9f630ad6f175904a7184e4d94acf881ca",
+      "fingerprint": "2657a9a05a6c7e46df349854d5841f0250d85d0a2c7a0087aae781435713c513",
       "layout": "split",
       "section": "listening"
     },
@@ -6903,7 +6903,7 @@
     },
     "/musical-genres/early-romantic-era/": {
       "output": "musical-genres/early-romantic-era.jpg",
-      "fingerprint": "c524461ac6c80c58bfc2baf8ba32fad51fd21f130d0e54723179959099cc30bd",
+      "fingerprint": "c14e809fb0e34692646fb49fbd78d76bd9494f4d71ff9affda20d1576d168007",
       "layout": "split",
       "section": "listening"
     },
@@ -8763,8 +8763,8 @@
     },
     "/musical-genres/synth-punk/": {
       "output": "musical-genres/synth-punk.jpg",
-      "fingerprint": "1ca6e7271232870c0586a641930f8eb435d35cf091340523d28895626cdb319c",
-      "layout": "full",
+      "fingerprint": "ab49244135ddc113e691983c88d52709f2bf60c4842deaff949f2cd0498ed9a5",
+      "layout": "split",
       "section": "listening"
     },
     "/musical-genres/synthpop/": {
@@ -8985,7 +8985,7 @@
     },
     "/musical-genres/west-coast-rap/": {
       "output": "musical-genres/west-coast-rap.jpg",
-      "fingerprint": "294324d0cc7f2010e7527ba57deb32d1eea0df1d12f260cfe53d1d45c5cf83a7",
+      "fingerprint": "9914ebb4b107508c7f25374aa80fba5f72b8d1e9f78cce7700f1f00e65c34974",
       "layout": "split",
       "section": "listening"
     },
