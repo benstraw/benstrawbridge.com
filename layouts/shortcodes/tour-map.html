@@ -91,9 +91,11 @@
 
   var map = L.map('tour-map', { scrollWheelZoom: false });
 
-  // Mobile touch: disable single-finger drag so page scrolling works;
-  // require two fingers to pan the map, with a visual hint.
-  if (L.Browser.touch) {
+  // Touch-only devices: disable single-finger drag so page scrolling works;
+  // require two fingers to pan the map, with a visual hint. Leaflet's
+  // L.Browser.touch is true on desktop browsers too (PointerEvent exists), which
+  // made mouse drag fail in Firefox, so key off a coarse, hover-less pointer.
+  if (window.matchMedia('(pointer: coarse) and (hover: none)').matches) {
     map.dragging.disable();
     var _gestureHint = document.getElementById('tour-map-gesture-hint');
     var _hintTimer = null;
