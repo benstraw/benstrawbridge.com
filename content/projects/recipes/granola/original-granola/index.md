@@ -1,5 +1,6 @@
 +++
 title = 'Original Granola'
+description = "My original granola with oats, maple syrup, pumpkin and sunflower seeds, nuts and dried fruit: about 4 cups in 40 minutes, and easy to change up."
 date = 2024-04-29T13:44:16-07:00
 cardImage = "images/recipes/granola/granola_fini_cacao.webp"
 cardImageAlt = "Finished cacao granola with nuts and dried fruit"

@@ -1,5 +1,6 @@
 +++
 title = 'Arts-Link.com'
+description = "Arts-Link.com, the first domain I ever bought, around 2001, now an organization that takes on the technical side of art so artists don't have to."
 date = 2024-01-26T23:28:00-08:00
 homeFeatureIcon = "fa-solid fa-palette"
 tags = ["product-management", "open-source"]

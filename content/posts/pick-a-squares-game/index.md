@@ -1,5 +1,6 @@
 +++
 title = 'Pick a Squares Game'
+description = "Notes on my Super Bowl squares template, a work in progress: enter players, draw random score rows, show it on a big screen and work out the payouts."
 date = 2024-02-14T11:30:43-08:00
 # draft = true
 tags = [

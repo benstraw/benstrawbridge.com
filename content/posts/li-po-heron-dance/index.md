@@ -1,5 +1,6 @@
 +++
 title = 'Li Po – Heron Dance'
+description = "Li Po's short poem about roaming the mountains alone, free and in love with life, in the translation published by Heron Dance."
 date = 2026-03-11T01:31:42Z
 draft = false
 hideAsideBar = true

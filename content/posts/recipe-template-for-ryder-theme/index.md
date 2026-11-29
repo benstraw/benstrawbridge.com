@@ -1,5 +1,6 @@
 +++
 title = 'Recipe Template for Ryder Theme'
+description = "The Ryder theme's recipe template now outputs schema.org Recipe JSON-LD, so recipes can show as rich results; here it is checked in Google's Rich Results Test."
 date = 2024-05-29T23:37:29-07:00
 cardImage = "test-results.png"
 cardImageAlt = "Google Rich Results Test showing valid recipe structured data"

@@ -1,7 +1,7 @@
 +++
 title = "Mount Disappointment, Lowe & Markham via Mt Lowe Motorway"
+description = "A hard four-peak day in the San Gabriels: Mount San Gabriel, Mount Disappointment, Mount Lowe and Mount Markham on the historic Mt Lowe Motorway."
 date = 2026-04-01
-description = ""
 gpx = "San_Gabriel_Mount_Disappointment_Lowe_Markham_via_Mt_Lowe_Motorway.gpx"
 tour = true
 area = "angeles"

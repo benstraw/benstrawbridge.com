@@ -1,5 +1,6 @@
 +++
 title = "Aunt Mary's Creamed Corn"
+description = "Aunt Mary's creamed corn: freeze fresh summer corn off the cob, then make it with butter and cream for Thanksgiving, Christmas or any big dinner."
 date = 2024-05-14T15:58:00-07:00
 cardImage = "images/moms-family-recipes-cookbook/family_recipes_09.webp"
 cardImageAlt = "Handwritten family cookbook page for Aunt Mary's creamed corn"

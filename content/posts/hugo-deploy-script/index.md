@@ -1,5 +1,6 @@
 +++
 title = 'Deploying Hugo Websites to AWS CloudFront and S3 for Faster Content Delivery'
+description = "How I deploy Hugo sites to an S3 bucket behind AWS CloudFront with an SSL certificate, for big photo sites that won't fit in a GitHub repo."
 date = 2024-09-14T23:40:27-07:00
 # draft = true
 # I like this by default now... keeps the page full width with tags below.

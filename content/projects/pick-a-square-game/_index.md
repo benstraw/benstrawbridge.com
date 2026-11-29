@@ -1,5 +1,6 @@
 +++
 title = 'Pick a Square Game'
+description = "A Super Bowl squares board as one web page that works on a venue's big screen and prints as a poster, with a live scoreboard and configurable team colors."
 date = 2024-02-13T10:51:24-08:00
 cardImage = "feature_pick-a-square.jpg"
 cardImageAlt = "A colorful Pick-a-Square game board and scoreboard"

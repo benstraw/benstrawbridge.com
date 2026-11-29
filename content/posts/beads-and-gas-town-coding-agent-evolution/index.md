@@ -1,5 +1,6 @@
 +++
 title = 'Beads and Gas Town: The Evolution of Coding Agent Memory'
+description = "Steve Yegge's Beads and Gas Town both go after the same weakness in AI coding agents, forgetting everything between sessions; here's how each one works."
 date = 2026-01-27T15:30:00-08:00
 homeFeatureIcon = "fa-solid fa-robot"
 tags = [

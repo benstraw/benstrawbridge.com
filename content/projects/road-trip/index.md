@@ -1,5 +1,6 @@
 +++
 title = 'Philadelphia to Los Angeles in Nine GPX Files'
+description = "My dad and I drove a 2008 Tacoma from Philadelphia to Los Angeles in nine days; this is how I turned the nine GPX tracks into a static Astro map site."
 date = 2026-03-04T10:00:00-08:00
 # draft = true
 tags = [

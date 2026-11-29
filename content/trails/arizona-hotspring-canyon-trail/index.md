@@ -1,7 +1,7 @@
 +++
 title = "Arizona Hot Spring Canyon Trail"
+description = "An out-and-back to the 120° Arizona Hot Spring in Lake Mead National Recreation Area, hiked with my dog Rhys on New Year's Eve. Go in winter; there's no shade."
 date = 2026-04-01
-description = ""
 gpx = "Arizona Hot Spring Canyon Trail.gpx"
 tour = true
 area = "far"

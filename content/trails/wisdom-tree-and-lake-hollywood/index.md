@@ -1,7 +1,7 @@
 +++
 title = "Wisdom Tree and Lake Hollywood"
+description = "Hike up Mount Lee to the Wisdom Tree in the Hollywood Hills, then loop Lake Hollywood Reservoir, where a fence keeps you off the water the whole way."
 date = 2026-04-01
-description = ""
 gpx = "Wisdom Tree and Lake Hollywood.gpx"
 tour = true
 area = "la"

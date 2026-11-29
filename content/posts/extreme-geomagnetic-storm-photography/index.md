@@ -1,5 +1,6 @@
 +++
 title = 'Extreme Geomagnetic Storm Photography'
+description = "Night photos from the end of the Marina del Rey breakwater during the G5 geomagnetic storm of May 10, 2024; no aurora that far south, but a great sky."
 date = 2024-05-20T17:02:40-07:00
 cardImage = "1-artist-date_feature.webp"
 cardImageAlt = "A long-exposure night photograph at the Marina del Rey breakwater"

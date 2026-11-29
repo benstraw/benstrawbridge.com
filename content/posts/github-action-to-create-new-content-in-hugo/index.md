@@ -1,5 +1,6 @@
 +++
 title = 'Github Action to Create New Content in Hugo'
+description = "A GitHub Action with a workflow_dispatch form that lets non-technical clients add pages to a Hugo site, with no CMS, git, VS Code or SSH keys to set up."
 date = 2024-01-19T21:54:43-08:00
 cardImage = "github-actions-workflow-button_feature.png"
 cardImageAlt = "The GitHub Actions interface showing a Run workflow button"

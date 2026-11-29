@@ -1,5 +1,6 @@
 +++
 title = 'Spotify Data Use Disclosure'
+description = "The listening pages on benstrawbridge.com use data from the Spotify API; Spotify isn't affiliated with this site and doesn't endorse anything on it."
 date = 2024-06-26T12:01:36-07:00
 # draft = true
 # I like this by default now... keeps the page full width with tags below.

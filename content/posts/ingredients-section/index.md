@@ -1,5 +1,6 @@
 +++
 title = 'Ingredients Section'
+description = "Why the Ryder theme's recipe template keeps a separate ingredients taxonomy, so each ingredient gets a page without one for every line of every recipe."
 date = 2024-06-05T00:11:09-07:00
 # draft = true
 # summary = ""

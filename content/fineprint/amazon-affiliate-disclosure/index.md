@@ -1,5 +1,6 @@
 +++
 title = 'Amazon Affiliate Disclosure'
+description = "Some links on benstrawbridge.com are Amazon affiliate links; this explains how the Amazon Associates program works here and what the commissions pay for."
 date = 2024-06-05T15:45:41-07:00
 # draft = true
 # categories = [""]

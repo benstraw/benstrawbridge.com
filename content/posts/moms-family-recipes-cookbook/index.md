@@ -1,5 +1,6 @@
 +++
 title = "Mom's Family Recipes Cookbook"
+description = "Photos of every page of the cookbook my mom made by hand, full of recipes from her family and my dad's, plus the ones we ate most when I was growing up."
 date = 2024-02-22T00:39:21-08:00
 cardImage = "images/moms-family-recipes-cookbook/family_recipes_12.webp"
 cardImageAlt = "Mom's handmade family recipe cookbook open to a decorated page"

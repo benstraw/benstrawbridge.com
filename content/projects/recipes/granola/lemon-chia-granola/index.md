@@ -1,5 +1,6 @@
 +++
 title = 'Lemon Chia Granola'
+description = "Baked lemon chia granola with oats, honey, nuts and cinnamon: 10 minutes of prep and 50 in the oven for about 3 cups, great with yogurt and fruit."
 date = 2024-04-29T13:44:16-07:00
 cardImage = "images/recipes/granola/granola_fini_lemon_chia_seed.webp"
 cardImageAlt = "Finished lemon chia granola in a glass jar"

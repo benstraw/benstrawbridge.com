@@ -1,5 +1,6 @@
 +++
 title = 'Tuna Noodle Bake'
+description = "My mom's tuna noodle bake: egg noodles, a can of tuna and cream of mushroom soup under breadcrumbs, for under $5 in about 40 minutes."
 date = 2024-04-24T23:41:16-07:00
 cardImage = "images/moms-family-recipes-cookbook/family_recipes_04.webp"
 cardImageAlt = "Handwritten family cookbook page for tuna noodle bake"
