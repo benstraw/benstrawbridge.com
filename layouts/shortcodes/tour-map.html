@@ -6,7 +6,6 @@
 {{ $fallbackLon := .Page.Params.geo.lon | default -118.25 }}
 {{ $isHike := eq (.Page.Params.tourType | default "Walking Tour") "Hiking Tour" }}
 
-<link rel="stylesheet" href="/css/leaflet.1.9.4.css" />
 <style>
   /* Tailwind prose resets SVG presentation attributes — restore Leaflet path styles */
   #tour-map path.leaflet-interactive {
@@ -35,7 +34,7 @@
   <div id="tour-map" style="width:100%; margin:1.5rem 0;"></div>
   <div id="tour-map-gesture-hint" style="display:none;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:1001;pointer-events:none;background:rgba(0,0,0,0.55);color:#fff;border-radius:12px;padding:10px 18px;font-size:14px;font-weight:600;white-space:nowrap;letter-spacing:.02em;">Use two fingers to move the map</div>
   <div id="tour-start-btn" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:1000;pointer-events:auto;{{ if not $stops }}display:none;{{ end }}">
-    <button onclick="window._tourStart()" style="background:#d97706;color:#fff;border:none;border-radius:9999px;padding:14px 32px;font-size:16px;font-weight:800;letter-spacing:.04em;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.35);transition:transform .1s,box-shadow .1s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+    <button hidden onclick="window._tourStart()" style="background:#d97706;color:#fff;border:none;border-radius:9999px;padding:14px 32px;font-size:16px;font-weight:800;letter-spacing:.04em;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.35);transition:transform .1s,box-shadow .1s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
       ★ &nbsp;Start Tour
     </button>
   </div>
@@ -68,11 +67,52 @@
   </div>
 </div>
 {{ end }}
-<script src="/js/leaflet.1.9.4.js"></script>
-<script src="/js/leaflet-gpx.1.7.0.js"></script>
+<script type="module">
+const mapElement = document.getElementById('tour-map');
 
-<script>
-(function() {
+function loadAsset(element) {
+  return new Promise((resolve, reject) => {
+    element.onload = resolve;
+    element.onerror = reject;
+    document.head.appendChild(element);
+  });
+}
+
+async function loadTourMap() {
+  const style = document.createElement('link');
+  style.rel = 'stylesheet';
+  style.href = '/css/leaflet.1.9.4.css';
+  const assets = [loadAsset(style)];
+  for (const src of ['/js/leaflet.1.9.4.js', '/js/leaflet-gpx.1.7.0.js']) {
+    const script = document.createElement('script');
+    // Both can download together. The GPX plugin runs after the classic Leaflet script.
+    script.async = false;
+    script.src = src;
+    assets.push(loadAsset(script));
+  }
+  try {
+    await Promise.all(assets);
+    initializeTourMap();
+    document.querySelector('#tour-start-btn button').hidden = false;
+  } catch (error) {
+    mapElement.textContent = 'The interactive map could not load.';
+    console.error('Tour map initialization failed', error);
+  }
+}
+
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    if (entries.some(entry => entry.isIntersecting)) {
+      observer.disconnect();
+      loadTourMap();
+    }
+  }, { rootMargin: '120px' });
+  observer.observe(mapElement);
+} else {
+  loadTourMap();
+}
+
+function initializeTourMap() {
   // leaflet-gpx only fires its callback on xhr.status === 200.
   // After the first visit the GPX is cached and returns 304, silently breaking the map.
   // fetch() exposes cached responses as 200 to JS, fixing this.
@@ -526,5 +566,5 @@
       .addTo(map);
     markers.push(marker);
   });
-})();
+}
 </script>

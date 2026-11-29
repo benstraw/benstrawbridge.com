@@ -111,8 +111,17 @@ try {
   await visit(listing)
   await page.locator('[data-leaflet-map].leaflet-container').first().waitFor()
   await page.unroute('**' + listing)
+  await page.setViewportSize({ width: 390, height: 650 })
   for (const path of [articleMapPath, '/trails/bluff-creek-trail/']) {
+    requests.clear()
     await visit(path)
+    if (path.startsWith('/trails/')) {
+      const container = page.locator('#tour-map')
+      if ((await container.boundingBox()).y > 770) {
+        assert(![...requests].some(url => /\/js\/leaflet[.-]/.test(url)), 'Offscreen map requested Leaflet')
+      }
+      await container.scrollIntoViewIfNeeded()
+    }
     const map = page.locator('.leaflet-container').first()
     await map.waitFor()
     const zoom = map.locator('.leaflet-control-zoom-in')

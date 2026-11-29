@@ -159,7 +159,8 @@ accurate if the pipeline starts collecting anything new.
 
 The listening landing page and weekly archive use the same grid. Weeks stack
 on phones and sit two across from the medium breakpoint. Each card grows to
-fit its names, genre chips and totals. The two featured weeks switch to a
+fit its names, genre chips and totals. Archive portraits scale with the card
+width so the wider desktop layout keeps faces in view. The two featured weeks switch to a
 side-by-side image when the card itself has enough room.
 
 The weekly detail page renders every artist link in the initial HTML. Portraits

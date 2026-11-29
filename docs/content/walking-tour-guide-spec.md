@@ -146,6 +146,13 @@ https://tile.openstreetmap.org/{z}/{x}/{y}.png
 ```
 Attribution: `© OpenStreetMap contributors`
 
+### Map loading
+
+The shortcode reserves the map height in the initial HTML. When the visitor
+comes within 120 px of the map, it loads Leaflet, the GPX plugin and the map
+stylesheet. Start Tour becomes available once the map initializes. The OG
+renderer loads its own map immediately for the card capture.
+
 ### Leaflet CSS conflict with Tailwind prose
 The tour map shortcode renders inside Hugo content which is wrapped in Tailwind's `prose` class. Prose resets SVG presentation attributes, which silently hides the Leaflet polyline track. **Always include this scoped CSS override in the shortcode:**
 
