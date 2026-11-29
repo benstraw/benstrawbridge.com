@@ -360,7 +360,7 @@ Yes. The walking tour connects to the Bluff Creek Trail at Stop 4 (The Sports Pa
 
 Parking for the [Bluff Creek Trail](/trails/bluff-creek-trail/) is genuinely confusing if you haven't done it before, and the Sports Park lot fills fast on weekends. Here are the real options:
 
-**Bluff Creek Drive lot** — The free lot across from Annenberg PetSpace, off Bluff Creek Drive. Closest to the upper trailhead. Fills by 9am on weekend mornings. Get there early.
+**Bluff Creek Drive** — Street parking only; there is no lot across from Annenberg PetSpace. Closest to the PetSpace trailhead, and the toughest parking of the three entrances. Arrive early on weekends.
 
 **Crescent Park Drive** — Street parking on the road that circles Crescent Park. Almost always has space, even when the Sports Park lot is full. Two-block walk to the Lincoln Boulevard trailhead.
 
@@ -368,4 +368,4 @@ Parking for the [Bluff Creek Trail](/trails/bluff-creek-trail/) is genuinely con
 
 **Longwood loop road** — Free street parking, no time limit, almost never full. Slightly longer walk to the trailhead but reliable on busy days.
 
-If you're coming specifically for Bluff Creek, the Bluff Creek Drive lot is the best choice before 9am. After that, Crescent Park Drive is the reliable backup.
+If you're coming specifically for Bluff Creek, the Sports Park lot is the free lot, and Crescent Park Drive is the reliable backup when it's full.

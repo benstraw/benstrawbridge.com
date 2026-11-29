@@ -55,8 +55,8 @@ The Bluff Creek Trail is a mostly flat, partially paved path that traverses the 
 **Difficulty:** Easy to moderate — mostly flat, partially paved/dirt
 **Dog-friendly:** Yes — connects to multiple off-leash dog parks in Playa Vista
 **Access points:** Dunbarton Avenue (Westchester), Bluff Creek Drive (PetSpace), Lincoln Boulevard (Sports Park)
-**Parking:** Free lot on Bluff Creek Drive across from Annenberg PetSpace; Sports Park lot off Lincoln; street parking on Crescent Park Drive as backup
-**Best time:** Any morning; the Bluff Creek Drive lot fills up early on weekends
+**Parking:** Free lot at the Sports Park off Lincoln, down the hill from the Lincoln entrance; street parking only on Bluff Creek Drive across from PetSpace, the toughest of the three entrances; street parking on Crescent Park Drive as backup
+**Best time:** Any morning; street parking on Bluff Creek Drive fills up early on weekends
 
 ## AKA LMU Trail, AKA Westchester fireroad trail
 
