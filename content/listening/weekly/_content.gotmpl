@@ -2,8 +2,12 @@
   {{ range $weekId, $week := $weeks }}
     {{ $date := time.AsTime (printf "%sT00:00:00Z" $week.date_start) }}
 
+{{/* schemaType: a listening log, not an article. Ryder v0.5.2+ marks regular pages
+     BlogPosting unless this is set. A section cascade does not reach adapter pages
+     here (checked 2026-11-29, Hugo 0.167), so it is set per page. */}}
     {{ $params := dict
       "hideAsideBar" true
+      "schemaType" "WebPage"
       "week" $week.week
       "weekDataKey" $weekId
       "yearDataKey" $year

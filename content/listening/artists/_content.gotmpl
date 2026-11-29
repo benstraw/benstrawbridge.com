@@ -56,8 +56,12 @@
     {{ end }}
   {{ end }}
 
+{{/* schemaType: a listening log, not an article. Ryder v0.5.2+ marks regular pages
+     BlogPosting unless this is set. A section cascade does not reach adapter pages
+     here (checked 2026-11-29, Hugo 0.167), so it is set per page. */}}
   {{ $params := dict
     "hideAsideBar" true
+    "schemaType" "WebPage"
     "musicalGenres" $artist.genres
     "musical-genres" $artist.genres
     "total_plays" $artist.total_plays
