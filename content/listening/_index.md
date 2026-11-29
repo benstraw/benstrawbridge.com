@@ -3,7 +3,11 @@ description = 'What Ben Strawbridge is listening to on Spotify, collected automa
 title = 'Listening'
 date = 2026-01-01T00:00:00Z
 hideAsideBar = true
+# The tagline under the wordmark, in the header and on OG cards. Set here
+# for this page and in the cascade for everything under it.
+logo_tagline = "MUSIC BRAIN"
 [cascade]
+  logo_tagline = "MUSIC BRAIN"
   homeFeatureIcon = "fa-brands fa-spotify"
   sectionTitle = "Benstraw's Music Brain"
 +++

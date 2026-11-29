@@ -1,3 +1,6 @@
+{{/* logo_tagline is set here because pages from a content adaptor don't get
+     the [cascade] in content/listening/_index.md. Keep it in step with that
+     file. It is the tagline under the wordmark, in the header and on OG cards. */}}
 {{/* TODO: artist pages have no "dates" key set, so they sort to the bottom of the home feed.
      Fix: derive date from $artist.last_seen and pass "dates" (dict "date" $date) in $page. */}}
 {{ $artists := hugo.Data.spotify.artists }}
@@ -81,6 +84,7 @@
 
   {{ $params := dict
     "hideAsideBar" true
+    "logo_tagline" "MUSIC BRAIN"
     "musicalGenres" $allGenres
     "musical-genres" $allGenres
     "total_plays" $artist.total_plays

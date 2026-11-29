@@ -85,6 +85,12 @@ As of 2026-10-04: 940 artists, 7,354 total plays, weekly shards 2026-W07 →
   `layouts/partials/weeknav.html` for prev/next.
 - Layouts: `layouts/listening/`, `listening-artist/`, `listening-weekly/`,
   `musical-genres/`; cards `card-artist.html`, `card-weekly.html`.
+- Tagline: everything under `/listening/` and `/musical-genres/` shows
+  `logo_tagline = "MUSIC BRAIN"` under the wordmark, in the header and on OG
+  cards (decided 2026-11-29). It's set in both section `_index.md` files and
+  also in the artist and weekly adaptors, because adaptor pages don't get the
+  section `[cascade]`. That's also why their `sectionTitle` is the site
+  default. Change all four together.
 - Home: `/listening/` is in `excludedSections`; `home-listening-module.html`
   shows the latest week instead.
 - Artist images load from `i.scdn.co` at runtime — that host is in the CSP
