@@ -16,7 +16,7 @@ and the link-card dates were neutral-400 on white (about 2.5:1).
 
 | Thing | Value |
 | --- | --- |
-| Reading and interface text | Atkinson Hyperlegible Next or Source Sans 3 (being chosen, below) |
+| Reading, headings and interface text | Atkinson Hyperlegible Next 400/500/700 |
 | Wordmark | Titillium Web, unchanged (`logo_fontClass`, `.logo-wordmark`) |
 | Body size | 18px phones, 20px from 768px, 21px from 1280px, line-height 1.6 |
 | Body color | `#1f2937` light, `#e5e5e5` dark; headings `#111827` / `#fafafa` |
@@ -39,23 +39,13 @@ How it hooks in:
   `.aside-*-heading`, `.share-module-label`, `.footer-section-title`) by
   selector. These belong upstream as theme settings eventually.
 
-## Choosing between the finalists
+## How the face was chosen
 
-While `typePreview = true` is in `[params]`, `extend_head.html` emits
-`<meta name="ryder-type-preview">` and `assets/js/extended.js` adds a small
-"Type" dropdown in the bottom-right corner. It sets `<html data-type="…">`
-and remembers the choice in localStorage:
-
-| Option | `data-type` |
-| --- | --- |
-| Atkinson (default) | none |
-| Atkinson + Titillium headings | `atkinson-titillium` |
-| Source Sans 3 | `source` |
-| Source Sans 3 + Titillium headings | `source-titillium` |
-
-**Before merging to `main`:** set the winning tokens on `:root`, delete the
-`data-type` variants, the picker CSS and JS, the meta tag and `typePreview`,
-and drop the unused family from `googleFontsFamily`.
+Ben compared sans and serif candidates in a specimen, then tried Atkinson
+Hyperlegible Next and Source Sans 3 on a preview branch, each with matching or
+Titillium headings. He chose Atkinson with matching headings (2026-11-28): it
+was designed by the Braille Institute for low-vision readers and has the most
+distinct letter shapes. Its slashed zero is expected, not a rendering bug.
 
 ## Rules for new templates
 
