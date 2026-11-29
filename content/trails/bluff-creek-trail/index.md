@@ -64,13 +64,13 @@ The Bluff Creek Trail is a 4-mile loop that can be accessed from three locations
 
 1. **Dunbarton Avenue**: Drive to the end of Dunbarton Avenue in Westchester, where the road turns right onto Altamor Drive. The trail starts at that corner, between the houses.
 2. **Bluff Creek Drive**: Across the street from Yahoo and the Annenberg PetSpace Adoption Center.
-3. **Lincoln Boulevard**: Near the fountain, although there is no parking near this entrance. However, you can usually park easily at the [Sports Park](/trails/pv-tour/#where-to-park-for-bluff-creek-trail) next to Playa Vista Elementary, just down the hill from the trailhead.
+3. **Lincoln Boulevard**: Near the fountain, although there is no parking near this entrance. However, you can usually park easily at the [Sports Park](/trails/pv-tour/#where-to-park-for-bluff-creek-trail) next to Playa Vista Elementary, just down the hill from the trailhead. A gate here blocks cars, but hikers can walk around it.
 
 {{< float-pic src="images/dunbarton-end-of-street.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="The corner of Altamor Drive, where Dunbarton Avenue turns, with a gap between two houses where the trail starts" title="The Dunbarton entrance, on the corner where Dunbarton Avenue turns onto Altamor Drive" >}}
 
 {{< float-pic src="images/petspace-and-yahoo.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="A street intersection with the Wallis Annenberg PetSpace building and a Yahoo sign on the right" title="The Bluff Creek Drive end, with PetSpace and the Yahoo sign across the street" >}}
 
-{{< float-pic src="images/lincoln-gate-and-lmu-sign.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="A paved path through a chain-link gate beside a grassy slope with the Loyola Marymount University sign and palm trees" title="The Lincoln Boulevard entrance, with the LMU sign on the hill beside it" >}}
+{{< float-pic src="images/lincoln-gate-and-lmu-sign.jpg" overlay="images/bs_trails_wordmark.png" overlayPadding=0.02 overlayWidth=0.24 alt="A paved path through a chain-link gate beside a grassy slope with the Loyola Marymount University sign and palm trees" title="The Lincoln Boulevard entrance: the gate stops cars, but hikers walk around it" >}}
 
 ## Bluff Creek Trail or Bluff Trail?
 

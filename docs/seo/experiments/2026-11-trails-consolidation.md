@@ -29,6 +29,9 @@ shipped before this experiment and is part of the baseline.
   The Oberrieder redirect feeds the PV tour, so it should hold or gain.
 - **Control (unchanged):** `strawberry-peak`, `san-gabriel-mount-dissapointment-lowe-markham`,
   `arizona-hotspring-canyon-trail`, `wisdon-tree-and-lake-hollywood`.
+  Both of these slugs were later renamed to fix typos (`wisdom-tree-...`,
+  `san-gabriel-mount-disappointment-...`), with 301s, so read their history under
+  both URLs and treat them as weaker controls after the rename.
 
 ## What we expect
 
