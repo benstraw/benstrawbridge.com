@@ -97,6 +97,56 @@ def load_snapshot():
     return data
 
 
+GENRE_HISTORY_PATH = os.path.join(SPOTIFY_DATA_DIR, "genre_history.json")
+
+
+def update_genre_history(artists):
+    """Fold this sync's genres into the append-only genre history.
+
+    genre_history.json maps Spotify artist id -> {name, genres}, where genres is
+    every genre that artist has ever been tagged with on this site. Spotify (and
+    the garden's genres.json) re-tag artists over time, e.g. E-40 went from
+    "west coast rap" to "west coast hip hop". The artist adaptor adds the
+    history's genres to each artist page's musical-genres terms, so a genre
+    page, once published, never drops out and 404s. Genres are only ever added
+    here, never removed. See docs/data/spotify-listening.md.
+    """
+    history = {}
+    if os.path.exists(GENRE_HISTORY_PATH):
+        with open(GENRE_HISTORY_PATH) as f:
+            history = json.load(f)
+
+    added = 0
+    for artist in artists.values():
+        aid = artist.get("id")
+        genres = artist.get("genres") or []
+        if not aid or not genres:
+            continue
+        entry = history.setdefault(aid, {"name": artist.get("name", ""), "genres": []})
+        entry["name"] = artist.get("name") or entry.get("name", "")
+        known = set(entry.get("genres", []))
+        new = [g for g in genres if g not in known]
+        if new:
+            added += len(new)
+            entry["genres"] = sorted(known | set(new))
+
+    present = {a.get("id") for a in artists.values()}
+    for aid, entry in history.items():
+        if aid not in present:
+            # The artist page is gone, so its history genres have no page to
+            # hang on. Warn loudly; docs say what to do.
+            print(
+                f"WARNING: genre_history artist {entry.get('name')} ({aid}) is not in "
+                f"artists.json; genres {entry.get('genres')} may lose their pages",
+                file=sys.stderr,
+            )
+
+    with open(GENRE_HISTORY_PATH, "w") as f:
+        json.dump(dict(sorted(history.items())), f, indent=2, ensure_ascii=False)
+        f.write("\n")
+    print(f"Genre history: {len(history)} artists, {added} new artist-genre tags → {GENRE_HISTORY_PATH}")
+
+
 def aggregate():
     genres = load_genres()
     snapshot = load_snapshot()
@@ -373,6 +423,8 @@ def aggregate():
     with open(artists_path, "w") as f:
         json.dump(artists, f, indent=2, ensure_ascii=False)
     print(f"Wrote {len(artists)} artists → {artists_path}")
+
+    update_genre_history(artists)
 
     # Write per-week shards: data/spotify/weekly/YYYY/YYYY-WNN.json
     weekly_dir = os.path.join(SPOTIFY_DATA_DIR, "weekly")

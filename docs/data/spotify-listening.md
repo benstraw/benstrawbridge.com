@@ -15,6 +15,7 @@ data/spotify/plays/<year>/<YYYY-Www>.json   rsync --delete of raw weekly shards
 data/spotify/genres.json                    copied genre cache, keyed by artist id
         └── scripts/aggregate_spotify.py ──▶ data/spotify/artists.json
                                              data/spotify/weekly/<year>/<YYYY-Www>.json
+                                             data/spotify/genre_history.json (append-only)
                                    │
               commit "spotify: sync play data YYYY-MM-DD" by github-actions[bot], pushed to main
                                    ▼
@@ -51,6 +52,7 @@ git add data/spotify && git commit -m "spotify: sync play data $(date -u +%F)"
 | `genres.json` | Genre cache by Spotify artist id | sync (copy) |
 | `artists.json` | One record per artist slug: `id`, `name`, `spotify_url`, `total_plays`, `first_seen`, `last_seen`, `genres`, `images`, `top_tracks` | `aggregate_spotify.py` |
 | `weekly/<year>/*.json` | Per-week summary: totals, unique artists, top artist and images | `aggregate_spotify.py` |
+| `genre_history.json` | Append-only. Spotify artist id → `{name, genres}`, every genre that artist has ever carried on this site. Never edit entries out | `aggregate_spotify.py` |
 | `topArtists.json`, `topArtists_first.json`, `topTracks*.json` | Historical top-N API snapshots; the aggregator uses `topArtists.json` to backfill genres | legacy, kept |
 | `snapshot-2024-06.json` | Preserved June 2024 baseline (created once from `topArtists_first.json`) | sync, once |
 
@@ -89,6 +91,40 @@ As of 2026-10-04: 940 artists, 7,354 total plays, weekly shards 2026-W07 →
   `img-src` ([deployment/csp.md](../deployment/csp.md)).
 - Known gap: artist pages have no `date`, so they sort to the bottom of any
   date-ordered feed (TODO at the top of the artists adaptor).
+
+## Genre pages never drop out
+
+A `/musical-genres/<genre>/` page exists only while some artist page carries
+that term. Spotify re-tags artists over time, and the garden's `genres.json`
+picks up the new labels (E-40 went from `cali rap`, `west coast rap` to
+`west coast hip hop`, `g-funk`). Before 2026-11-28 that silently deleted the
+old genre pages: 40 genres had dropped out, including
+`/musical-genres/west-coast-rap/` (142 Search Console impressions in 180 days)
+and `/musical-genres/contemporary-country/`, which then returned 404.
+
+The rule: **once a genre page is published, it stays.**
+
+- `aggregate_spotify.py` (`update_genre_history`) folds every sync's genres
+  into `data/spotify/genre_history.json`, keyed by Spotify artist id. Genres are
+  only ever added. The weekly workflow already commits all of `data/spotify/`,
+  so the file updates itself with no manual step.
+- The artist adaptor sets each page's `musical-genres` (and the visible
+  `musicalGenres` list) to its current genres followed by its retired ones from
+  the history. A retired genre's page keeps listing the real artists Ben heard
+  in it, with their links, and the artist page keeps linking to it. Meta
+  descriptions still use current genres only.
+- The file was seeded on 2026-11-28 from every committed version of
+  `artists.json`, `topArtists.json` and `topArtists_first.json` (890 artists,
+  576 genres, 40 of them retired).
+- `npm run test:genre-pages`, after a build, fails if any genre in the history
+  has no built page.
+- The aggregator warns if an artist in the history is missing from
+  `artists.json`, because that artist's retired genres would lose their only
+  page. If that happens, bring the artist back or, if the genre truly can't be
+  kept, add a 301 in `static/_redirects` to the closest live genre.
+
+New genres and returning ones change the genre counts below and need OG cards
+(`npm run og:generate -- --only /musical-genres/<slug>/`).
 
 ## Genre taxonomy effects
 

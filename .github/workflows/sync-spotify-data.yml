@@ -36,6 +36,8 @@ jobs:
         run: |
           bash website/scripts/sync-spotify-data.sh ${{ github.workspace }}/obsidian-music-garden
 
+      # data/spotify/ includes genre_history.json, which the aggregator appends
+      # to on every run so published /musical-genres/ pages never drop out.
       - name: Commit and push
         working-directory: website
         run: |

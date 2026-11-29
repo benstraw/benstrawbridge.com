@@ -1,6 +1,12 @@
 {{/* TODO: artist pages have no "dates" key set, so they sort to the bottom of the home feed.
      Fix: derive date from $artist.last_seen and pass "dates" (dict "date" $date) in $page. */}}
 {{ $artists := hugo.Data.spotify.artists }}
+{{/* Append-only: every genre each artist has ever carried on this site, kept
+     by scripts/aggregate_spotify.py. Spotify re-tags artists, and a genre that
+     no artist carries any more would lose its /musical-genres/ page and 404.
+     So each page's terms are its current genres plus its retired ones.
+     See docs/data/spotify-listening.md "Genre pages never drop out". */}}
+{{ $genreHistory := hugo.Data.spotify.genre_history | default dict }}
 
 {{ range $slug, $artist := $artists }}
   {{ $genreStr := delimit $artist.genres " · " }}
@@ -56,10 +62,27 @@
     {{ end }}
   {{ end }}
 
+  {{/* Current genres first (they lead the description and the page's genre
+       list), then retired ones from the history. Deduped by URL slug, not by
+       name: Spotify renamed "g funk" to "g-funk", both urlize to g-funk, and
+       carrying both made the term page's title flip between builds. The
+       current spelling wins. */}}
+  {{ $allGenres := $artist.genres | default slice }}
+  {{ $slugs := slice }}
+  {{ range $allGenres }}{{ $slugs = $slugs | append (urlize .) }}{{ end }}
+  {{ with index $genreHistory (string $artist.id) }}
+    {{ range .genres }}
+      {{ if not (in $slugs (urlize .)) }}
+        {{ $allGenres = $allGenres | append . }}
+        {{ $slugs = $slugs | append (urlize .) }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+
   {{ $params := dict
     "hideAsideBar" true
-    "musicalGenres" $artist.genres
-    "musical-genres" $artist.genres
+    "musicalGenres" $allGenres
+    "musical-genres" $allGenres
     "total_plays" $artist.total_plays
     "first_seen" $artist.first_seen
     "last_seen" $artist.last_seen
