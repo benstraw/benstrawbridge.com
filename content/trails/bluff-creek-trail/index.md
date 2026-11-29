@@ -68,13 +68,9 @@ The Bluff Creek Trail is a 4-mile loop that can be accessed from three locations
 
 {{< float-pic src="images/dunbarton-end-of-street.jpg" overlay="images/bs_full_wordmark.png" alt="The corner of Altamor Drive, where Dunbarton Avenue turns, with a gap between two houses where the trail starts" title="The Dunbarton entrance, on the corner where Dunbarton Avenue turns onto Altamor Drive" >}}
 
-{{< float-pic src="images/dunbarton-cul-de-sac.jpg" overlay="images/bs_full_wordmark.png" alt="Looking down a quiet residential street toward the corner where the trail starts, with palm trees and parked cars" title="Looking along Altamor Drive toward the trail entrance" >}}
-
 {{< float-pic src="images/petspace-and-yahoo.jpg" overlay="images/bs_full_wordmark.png" alt="A street intersection with the Wallis Annenberg PetSpace building and a Yahoo sign on the right" title="The Bluff Creek Drive end, with PetSpace and the Yahoo sign across the street" >}}
 
 {{< float-pic src="images/lincoln-gate-and-lmu-sign.jpg" overlay="images/bs_full_wordmark.png" alt="A paved path through a chain-link gate beside a grassy slope with the Loyola Marymount University sign and palm trees" title="The Lincoln Boulevard entrance, with the LMU sign on the hill beside it" >}}
-
-{{< float-pic src="images/lmu-entrance-sign.jpg" overlay="images/bs_full_wordmark.png" alt="The Loyola Marymount University entrance sign with tall palm trees, near the Lincoln Boulevard trail entrance" title="The LMU entrance on Lincoln Boulevard, right above the Lincoln trail entrance" >}}
 
 ## Bluff Creek Trail or Bluff Trail?
 
@@ -114,10 +110,6 @@ This is a classic Southern California trail with diverse scenic views:
 
 {{< float-pic src="images/sunset-wildflowers.jpg" overlay="images/bs_full_wordmark.png" alt="Sunset over Playa Vista from the trail, with yellow bush sunflowers in the foreground" title="Sunset and bush sunflowers above Playa Vista" >}}
 
-{{< float-pic src="images/railed-path-dusk.jpg" overlay="images/bs_full_wordmark.png" alt="A paved path with a green metal railing curving along the bluff at dusk" title="The railed stretch of the path at dusk" >}}
-
-{{< float-pic src="images/trail-wildflowers.jpg" overlay="images/bs_full_wordmark.png" alt="A narrow dirt and asphalt path between hillsides of yellow wildflowers under a cloudy sky" title="The path in wildflower season" >}}
-
 Along the trail, you will pass by notable sites such as:
 - The Spruce Goose building of Google headquarters.
 - IMAX headquarters.
@@ -129,15 +121,9 @@ Bluff Creek Trail offers a little slice of heaven, located on the border between
 
 ## Wildlife
 
-The creek and wetlands below the bluff pull in a lot of birds, and the bluff itself has its own. These are all from walks along the trail.
-
-{{< float-pic src="images/annas-hummingbird.jpg" overlay="images/bs_full_wordmark.png" alt="A male Anna's hummingbird perched on a bare twig with a rose-pink throat" title="An Anna's hummingbird on the bluff" >}}
+The creek and wetlands below the bluff pull in a lot of birds, including hummingbirds on the bluff, egrets and herons along the creek, and the occasional turtle crossing the path.
 
 {{< float-pic src="images/night-heron.jpg" overlay="images/bs_full_wordmark.png" alt="A black-crowned night heron standing on green reeds over water covered in duckweed" title="A black-crowned night heron in the duckweed" >}}
-
-{{< float-pic src="images/great-egret.jpg" overlay="images/bs_full_wordmark.png" alt="A great egret standing in shallow water with reeds behind it" title="A great egret wading in the creek" >}}
-
-{{< float-pic src="images/turtle-on-trail.jpg" overlay="images/bs_full_wordmark.png" alt="A turtle with yellow stripes on its shell crossing a path covered in dry leaves" title="A turtle crossing the trail" >}}
 
 ## Flood Damage from 2022
 
@@ -154,6 +140,4 @@ If you walk the trail, expect that repairs and closures can change over time. Ch
 Oberrieder Dog Park sits below the bluff near Seabluff Drive and West Bluff Creek Drive, an easy detour from the trail. It is a large fenced area with a wood-chip surface, benches, and shade from palms and pines.
 
 {{< float-pic src="images/oberrieder-dog-park.jpg" overlay="images/bs_full_wordmark.png" alt="A large fenced dog park covered in wood chips with a paved path along the left edge and palm trees at the far end" title="Oberrieder Dog Park, a big wood-chip yard below the bluff" >}}
-
-{{< float-pic src="images/dog-at-oberrieder.jpg" overlay="images/bs_full_wordmark.png" alt="A brown dog standing on wood chips with its tongue out and a tennis ball on the ground in front of it" title="A dog with a tennis ball at Oberrieder" >}}
 
