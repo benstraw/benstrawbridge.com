@@ -27,7 +27,7 @@ Archetypes create `draft = true`. Then, before committing:
 
 | Section | What it is | Notes |
 | --- | --- | --- |
-| `/` (`content/_index.md`) | Home: featured cards, "latest" feed, links module, latest-listening-week module | Feed excludes `params.excludedSections` and `excludedCategories = ["catalog"]`. Title is the page `<h1>` (`showHomeTitle = true`). |
+| `/` (`content/_index.md`) | Home: featured cards, "latest" feed, links module, latest-listening-week module | Feed excludes `params.excludedSections`. Title is the page `<h1>` (`showHomeTitle = true`). |
 | `/posts/` | Long-form writing: Hugo/Ryder how-tos, photography, music, LA, AI tooling | `listRecursive`, `loadLeaflet = true` (summaries can contain maps). Cascades `categories = ["posts"]`. |
 | `/projects/` | Case studies and personal projects; holds `recipes/`, `hiking/` (legacy hiking guide), `content-adaptors/books/`, `this-website/`, `the-ryder-theme-for-hugo/`… | Grid uses `listCardType = "-image"`. |
 | `/projects/recipes/` | Recipes, incl. *Mom's Family Recipes Cookbook* | Recipe archetype: schema.org Recipe fields in front matter, `ingredients` taxonomy, `{{</* recipe-ingredients-list */>}}`. |
@@ -37,7 +37,7 @@ Archetypes create `draft = true`. Then, before committing:
 | `/musical-genres/` | Taxonomy built from Spotify artist genres | ~500 terms; cloud floor and footer cap in [theme/ryder-forks.md](../theme/ryder-forks.md). |
 | `/consulting/` | Services page | `layout = "list-plain"` (prose, no children). Home feature card. |
 | `/everything-everywhere/` | Every page, one list | Custom layout. |
-| `/ingredients/`, `/tags/`, `/categories/` | Taxonomy landings | `categories/catalog` is excluded from the home feed. |
+| `/ingredients/`, `/tags/`, `/categories/` | Taxonomy landings | — |
 | `/fineprint/` | Privacy policy, Amazon affiliate disclosure, Spotify data-use disclosure | Update when adding a new tracker, affiliate program or data source. |
 | `/goals/`, `/portfolio/` | Small standalone pages | Excluded from home feed. |
 | `/test/` | Theme test page | `draft = true`; only visible with `-D`. |
@@ -72,7 +72,7 @@ Archetypes create `draft = true`. Then, before committing:
 
 Site shortcodes in `layouts/shortcodes/`: `tour-map` (Leaflet + GPX; keep in
 sync with `layouts/trails/single.ogcard.html`), `webamp`, `framed-shot`,
-`float-pic`, `alltrails-referral-link`, `affiliate-link-builder-form`. The
+`float-pic`, `alltrails-referral-link`. The
 theme supplies `picture`, `highlight`, `highlight-github`, `font-awesome`,
 `alert-wrapper`, `amazon-associate-link`, `recipe-ingredients-list`,
 `taxonomy-cloud` and others — see `themes/ryder/layouts/shortcodes/`.
@@ -84,5 +84,10 @@ script-src widening ([deployment/csp.md](../deployment/csp.md)). Don't add more.
 
 `params.amazon_associate_id = "benstrawbridge-20"`. Use the theme's
 `amazon-associate-link` shortcode rather than hand-built URLs, and keep
-`/fineprint/amazon-affiliate-disclosure/` accurate. AllTrails referrals use
+`/fineprint/amazon-affiliate-disclosure/` accurate. The affiliate product
+catalog (`/projects/product-marketing/`, `/categories/catalog/`) and the
+`/link-builder/` tool were removed on 2026-11-29: the product pages had 2–3
+search impressions each in 90 days and no clicks. Those URLs 404 on purpose;
+there is no equivalent page to 301 them to. Amazon links remain on the books
+content-adapter demo and a recipe, so the disclosure stays. AllTrails referrals use
 `alltrails-referral-link`.

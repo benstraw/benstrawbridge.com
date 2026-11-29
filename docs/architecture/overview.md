@@ -93,8 +93,8 @@ Cloudflare check "Workers Builds: benstrawbridge-com" ──▶ GH Action ──
 Root `layouts/` overrides the theme. Most directories are **site-only** section
 layouts (`books/`, `links/`, `listening*/`, `musical-genres/`, `trails/`,
 `everything-everywhere/`, `hike-with-ben/`, `grid-basic/`) and shortcodes
-(`tour-map`, `webamp`, `framed-shot`, `float-pic`, `alltrails-referral-link`,
-`affiliate-link-builder-form`). Six files are **forks** of theme files and must
+(`tour-map`, `webamp`, `framed-shot`, `float-pic`, `alltrails-referral-link`).
+Six files are **forks** of theme files and must
 be reconciled on every Ryder bump — see [theme/ryder-forks.md](../theme/ryder-forks.md).
 
 Per-page JSON-LD beyond the theme's site-wide `Person` entity lives in
