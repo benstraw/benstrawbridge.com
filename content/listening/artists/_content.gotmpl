@@ -63,11 +63,19 @@
   {{ end }}
 
   {{/* Current genres first (they lead the description and the page's genre
-       list), then retired ones from the history. */}}
+       list), then retired ones from the history. Deduped by URL slug, not by
+       name: Spotify renamed "g funk" to "g-funk", both urlize to g-funk, and
+       carrying both made the term page's title flip between builds. The
+       current spelling wins. */}}
   {{ $allGenres := $artist.genres | default slice }}
+  {{ $slugs := slice }}
+  {{ range $allGenres }}{{ $slugs = $slugs | append (urlize .) }}{{ end }}
   {{ with index $genreHistory (string $artist.id) }}
     {{ range .genres }}
-      {{ if not (in $allGenres .) }}{{ $allGenres = $allGenres | append . }}{{ end }}
+      {{ if not (in $slugs (urlize .)) }}
+        {{ $allGenres = $allGenres | append . }}
+        {{ $slugs = $slugs | append (urlize .) }}
+      {{ end }}
     {{ end }}
   {{ end }}
 
