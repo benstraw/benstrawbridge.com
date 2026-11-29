@@ -41,3 +41,6 @@ There is no test or lint workflow. The gates in
 | `.claude/commands/new-walking-tour.md` | `/new-walking-tour`: interviews the user and builds a `/trails/` page |
 
 `bd` (beads) was removed from this project; there is no `.beads` database.
+
+The integration PR workflow runs the OG retry and filename tests, builds a
+preview and checks browser interactions and HTTP responses in local Wrangler.

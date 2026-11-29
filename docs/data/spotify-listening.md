@@ -154,3 +154,15 @@ The retired `/projects/content-adaptors/spotify/` adaptor 301s to
 
 `/fineprint/spotify-data-use-disclosure/` describes this data use; keep it
 accurate if the pipeline starts collecting anything new.
+
+## Weekly cards and portraits
+
+The listening landing page and weekly archive use the same grid. Weeks stack
+on phones and sit two across from the medium breakpoint. Each card grows to
+fit its names, genre chips and totals. The two featured weeks switch to a
+side-by-side image when the card itself has enough room.
+
+The weekly detail page renders every artist link in the initial HTML. Portraits
+in the collapsed list get a source on first expansion. Both disclosures expose
+their state through `aria-expanded`. Artist thumbnails use the smallest Spotify
+image wide enough for the slot.

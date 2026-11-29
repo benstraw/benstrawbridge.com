@@ -5,17 +5,7 @@
     {{ .Content }}
   </header>
   {{ $paginator := .Paginate (.Pages.ByDate.Reverse) }}
-  {{/* Same 1 / 2 / 4 grid as the listening landing page. The lead row goes
-       double only on page 1, where those are genuinely the newest weeks. */}}
-  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-4">
-    {{ range $i, $w := $paginator.Pages }}
-      {{- $wideFrom := "" -}}
-      {{- if eq $paginator.PageNumber 1 -}}
-        {{- if eq $i 0 -}}{{- $wideFrom = "md" -}}{{- else if eq $i 1 -}}{{- $wideFrom = "lg" -}}{{- end -}}
-      {{- end -}}
-      {{- partial "card-weekly.html" (dict "page" $w "wideFrom" $wideFrom) -}}
-    {{ end }}
-  </div>
+  {{ partial "weekly-grid.html" (dict "weeks" $paginator.Pages "featureLatest" (eq $paginator.PageNumber 1)) }}
   {{ template "_internal/pagination.html" . }}
 </div>
 {{ end }}

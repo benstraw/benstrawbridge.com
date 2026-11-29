@@ -252,3 +252,25 @@ if (typeof changeBackgroundImage === "function") {
     "https://lh3.googleusercontent.com/pw/ABLVV875N7UIlnDhom-ggcxRAYKB4zGp4tdJlfg92qBNhdq2Ne761IbqOGpIONrThF4OLWnoim_bklMle8y4YRQ_m8ir6Lpemve2p0FRd14wAL2zjHlSZY_yt5bnizUyWuS5lG3vPuCMjZRUxW1-w2-_IPZ8Hw=w1155-h650-s-no-gm?authuser=0",
   ]);
 }
+
+Alpine.data('weeklyDisclosure', () => ({
+  expanded: false,
+  toggle() {
+    this.expanded = !this.expanded
+    if (this.expanded) {
+      for (const image of this.$el.closest('section').querySelectorAll('img[data-src]')) {
+        image.src = image.dataset.src
+        image.removeAttribute('data-src')
+      }
+    }
+  },
+}))
+
+const darkHeader = document.querySelector('source[data-dark-header]')
+if (darkHeader) {
+  const syncHeader = () => {
+    darkHeader.media = document.documentElement.classList.contains('dark') ? 'all' : 'not all'
+  }
+  syncHeader()
+  new MutationObserver(syncHeader).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] })
+}

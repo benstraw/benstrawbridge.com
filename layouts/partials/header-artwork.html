@@ -1,0 +1,14 @@
+{{- $classes := .Param "twClasses.headerBackgroundFrameInner" | default "" -}}
+{{- with partial "header-image-path.html" . -}}
+  {{- with resources.Get (printf "header-photos/%s" (path.Base .)) -}}
+    {{- $srcset := partialCached "header-srcset.html" . .Name -}}
+    <picture class="header-artwork" aria-hidden="true">
+      {{- if in (split $classes " ") "dark:bg-header-artist-date-two" -}}
+        {{- with resources.Get "header-photos/artist-date-two-night.webp" -}}
+        <source data-dark-header media="(prefers-color-scheme: dark)" srcset="{{ partialCached "header-srcset.html" . .Name }}" sizes="(min-width: 1280px) 1248px, 100vw">
+        {{- end -}}
+      {{- end -}}
+      <img src="{{ (.Resize "640x webp q80").RelPermalink }}" srcset="{{ $srcset }}" sizes="(min-width: 1280px) 1248px, 100vw" alt="" width="{{ .Width }}" height="{{ .Height }}" fetchpriority="high">
+    </picture>
+  {{- end -}}
+{{- end -}}

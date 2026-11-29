@@ -36,13 +36,7 @@
       {{- end -}}
 
       {{- with .Params.spotifyImages -}}
-        {{- $chosen := dict -}}
-        {{- range . -}}
-          {{- if and (le .width 640) (gt .width ($chosen.width | default 0)) -}}
-            {{- $chosen = . -}}
-          {{- end -}}
-        {{- end -}}
-        {{- if not $chosen.url -}}{{- $chosen = index . 0 -}}{{- end -}}
+        {{- $chosen := partial "spotify-image.html" (dict "images" . "width" 640) -}}
         {{- with $chosen.url -}}
         <figure class="not-prose">
           <img src="{{ . }}" width="{{ $chosen.width }}" height="{{ $chosen.height }}" alt="{{ $.Title }}" class="rounded">
@@ -51,7 +45,7 @@
       {{- end -}}
 
 
-      <h3>Spotify</h3>
+      <h2>Spotify</h2>
       {{- partial "cta-button.html" (dict
         "button_type" "spotify"
         "button_label" .Title
@@ -59,7 +53,7 @@
       -}}
 
       {{- with .Params.topTracks -}}
-      <h3>Top Tracks</h3>
+      <h2>Top Tracks</h2>
       <ol class="not-prose space-y-1">
         {{- range . -}}
         <li class="flex items-start justify-between gap-4 text-sm py-1 border-b border-neutral-100 dark:border-neutral-800">

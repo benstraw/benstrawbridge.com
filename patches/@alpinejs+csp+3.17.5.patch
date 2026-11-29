@@ -1,0 +1,30 @@
+diff --git a/node_modules/@alpinejs/csp/dist/module.cjs.js b/node_modules/@alpinejs/csp/dist/module.cjs.js
+index 1c95e5d..2679e6c 100644
+--- a/node_modules/@alpinejs/csp/dist/module.cjs.js
++++ b/node_modules/@alpinejs/csp/dist/module.cjs.js
+@@ -4540,1 +4540,1 @@ var alpine_default = Alpine;
+-  if (key === "styleMedia" || key === "sharedStorage")
++  if (key === "styleMedia" || key === "sharedStorage" || (key === "fence" && typeof globalThis.Fence === "function"))
+@@ -5372,1 +5372,1 @@ var Evaluator = class {
+-    if (globals.has(prop)) {
++    if (globals.has(prop) || (typeof globalThis.Fence === "function" && prop instanceof globalThis.Fence)) {
+diff --git a/node_modules/@alpinejs/csp/dist/module.esm.js b/node_modules/@alpinejs/csp/dist/module.esm.js
+index 0d55f3b..8946e00 100644
+--- a/node_modules/@alpinejs/csp/dist/module.esm.js
++++ b/node_modules/@alpinejs/csp/dist/module.esm.js
+@@ -1896,1 +1896,1 @@ var alpine_default = Alpine;
+-  if (key === "styleMedia" || key === "sharedStorage")
++  if (key === "styleMedia" || key === "sharedStorage" || (key === "fence" && typeof globalThis.Fence === "function"))
+@@ -2728,1 +2728,1 @@ var Evaluator = class {
+-    if (globals.has(prop)) {
++    if (globals.has(prop) || (typeof globalThis.Fence === "function" && prop instanceof globalThis.Fence)) {
+diff --git a/node_modules/@alpinejs/csp/src/parser.js b/node_modules/@alpinejs/csp/src/parser.js
+index 99ef7bd..cf3f46e 100644
+--- a/node_modules/@alpinejs/csp/src/parser.js
++++ b/node_modules/@alpinejs/csp/src/parser.js
+@@ -6,1 +6,1 @@ let globals = new Set()
+-    if (key === "styleMedia" || key === "sharedStorage") return
++    if (key === "styleMedia" || key === "sharedStorage" || (key === "fence" && typeof globalThis.Fence === "function")) return
+@@ -989,1 +989,1 @@ class Evaluator {
+-        if (globals.has(prop)) {
++        if (globals.has(prop) || (typeof globalThis.Fence === "function" && prop instanceof globalThis.Fence)) {

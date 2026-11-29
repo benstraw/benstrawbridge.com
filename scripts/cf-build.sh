@@ -45,14 +45,16 @@ if ! hugo version 2>/dev/null | grep -q "extended"; then
 fi
 "$HUGO_BIN" version
 
-# 3. Build.
+# 3. Allow a separate output directory for integration tests alongside hugo server.
+output="${CF_BUILD_DIR:-public}"
 if [ "$BRANCH" = "$PRODUCTION_BRANCH" ]; then
   echo "cf-build: production build (branch ${BRANCH})"
-  "$HUGO_BIN" --gc --minify --cleanDestinationDir
+  "$HUGO_BIN" --destination "$output" --gc --minify --cleanDestinationDir
 else
   echo "cf-build: preview build (branch ${BRANCH})"
-  PUBLIC_POSTHOG_KEY="" "$HUGO_BIN" --gc --minify --cleanDestinationDir \
+  PUBLIC_POSTHOG_KEY="" "$HUGO_BIN" --destination "$output" --gc --minify --cleanDestinationDir \
     --environment "${HUGO_ENVIRONMENT:-production}" \
     --baseURL "${CF_PREVIEW_BASEURL:-/}"
-  printf '\n/*\n  X-Robots-Tag: noindex\n' >>public/_headers
+  awk '{ print } $0 == "/*" { print "  X-Robots-Tag: noindex" }' "$output/_headers" > "$output/_headers.preview"
+  mv "$output/_headers.preview" "$output/_headers"
 fi

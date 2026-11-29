@@ -29,9 +29,10 @@ and the link-card dates were neutral-400 on white (about 2.5:1).
 
 How it hooks in:
 
-- `[params.fonts] googleFontsFamily` in `config/_default/hugo.toml` loads the
-  faces through the theme's `head/fonts.html`. Google Fonts' hosts were already
-  in the CSP.
+- The site serves Latin and extended-Latin WOFF2 subsets from `static/fonts/`,
+  alongside their licenses. The head preloads the Latin Atkinson variable
+  and Titillium bold files. The wordmark's local bold fallback matches its
+  width while the webfont loads. `fonts.css` defines the faces.
 - `[params.twClasses] body` drops the theme's `font-titillium` from `<body>`, so
   `typography.css` sets the body face. The wordmark keeps its own class.
 - `typography.css` points every `--tw-prose-*` and `--tw-prose-invert-*`
@@ -59,7 +60,7 @@ Where the sheet is, all in `reading-panel.css`, no template forked:
 | Pages | Sheet | How it's found |
 | --- | --- | --- |
 | Posts and other regular pages (theme `single.html`) | A `::before` layer under rows 2+ of the article grid; header, text, aside and prev/next get explicit rows and columns | `.grid:has(> .article-header)` |
-| Trails | The content wrapper | `div:has(> #trail-content-raw)` |
+| Trails | The content wrapper | `.trail-sheet` |
 | List pages, `/consulting/`, genre pages | The intro `.prose` block after the header, when it has content; cards and the tag cloud stay on the page | `header:not(.article-header) + .prose:not(:empty)` |
 | Artist pages | The content block after the header, widened to the full row | same, plus `.grid > header + .prose` |
 

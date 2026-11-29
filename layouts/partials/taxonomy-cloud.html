@@ -139,7 +139,7 @@
       {{- end }}
 
       <a href="{{ printf "%s%s/%s" site.BaseURL $taxonomy ($name | urlize) }}"
-         class="tagcloud-item px-2 [order:var(--oc)]" style="--oc: {{ mul $tagCount -1 }}; font-size: {{ $fontSize }}rem;">
+         class="tagcloud-item px-2 [order:var(--oc)]" style="--oc: {{ mul $tagCount -1 }}; font-size: min({{ $fontSize }}rem, 10vw);">
          <span class="{{ $classes }} {{ $gradientClass }}">{{ $name }}<sup>{{ $tagCount }}</sup></span></a>
     {{- end }}
   {{- end }}

@@ -1,0 +1,11 @@
+.weekly-cell { container-type: inline-size; min-width: 0; }
+.weekly-detail { display: none; }
+@container (min-width: 28rem) {
+  .weekly-feature .weekly-card { flex-direction: row; }
+  .weekly-feature .weekly-cover { position: relative; width: 38%; height: auto; }
+  .weekly-feature .weekly-cover img { position: absolute; inset: 0; }
+  .weekly-feature .weekly-copy { padding: 1.25rem; gap: .625rem; }
+  .weekly-feature .weekly-title { font-size: 1.375rem; }
+  .weekly-feature .weekly-summary { display: none; }
+  .weekly-feature .weekly-detail { display: revert; }
+}

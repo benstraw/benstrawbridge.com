@@ -14,6 +14,7 @@
    All found with :has() / sibling selectors, so no theme template is forked. */
 
 :root {
+  --reading-measure: calc(var(--type-body-size) * 37.75);
   --panel-page: #e5e7eb;        /* gray-200 */
   --panel-bg: #ffffff;
   --panel-top-color: #075985;   /* brand sky-800 */
@@ -40,7 +41,7 @@
 /* ---- Sheet look, shared ------------------------------------------------ */
 
 :is(
-  div:has(> #trail-content-raw),
+  .trail-sheet,
   header:not(.article-header) + .prose:not(:empty)
 ),
 .grid:has(> .article-header)::before {
@@ -51,7 +52,7 @@
 
 /* ---- Trails, list, genre and artist pages: the element is the sheet ---- */
 
-:is(div:has(> #trail-content-raw), header:not(.article-header) + .prose:not(:empty)) {
+:is(.trail-sheet, header:not(.article-header) + .prose:not(:empty)) {
   padding: 1.25rem 1rem 2rem;
   margin-top: 1rem;
   margin-bottom: 2rem;
@@ -65,7 +66,7 @@
 }
 
 @media (min-width: 768px) {
-  :is(div:has(> #trail-content-raw), header:not(.article-header) + .prose:not(:empty)) {
+  :is(.trail-sheet, header:not(.article-header) + .prose:not(:empty)) {
     padding: 2rem 2.5rem 2.5rem;
   }
 }
@@ -158,7 +159,7 @@
    paragraph and centered on a different line, leaving headings looking
    left-aligned. 37.75em of body text is 68 Atkinson zeros. */
 :is(.prose, .prose > .content) > :is(p, ul, ol, h2, h3, h4, h5, h6, blockquote, dl, pre, hr) {
-  max-width: calc(var(--type-body-size) * 37.75);
+  max-width: var(--reading-measure);
   margin-inline: auto;
 }
 
@@ -166,5 +167,5 @@
    <a class="block w-max">) line up with the capped text column instead of
    the sheet's edge. */
 :is(.prose, .prose > .content) > a.block {
-  margin-left: max(0px, (100% - var(--type-body-size) * 37.75) / 2);
+  margin-left: max(0px, (100% - var(--reading-measure)) / 2);
 }

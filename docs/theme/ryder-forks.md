@@ -187,3 +187,8 @@ of those keys, and `weight` orders cards inside a group. A trail whose `area`
 matches no key fails the build. There is no pagination. Cards still come from
 `listCardType` (`-trail`). When bumping Ryder, compare against the theme's
 `_default/list.html` header and prose block, which this file copies.
+
+Ryder v0.5.3 supplies named share links, larger pagination targets, a header
+artwork partial and optional on-demand Leaflet. The site supplies the header
+picture and shares its image selection with the section OG cards. The trail
+list calls the same content header as other site lists.
