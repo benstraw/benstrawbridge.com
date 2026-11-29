@@ -1,12 +1,17 @@
-/* Reading panel (2026-11). Article text sits on a contained "page": a
+/* Reading panel (2026-11). Text sits on a contained "page": a
    square-cornered sheet with a brand-blue rule across the top, on a gray
    page color, and its text blocks are capped at about 68 characters per line.
    Chosen by Ben over a white rounded sheet and a warm cream one, and over
    full-width text; see docs/content/typography.md.
 
-   The sheet is the article grid on regular pages (theme single.html; the
-   grid that holds .article-header) and the content wrapper on trails
-   (layouts/trails/single.html). Found with :has(), so no template changes. */
+   One rule everywhere: the colored page header sits ON the page, and the
+   sheet starts below it, holding the text.
+   - Posts (theme single.html): the header, text, aside and prev/next links
+     share one grid, so the sheet is a ::before layer placed from row 2 down.
+   - Trails (layouts/trails/single.html): the wrapper around the content.
+   - List, genre and artist pages: the .prose block right after the header.
+     Cards and the tag cloud stay on the page.
+   All found with :has() / sibling selectors, so no theme template is forked. */
 
 :root {
   --panel-page: #e5e7eb;        /* gray-200 */
@@ -32,30 +37,115 @@
   background-color: var(--panel-page);
 }
 
-/* The sheet. */
-.grid:has(> .article-header),
-div:has(> #trail-content-raw) {
+/* ---- Sheet look, shared ------------------------------------------------ */
+
+:is(
+  div:has(> #trail-content-raw),
+  header:not(.article-header) + .prose:not(:empty)
+),
+.grid:has(> .article-header)::before {
   background: var(--panel-bg);
   border-top: 4px solid var(--panel-top-color);
   box-shadow: var(--panel-shadow);
+}
+
+/* ---- Trails, list, genre and artist pages: the element is the sheet ---- */
+
+:is(div:has(> #trail-content-raw), header:not(.article-header) + .prose:not(:empty)) {
   padding: 1.25rem 1rem 2rem;
-  margin-top: 0.75rem;
+  margin-top: 1rem;
   margin-bottom: 2rem;
 }
 
+/* Artist pages put the content in md:col-span-10; widen it to the full row
+   so the sheet lines up with the header. */
+.grid > header:not(.article-header) + .prose {
+  grid-column: 1 / -1;
+  max-width: none;   /* the template's max-w-max shrank it to its content */
+}
+
 @media (min-width: 768px) {
-  .grid:has(> .article-header),
-  div:has(> #trail-content-raw) {
+  :is(div:has(> #trail-content-raw), header:not(.article-header) + .prose:not(:empty)) {
     padding: 2rem 2.5rem 2.5rem;
   }
 }
 
-/* Phones: run the sheet edge to edge so it doesn't cost reading width. The
-   post wrapper's side padding is px-3; the trail wrapper is the sheet. */
+/* Phones: edge to edge. List wrappers are p-2 (0.5rem); the trail wrapper
+   is itself the sheet. */
 @media (max-width: 639px) {
-  .grid:has(> .article-header) {
-    margin-inline: -0.75rem;
+  header:not(.article-header) + .prose:not(:empty) {
+    margin-inline: -0.5rem;
+    width: calc(100% + 1rem);
+    min-width: calc(100% + 1rem);
   }
+}
+
+/* ---- Posts: sheet as a layer under rows 2+ of the article grid --------- */
+
+/* Every item gets an explicit row and column, or auto-placement would steer
+   around the ::before layer and add columns. Rows: header 1, text 2, aside
+   2 (3 on phones), prev/next last. */
+.grid:has(> .article-header) {
+  row-gap: 1rem;
+}
+
+.grid:has(> .article-header) > .article-header {
+  grid-row: 1;
+  grid-column: 1 / -1;
+  margin-bottom: 2rem;
+}
+
+.grid:has(> .article-header) > .prose {
+  grid-row: 2;
+  grid-column: 1 / -1;
+}
+
+.grid:has(> .article-header) > aside {
+  grid-row: 3;
+  grid-column: 1 / -1;
+}
+
+.grid:has(> .article-header) > :last-child:not(aside, .prose, .article-header) {
+  grid-row: 4;
+  grid-column: 1 / -1;
+}
+
+.grid:has(> .article-header)::before {
+  content: "";
+  grid-row: 2 / 5;
+  grid-column: 1 / -1;
+  margin: -2rem -0.75rem -1.5rem;
+}
+
+/* The sheet matches the header's width; the text is padded inside it. */
+.grid:has(> .article-header) > :is(.prose, aside),
+.grid:has(> .article-header) > :last-child:not(aside, .prose, .article-header) {
+  padding-inline: 1rem;
+}
+
+@media (min-width: 768px) {
+  .grid:has(> .article-header):has(> aside) > .prose {
+    grid-column: 1 / span 9;
+    padding-right: 0;
+  }
+  .grid:has(> .article-header) > aside {
+    grid-row: 2;
+    grid-column: 10 / span 3;
+    padding-left: 0;
+  }
+  .grid:has(> .article-header) > :last-child:not(aside, .prose, .article-header) {
+    grid-row: 3;
+  }
+  .grid:has(> .article-header)::before {
+    grid-row: 2 / 4;
+    margin: -2rem 0 -1.5rem;
+  }
+  .grid:has(> .article-header) > :is(.prose, aside),
+  .grid:has(> .article-header) > :last-child:not(aside, .prose, .article-header) {
+    padding-inline: 2.5rem;
+  }
+  .grid:has(> .article-header):has(> aside) > .prose { padding-right: 0; }
+  .grid:has(> .article-header) > aside { padding-left: 0; }
 }
 
 /* Text blocks cap at about 68 characters and center in the sheet; photos,
@@ -70,4 +160,11 @@ div:has(> #trail-content-raw) {
 :is(.prose, .prose > .content) > :is(p, ul, ol, h2, h3, h4, h5, h6, blockquote, dl, pre, hr) {
   max-width: calc(var(--type-body-size) * 37.75);
   margin-inline: auto;
+}
+
+/* Block-level buttons directly in the prose (cta-button.html renders
+   <a class="block w-max">) line up with the capped text column instead of
+   the sheet's edge. */
+:is(.prose, .prose > .content) > a.block {
+  margin-left: max(0px, (100% - var(--type-body-size) * 37.75) / 2);
 }
