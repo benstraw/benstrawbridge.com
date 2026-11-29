@@ -44,19 +44,31 @@ How it hooks in:
 
 ## The reading page
 
-Posts and trails sit on a contained page: a square-cornered sheet with a
-4px brand-blue rule across the top (sky-800, sky-300 in dark mode), white on
-a `gray-200` page color (`zinc-800` with a `zinc-700` edge on near-black
-`zinc-950` in dark mode; the dark sheet has to be clearly lighter than the
-page or it disappears). On phones the
-sheet runs edge to edge. Text blocks directly inside `.prose` (paragraphs,
-lists, headings, quotes) are capped at 68ch and centered; photos, maps,
-tables and the trail's boxed sections keep the full width.
+One rule everywhere: the colored page header sits on the page, and a sheet
+below it holds the text. The sheet is square-cornered with a 4px brand-blue
+rule across the top (sky-800, sky-300 in dark mode), white on a `gray-200`
+page color (`zinc-800` with a `zinc-700` edge on near-black `zinc-950` in
+dark mode; the dark sheet has to be clearly lighter than the page or it
+disappears). On phones it runs edge to edge. Text blocks directly inside
+`.prose` (paragraphs, lists, headings, quotes) are capped at 68 characters
+and centered; photos, maps, tables and the trail's boxed sections keep the
+full width. Block buttons (`cta-button.html`) line up with the text.
 
-The sheet is found with `:has()` (the theme's article grid that holds
-`.article-header`, and the trail's wrapper around `#trail-content-raw`), so no
-template is forked. If Ryder changes `single.html`'s grid, check this still
-matches. The page color applies site-wide.
+Where the sheet is, all in `reading-panel.css`, no template forked:
+
+| Pages | Sheet | How it's found |
+| --- | --- | --- |
+| Posts and other regular pages (theme `single.html`) | A `::before` layer under rows 2+ of the article grid; header, text, aside and prev/next get explicit rows and columns | `.grid:has(> .article-header)` |
+| Trails | The content wrapper | `div:has(> #trail-content-raw)` |
+| List pages, `/consulting/`, genre pages | The intro `.prose` block after the header, when it has content; cards and the tag cloud stay on the page | `header:not(.article-header) + .prose:not(:empty)` |
+| Artist pages | The content block after the header, widened to the full row | same, plus `.grid > header + .prose` |
+
+If Ryder changes `single.html`'s grid or the list header markup, check these
+still match. The page color applies site-wide.
+
+**Measure:** the cap is `calc(var(--type-body-size) * 37.75)`, not `68ch`.
+`ch` resolves against each element's own font size, so a `68ch` heading was
+much wider than a `68ch` paragraph and centered on a different line.
 
 Ben chose this (2026-11-29) on a preview over a white rounded sheet, a warm
 cream sheet, and full-width text. Long lines were about 90 characters at 20px;
