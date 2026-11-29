@@ -256,6 +256,8 @@ Lede paragraph (2–3 sentences): neighborhood, vibe, why this walk, parking hoo
 **Best time:** ...
 **Bathrooms:** ...
 
+(Any "About This …" heading works. `layouts/trails/single.html` turns these lines, or a bullet list of `**Label:** value` items, into a label-and-value table inside a card.)
+
 ## Stops
 
 ### {Stop Display Name} {#stop-slug}
