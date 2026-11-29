@@ -34,7 +34,9 @@
   {{ with .OutputFormats.Get "html" }}{{ $canonical = .RelPermalink }}{{ end }}
   {{ $generatedPath := "images/og/generated/home.jpg" }}
   {{ if ne $canonical "/" }}
-    {{ $generatedPath = printf "images/og/generated/%s.jpg" (strings.Trim (strings.TrimSuffix "/" $canonical) "/") }}
+    {{/* RelPermalink is percent-encoded for non-ASCII slugs; card files are
+         named with the decoded path (scripts/og-lib.mjs outputRelative). */}}
+    {{ $generatedPath = printf "images/og/generated/%s.jpg" (urls.PathUnescape (strings.Trim (strings.TrimSuffix "/" $canonical) "/")) }}
   {{ end }}
   {{ with resources.Get $generatedPath }}
     {{ $featured = . }}
