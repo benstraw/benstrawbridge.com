@@ -46,7 +46,9 @@ How it hooks in:
 
 Posts and trails sit on a contained page: a square-cornered sheet with a
 4px brand-blue rule across the top (sky-800, sky-300 in dark mode), white on
-a `gray-200` page color (`zinc-900` on near-black in dark mode). On phones the
+a `gray-200` page color (`zinc-800` with a `zinc-700` edge on near-black
+`zinc-950` in dark mode; the dark sheet has to be clearly lighter than the
+page or it disappears). On phones the
 sheet runs edge to edge. Text blocks directly inside `.prose` (paragraphs,
 lists, headings, quotes) are capped at 68ch and centered; photos, maps,
 tables and the trail's boxed sections keep the full width.
