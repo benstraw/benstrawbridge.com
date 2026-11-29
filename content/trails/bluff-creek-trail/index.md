@@ -66,6 +66,8 @@ The Bluff Creek Trail is a 4-mile loop that can be accessed from three locations
 2. **Bluff Creek Drive**: Across the street from Yahoo and the Annenberg PetSpace Adoption Center.
 3. **Lincoln Boulevard**: Near the fountain, although there is no parking near this entrance. However, you can usually park easily at the [Sports Park](/trails/pv-tour/#where-to-park-for-bluff-creek-trail) next to Playa Vista Elementary, just down the hill from the trailhead.
 
+{{< float-pic src="images/lmu-entrance-sign.jpg" overlay="images/bs_full_wordmark.png" alt="The Loyola Marymount University entrance sign with tall palm trees, near the Lincoln Boulevard trail entrance" title="The LMU entrance on Lincoln Boulevard, right above the Lincoln trail entrance" >}}
+
 ## Bluff Creek Trail or Bluff Trail?
 
 People mix these up all the time, and the names don't help: they are two different trails near each other. The Bluff Creek Trail is the longer one described on this page, the roughly 4-mile loop with the three access points, the dog parks, and the Playa Vista loop back. The [Bluff Trail](/trails/bluff-trail/) is a short path along the bluff just west of LMU, beside the One Westbluff neighborhood, about 0.9 miles each way. If you searched for "Bluff Trail" in Playa del Rey and wound up here, the Bluff Trail page has the map, the start, and the parking for that walk.
@@ -89,6 +91,9 @@ This trail can be completed in various ways:
 
 There is a lower trail that is closed due to the bird migration season. While it had limited access at times in the past, restrictions have recently been increased, and it is not advisable to enter this area.
 
+{{< float-pic src="images/wildlife-gate.jpg" overlay="images/bs_full_wordmark.png" alt="A locked chain-link gate across a gravel path at sunset, with a No Trespassing sign and a Wildlife Protection Area sign" title="The gate to the wildlife protection area: authorized access only, not a public trail" >}}
+
+
 ## Scenic Highlights
 
 This is a classic Southern California trail with diverse scenic views:
@@ -96,6 +101,14 @@ This is a classic Southern California trail with diverse scenic views:
 - **Hollywood Sign**: Can be seen at one point.
 - **Mount Wilson and the Radio Towers**: Possibly visible with a zoom lens or very good eyesight.
 - **Landmarks**: Various parts of Miracle Mile, Santa Monica, Marina del Rey, and even Downtown Los Angeles (though Playa Vista is very close by).
+
+{{< float-pic src="images/spruce-goose-from-the-bluff.jpg" overlay="images/bs_full_wordmark.png" alt="The Spruce Goose hangar in Playa Vista from the bluff, with a large G on the dark building and the Westside skyline behind" title="The Spruce Goose building seen from the bluff" >}}
+
+{{< float-pic src="images/sunset-wildflowers.jpg" overlay="images/bs_full_wordmark.png" alt="Sunset over Playa Vista from the trail, with yellow bush sunflowers in the foreground" title="Sunset and bush sunflowers above Playa Vista" >}}
+
+{{< float-pic src="images/railed-path-dusk.jpg" overlay="images/bs_full_wordmark.png" alt="A paved path with a green metal railing curving along the bluff at dusk" title="The railed stretch of the path at dusk" >}}
+
+{{< float-pic src="images/trail-wildflowers.jpg" overlay="images/bs_full_wordmark.png" alt="A narrow dirt and asphalt path between hillsides of yellow wildflowers under a cloudy sky" title="The path in wildflower season" >}}
 
 Along the trail, you will pass by notable sites such as:
 - The Spruce Goose building of Google headquarters.
@@ -105,3 +118,34 @@ Along the trail, you will pass by notable sites such as:
 - Multiple dog runs: Playa Vista Bluff Creek Dog Run and Oberrieder Dog Run.
 
 Bluff Creek Trail offers a little slice of heaven, located on the border between Westchester and Playa Vista, just below the bluffs of Loyola Marymount University. Whether you're looking for a scenic walk, a neighborhood loop, or a place to enjoy with your furry friends, this trail has something for everyone.
+
+## Wildlife
+
+The creek and wetlands below the bluff pull in a lot of birds, and the bluff itself has its own. These are all from walks along the trail.
+
+{{< float-pic src="images/annas-hummingbird.jpg" overlay="images/bs_full_wordmark.png" alt="A male Anna's hummingbird perched on a bare twig with a rose-pink throat" title="An Anna's hummingbird on the bluff" >}}
+
+{{< float-pic src="images/night-heron.jpg" overlay="images/bs_full_wordmark.png" alt="A black-crowned night heron standing on green reeds over water covered in duckweed" title="A black-crowned night heron in the duckweed" >}}
+
+{{< float-pic src="images/great-egret.jpg" overlay="images/bs_full_wordmark.png" alt="A great egret standing in shallow water with reeds behind it" title="A great egret wading in the creek" >}}
+
+{{< float-pic src="images/turtle-on-trail.jpg" overlay="images/bs_full_wordmark.png" alt="A turtle with yellow stripes on its shell crossing a path covered in dry leaves" title="A turtle crossing the trail" >}}
+
+## Flood Damage from 2022
+
+The heavy rains of 2022 hit this trail hard. The slope above the path gave way in places, and a section of the trail itself sank. Parts of the hillside were covered in plastic sheeting held down with sandbags, and the washed-out stretch was fenced off.
+
+{{< float-pic src="images/flood-sinkhole.jpg" overlay="images/bs_full_wordmark.png" alt="A sinkhole in the trail surrounded by sandbags, metal barriers and a barricade, with a tarped hillside on the left" title="A section of the path sunk into a hole after the 2022 floods" >}}
+
+{{< float-pic src="images/tarped-slope.jpg" overlay="images/bs_full_wordmark.png" alt="Looking up a hillside covered in white plastic sheeting and sandbags, with a row of palm trees along the top" title="The hillside above the trail, tarped and sandbagged" >}}
+
+If you walk the trail, expect that repairs and closures can change over time. Check the map above and look for barriers on site.
+
+## Oberrieder Dog Park
+
+Oberrieder Dog Park sits below the bluff near Seabluff Drive and West Bluff Creek Drive, an easy detour from the trail. It is a large fenced area with a wood-chip surface, benches, and shade from palms and pines.
+
+{{< float-pic src="images/oberrieder-dog-park.jpg" overlay="images/bs_full_wordmark.png" alt="A large fenced dog park covered in wood chips with a paved path along the left edge and palm trees at the far end" title="Oberrieder Dog Park, a big wood-chip yard below the bluff" >}}
+
+{{< float-pic src="images/dog-at-oberrieder.jpg" overlay="images/bs_full_wordmark.png" alt="A brown dog standing on wood chips with its tongue out and a tennis ball on the ground in front of it" title="A dog with a tennis ball at Oberrieder" >}}
+
