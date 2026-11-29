@@ -6,6 +6,8 @@
     "test:fa-icons": "node scripts/check-fa-icons.mjs",
     "og:generate": "node scripts/generate-og.mjs",
     "og:check": "node scripts/generate-og.mjs --check",
+    "og:remote:pull": "node scripts/og-remote.mjs pull",
+    "og:remote:deploy": "node scripts/og-remote.mjs deploy",
     "og:test": "node --test scripts/og.test.mjs",
     "og:gallery": "node scripts/generate-og-tests.mjs",
     "og:gallery:check": "node scripts/generate-og-tests.mjs --check",

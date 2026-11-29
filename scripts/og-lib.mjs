@@ -6,12 +6,24 @@ export const HEIGHT = 630;
 export const JPEG_QUALITY = 84;
 export const RENDERER_VERSION = 1;
 
+// Sections whose cards are generated from data rather than authored, change on
+// every Spotify sync, and are served from the card Worker instead of git
+// (docs/seo/og-cards.md#remote-cards). The /musical-genres/ terms report
+// section "listening" (layouts/partials/og-card/card.html), so this one entry
+// covers both /listening/ and /musical-genres/.
+export const REMOTE_SECTIONS = Object.freeze(['listening']);
+
+export function isRemoteSection(section) {
+  return REMOTE_SECTIONS.includes(section);
+}
+
 export function parseOgArgs(argv) {
-  const opts = { check: false, force: false, only: null, onlyPaths: [], section: null, skipBuild: false, stubTiles: false, jobs: 4 };
+  const opts = { check: false, force: false, remote: false, only: null, onlyPaths: [], section: null, skipBuild: false, stubTiles: false, jobs: 4 };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
     if (arg === '--check') opts.check = true;
     else if (arg === '--force') opts.force = true;
+    else if (arg === '--remote') opts.remote = true;
     else if (arg === '--only') {
       const canonical = normalizeCanonical(argv[++i]);
       opts.only ??= canonical;
@@ -27,9 +39,26 @@ export function parseOgArgs(argv) {
   return opts;
 }
 
+// A local run (the default) works only on committed cards; --remote works only
+// on the card Worker's sections. The two sets never overlap.
 export function matchesFilters(card, opts) {
   const onlyPaths = opts.onlyPaths?.length ? opts.onlyPaths : (opts.only ? [opts.only] : []);
-  return (!onlyPaths.length || onlyPaths.includes(card.canonical)) && (!opts.section || card.section === opts.section);
+  return isRemoteSection(card.section) === Boolean(opts.remote)
+    && (!onlyPaths.length || onlyPaths.includes(card.canonical))
+    && (!opts.section || card.section === opts.section);
+}
+
+// The card Worker deploy replaces every file, so a deploy from an incomplete
+// .og-remote/ would delete live cards. Returns why a deploy is unsafe, or null.
+export function remoteDeployProblem(localCards, liveCards, existingOutputs) {
+  const missingFiles = Object.entries(localCards)
+    .filter(([, entry]) => !existingOutputs.has(entry.output))
+    .map(([canonical]) => canonical);
+  if (missingFiles.length) return `${missingFiles.length} manifest entr${missingFiles.length === 1 ? 'y has' : 'ies have'} no image (first: ${missingFiles[0]})`;
+  const dropped = Object.keys(liveCards || {}).filter((canonical) => !(canonical in localCards));
+  if (dropped.length) return `${dropped.length} live card(s) would be deleted (first: ${dropped[0]}); restore .og-remote/ from the Worker with npm run og:remote:pull`;
+  if (!Object.keys(localCards).length) return 'the local manifest is empty';
+  return null;
 }
 
 export function isEligibleCard({ filePath = '', type = '', kind = '', section = '', canonical = '/', ogGenerate = true, ogImage = '' }) {

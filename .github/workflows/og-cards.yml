@@ -1,0 +1,55 @@
+# Re-render and deploy the listening and genre OG cards when their templates,
+# content adaptors, generator or data change outside the weekly sync (which
+# runs the same steps itself). See docs/seo/og-cards.md#remote-cards.
+#
+# The site build for the triggering push starts before the new cards are
+# deployed, so a brand-new page shows the fallback image until the next site
+# deploy; a changed card keeps its URL and is picked up then too.
+name: OG cards
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "layouts/_default/*.ogcard.html"
+      - "layouts/partials/og-card/**"
+      - "content/listening/**"
+      - "content/musical-genres/**"
+      - "data/spotify/**"
+      - "config/_default/hugo.toml"
+      - "scripts/generate-og.mjs"
+      - "scripts/og-lib.mjs"
+      - "scripts/og-remote.mjs"
+      - "og-worker/**"
+      - ".github/actions/og-remote-cards/**"
+      - ".github/workflows/og-cards.yml"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Re-render every listening and genre card
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+# Shared with sync-spotify-data.yml: two card deploys must never overlap, since
+# each deploy replaces the card Worker's whole file list.
+concurrency:
+  group: og-remote-cards
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - uses: ./.github/actions/og-remote-cards
+        with:
+          force: ${{ inputs.force == true }}
+          cloudflare-api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          cloudflare-account-id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

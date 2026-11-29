@@ -16,6 +16,7 @@ retired and is not a fallback ([history/aws-teardown.md](../history/aws-teardown
 | Apex → www | Cloudflare **Redirect Rule** on the zone (not in the repo) |
 | Build variables | Cloudflare dashboard: `HUGO_VERSION`, `PUBLIC_POSTHOG_KEY`, `PUBLIC_POSTHOG_HOST` |
 | Deploy marker | `.github/workflows/posthog-deploy-annotation.yml` — [runbook](../runbooks/posthog-deploy-tracking.md) |
+| Card Worker | `og-worker/wrangler.jsonc`: name `benstrawbridge-og`, assets only, `*.workers.dev` — [below](#the-card-worker) |
 
 ## Current production configuration
 
@@ -29,6 +30,22 @@ retired and is not a fallback ([history/aws-teardown.md](../history/aws-teardown
 - `PUBLIC_POSTHOG_KEY` is the public `phc_…` project key. The private
   deploy-annotation key lives only in GitHub Actions — never in Cloudflare.
 
+## The card Worker
+
+A second static-assets-only Worker, `benstrawbridge-og`, serves the listening
+and genre OG cards at `https://benstrawbridge-og.ben-574.workers.dev`
+([seo/og-cards.md](../seo/og-cards.md#remote-cards)). It isn't built by Workers
+Builds: GitHub Actions deploys it with `npm run og:remote:deploy`, using the
+repo secrets `CLOUDFLARE_API_TOKEN` (an account API token with only Workers
+Scripts edit and Account Settings read) and `CLOUDFLARE_ACCOUNT_ID`. No custom
+domain, no route, no CSP entry: only builds and workflows fetch from it, and
+every response carries `X-Robots-Tag: noindex`. Workers Free plan; asset
+requests are free and unlimited.
+
+The site build downloads every card from it (`resources.GetRemote`), so the
+main Worker's output is unchanged. If the card Worker is down, the build still
+succeeds and those pages fall back to the default OG image.
+
 ## The build
 
 `cf-build.sh`:
@@ -38,7 +55,8 @@ retired and is not a fallback ([history/aws-teardown.md](../history/aws-teardown
    must name the extended build, not just a number. If it's missing, the script
    downloads the version number it finds there (default `0.164.0`) into
    `node_modules/.cache/hugo/`.
-3. `hugo --gc --minify --cleanDestinationDir`.
+3. `hugo --gc --minify --cleanDestinationDir`. This downloads ~1,700 OG cards
+   (~130 MB) from the card Worker; a failed download never fails the build.
 
 It does **not** run `og:check` or any test; see [development/checks.md](../development/checks.md).
 

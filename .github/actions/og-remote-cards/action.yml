@@ -1,0 +1,100 @@
+# Render the listening and genre OG cards that changed and deploy them to the
+# card Worker (benstrawbridge-og). Shared by sync-spotify-data.yml and
+# og-cards.yml. See docs/seo/og-cards.md#remote-cards.
+#
+# .og-remote/ is restored from the Actions cache, then topped up from the live
+# Worker (og:remote:pull), so an evicted cache costs a ~130 MB download, not a
+# full re-render. The deploy script refuses any deploy that would delete live
+# cards, and the deploy is skipped when no card changed.
+name: OG remote cards
+description: Generate stale listening and genre OG cards and deploy them to the card Worker
+inputs:
+  working-directory:
+    description: The site checkout (with the ryder submodule)
+    default: .
+  force:
+    description: Re-render every remote card ("true" or "false")
+    default: "false"
+  cloudflare-api-token:
+    description: Account API token with Workers Scripts edit
+    required: true
+  cloudflare-account-id:
+    description: Cloudflare account ID
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 22
+        cache: npm
+        cache-dependency-path: ${{ inputs.working-directory }}/package-lock.json
+
+    - name: Install npm dependencies
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      run: npm ci --no-audit --no-fund
+
+    - name: Install Hugo extended
+      shell: bash
+      env:
+        HUGO_VERSION: "0.164.0"
+      run: |
+        mkdir -p "$RUNNER_TEMP/hugo"
+        curl -fsSL --retry 3 --retry-delay 2 \
+          "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz" \
+          | tar -xz -C "$RUNNER_TEMP/hugo" hugo
+        echo "$RUNNER_TEMP/hugo" >> "$GITHUB_PATH"
+
+    - name: Install Chromium for Playwright
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      run: npx playwright install --with-deps chromium
+
+    - name: Restore .og-remote cache
+      id: cache
+      uses: actions/cache/restore@v4
+      with:
+        path: ${{ inputs.working-directory }}/.og-remote
+        key: og-remote-${{ github.run_id }}
+        restore-keys: og-remote-
+
+    - name: Top up .og-remote from the card Worker
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      run: npm run og:remote:pull
+
+    - name: Generate stale cards
+      id: generate
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      env:
+        FORCE: ${{ inputs.force }}
+      run: |
+        before="$(sha256sum .og-remote/manifest.json | cut -d' ' -f1)"
+        args=(--remote)
+        if [ "$FORCE" = "true" ]; then args+=(--force); fi
+        npm run og:generate -- "${args[@]}"
+        after="$(sha256sum .og-remote/manifest.json | cut -d' ' -f1)"
+        if [ "$before" = "$after" ] && [ "$FORCE" != "true" ]; then
+          echo "changed=false" >> "$GITHUB_OUTPUT"
+          echo "No card changed; skipping the deploy."
+        else
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+        fi
+
+    - name: Save .og-remote cache
+      if: ${{ !cancelled() && steps.cache.outputs.cache-matched-key != format('og-remote-{0}', github.run_id) }}
+      uses: actions/cache/save@v4
+      with:
+        path: ${{ inputs.working-directory }}/.og-remote
+        key: og-remote-${{ github.run_id }}
+
+    - name: Deploy the card Worker
+      if: ${{ steps.generate.outputs.changed == 'true' }}
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      env:
+        CLOUDFLARE_API_TOKEN: ${{ inputs.cloudflare-api-token }}
+        CLOUDFLARE_ACCOUNT_ID: ${{ inputs.cloudflare-account-id }}
+      run: npm run og:remote:deploy

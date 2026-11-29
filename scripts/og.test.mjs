@@ -7,11 +7,13 @@ import {
   classifyManifest,
   fingerprintHtml,
   isEligibleCard,
+  isRemoteSection,
   jpegDimensions,
   matchesFilters,
   normalizeCanonical,
   outputRelative,
   parseOgArgs,
+  remoteDeployProblem,
   selectMetadataImage,
   selectSourcePriority,
 } from './og-lib.mjs';
@@ -80,6 +82,46 @@ test('CLI filters normalize paths and select exact page or section', () => {
   const section = parseOgArgs(['--section', 'trails']);
   assert.equal(matchesFilters({ canonical: '/trails/a/', section: 'trails' }, section), true);
   assert.throws(() => parseOgArgs(['--wat']), /unknown argument/);
+});
+
+test('listening and genre cards are remote; everything else is committed', () => {
+  // Genre terms report section "listening" (og-card/card.html).
+  assert.equal(isRemoteSection('listening'), true);
+  for (const section of ['posts', 'projects', 'trails', 'home', 'other', 'musical-genres']) {
+    assert.equal(isRemoteSection(section), false, section);
+  }
+});
+
+test('local runs skip remote sections and --remote runs only remote sections', () => {
+  const local = parseOgArgs([]);
+  const remote = parseOgArgs(['--remote', '--force']);
+  assert.equal(local.remote, false);
+  assert.equal(remote.remote, true);
+  assert.equal(remote.force, true);
+  const artist = { canonical: '/listening/artists/e-40/', section: 'listening' };
+  const genre = { canonical: '/musical-genres/west-coast-rap/', section: 'listening' };
+  const post = { canonical: '/posts/a/', section: 'posts' };
+  assert.equal(matchesFilters(artist, local), false);
+  assert.equal(matchesFilters(genre, local), false);
+  assert.equal(matchesFilters(post, local), true);
+  assert.equal(matchesFilters(artist, remote), true);
+  assert.equal(matchesFilters(genre, remote), true);
+  assert.equal(matchesFilters(post, remote), false);
+  // --check takes the same scope, so og:check never reports remote cards.
+  assert.equal(matchesFilters(artist, parseOgArgs(['--check'])), false);
+  assert.equal(matchesFilters(artist, parseOgArgs(['--remote', '--only', '/listening/artists/e-40/'])), true);
+  assert.equal(matchesFilters(artist, parseOgArgs(['--only', '/listening/artists/e-40/'])), false);
+});
+
+test('a card Worker deploy that would delete live cards is refused', () => {
+  const a = { output: 'listening/a.jpg', fingerprint: '1' };
+  const b = { output: 'listening/b.jpg', fingerprint: '2' };
+  const outputs = new Set(['listening/a.jpg', 'listening/b.jpg']);
+  assert.equal(remoteDeployProblem({ '/a/': a, '/b/': b }, { '/a/': a }, outputs), null);
+  assert.equal(remoteDeployProblem({ '/a/': a }, null, outputs), null, 'first deploy has no live manifest');
+  assert.match(remoteDeployProblem({ '/a/': a }, { '/a/': a, '/b/': b }, outputs), /1 live card\(s\) would be deleted \(first: \/b\/\)/);
+  assert.match(remoteDeployProblem({ '/a/': a, '/b/': b }, {}, new Set(['listening/a.jpg'])), /1 manifest entry has no image/);
+  assert.match(remoteDeployProblem({}, null, outputs), /empty/);
 });
 
 test('render fingerprints change with rendered inputs', () => {
