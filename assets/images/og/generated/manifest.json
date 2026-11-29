@@ -5959,9 +5959,21 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/acoustic-punk/": {
+      "output": "musical-genres/acoustic-punk.jpg",
+      "fingerprint": "6afe69335aab77e16560bc8f39b161b9b5062202c5a94cb97eb540f0a73f2cb2",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/adult-standards/": {
       "output": "musical-genres/adult-standards.jpg",
       "fingerprint": "ba186b5b88cb4d16552725a6565ad10238813f874a8bbd28843035a4a31a94af",
+      "layout": "split",
+      "section": "listening"
+    },
+    "/musical-genres/african-american-classical/": {
+      "output": "musical-genres/african-american-classical.jpg",
+      "fingerprint": "5043d509d586840e67c567a331d7308ab2386f4735a00df5f8c55128f1ca7298",
       "layout": "split",
       "section": "listening"
     },
@@ -6153,7 +6165,7 @@
     },
     "/musical-genres/asian-american-hip-hop/": {
       "output": "musical-genres/asian-american-hip-hop.jpg",
-      "fingerprint": "41fc0d265b71da077e8e67f8f2634ed9f630ad6f175904a7184e4d94acf881ca",
+      "fingerprint": "2657a9a05a6c7e46df349854d5841f0250d85d0a2c7a0087aae781435713c513",
       "layout": "split",
       "section": "listening"
     },
@@ -6307,6 +6319,12 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/brill-building-pop/": {
+      "output": "musical-genres/brill-building-pop.jpg",
+      "fingerprint": "f9ed2e8790e7141e2bdf7fd21904a4e9f18cc53db4369865d0415b883175101d",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/bristol-indie/": {
       "output": "musical-genres/bristol-indie.jpg",
       "fingerprint": "e2c168b93ab5759afb7c2a7b8be80fe720a4b65e8727187059c96a86138379f3",
@@ -6391,9 +6409,21 @@
       "layout": "full",
       "section": "listening"
     },
+    "/musical-genres/canadian-contemporary-rb/": {
+      "output": "musical-genres/canadian-contemporary-rb.jpg",
+      "fingerprint": "aeee98a55cb8a14c296be62a0c20a60aa4b19d5bc28516a78b0366425566ffe2",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/canadian-old-school-hip-hop/": {
       "output": "musical-genres/canadian-old-school-hip-hop.jpg",
       "fingerprint": "cc2be1ac35205a9e47921dd47a1f5927e2f38c6c9e24da464fa225ac357759c7",
+      "layout": "split",
+      "section": "listening"
+    },
+    "/musical-genres/canadian-singer-songwriter/": {
+      "output": "musical-genres/canadian-singer-songwriter.jpg",
+      "fingerprint": "759414f1c6997f309617ba38a269c53a45507a83c61b2f2c2f34fb948da4c6ae",
       "layout": "split",
       "section": "listening"
     },
@@ -6493,6 +6523,12 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/chicano-rap/": {
+      "output": "musical-genres/chicano-rap.jpg",
+      "fingerprint": "f031f0362a26ec65163b7b6021c1029d5cddf8cc2cfc3164f63523669230bb23",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/chillhop/": {
       "output": "musical-genres/chillhop.jpg",
       "fingerprint": "0dbdddab3e4ce8e9db08505208c737a7b36516c3ff75706c436c3da5123af74d",
@@ -6544,6 +6580,12 @@
     "/musical-genres/classic-blues/": {
       "output": "musical-genres/classic-blues.jpg",
       "fingerprint": "22e8a62979f65bb31a871bf73da6f2ca90b8b90efad13ca61c945a31062b5b62",
+      "layout": "split",
+      "section": "listening"
+    },
+    "/musical-genres/classic-canadian-rock/": {
+      "output": "musical-genres/classic-canadian-rock.jpg",
+      "fingerprint": "47220fab5b3b69db7cf67d9a53fb6a8a7f95342581160c437b44bbd0110a2641",
       "layout": "split",
       "section": "listening"
     },
@@ -6769,6 +6811,12 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/dc-hardcore/": {
+      "output": "musical-genres/dc-hardcore.jpg",
+      "fingerprint": "203a6a8ec0146a64c8892df2ba39b4763f97de4570be2ac91e52ba84c141af74",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/delta-blues/": {
       "output": "musical-genres/delta-blues.jpg",
       "fingerprint": "dc3236c649723d5ffeb8259ea5b9a2fa67c7fbd46c441c21a8c121d90c16b3bb",
@@ -6785,6 +6833,12 @@
       "output": "musical-genres/desert-blues.jpg",
       "fingerprint": "ca3e3ee15f50a06ac9e77532552b53d7a43f618b539be15eacca4e3679c7b9f6",
       "layout": "full",
+      "section": "listening"
+    },
+    "/musical-genres/detroit-hip-hop/": {
+      "output": "musical-genres/detroit-hip-hop.jpg",
+      "fingerprint": "5939c873fd4b27a6cd83a39c0f8479dcd551ae938a11b442c95eb5343aea2ecf",
+      "layout": "split",
       "section": "listening"
     },
     "/musical-genres/detroit-indie/": {
@@ -6903,7 +6957,7 @@
     },
     "/musical-genres/early-romantic-era/": {
       "output": "musical-genres/early-romantic-era.jpg",
-      "fingerprint": "c524461ac6c80c58bfc2baf8ba32fad51fd21f130d0e54723179959099cc30bd",
+      "fingerprint": "c14e809fb0e34692646fb49fbd78d76bd9494f4d71ff9affda20d1576d168007",
       "layout": "split",
       "section": "listening"
     },
@@ -6982,6 +7036,12 @@
     "/musical-genres/enka/": {
       "output": "musical-genres/enka.jpg",
       "fingerprint": "bc671d4f26cc493b52d73bd978d2a4c81169bd6f5c6aabfc5c474f1e80f8b87f",
+      "layout": "split",
+      "section": "listening"
+    },
+    "/musical-genres/ethio-jazz/": {
+      "output": "musical-genres/ethio-jazz.jpg",
+      "fingerprint": "b10b0c2d41410cda89da041ab38e9116c63318aa7b8dc74b8b846c001e1d29b3",
       "layout": "split",
       "section": "listening"
     },
@@ -7155,7 +7215,7 @@
     },
     "/musical-genres/g-funk/": {
       "output": "musical-genres/g-funk.jpg",
-      "fingerprint": "714ed7a279f9891e96326453c675188d6c5d64a15cd92d2fc68a8ae48c59dfcf",
+      "fingerprint": "139bc073797a340cadea8d9d3a8b43b33a45fcdb29377185f4dae81a9e714567",
       "layout": "split",
       "section": "listening"
     },
@@ -7177,6 +7237,12 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/german-baroque/": {
+      "output": "musical-genres/german-baroque.jpg",
+      "fingerprint": "f18247abe225cf211c06d09de921ef897ec64e5bf0d47a882b366f3849c0af9e",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/german-classical-piano/": {
       "output": "musical-genres/german-classical-piano.jpg",
       "fingerprint": "52cb9fa06177baa4d3d5eb03aa9d5981f45568f593c0484f9c1716c99cfdc53a",
@@ -7192,6 +7258,12 @@
     "/musical-genres/german-jazz-rap/": {
       "output": "musical-genres/german-jazz-rap.jpg",
       "fingerprint": "1fef6443188a318bc9450418ea52950b72d5d3358597b674e48c1a24f2abb25e",
+      "layout": "split",
+      "section": "listening"
+    },
+    "/musical-genres/german-romanticism/": {
+      "output": "musical-genres/german-romanticism.jpg",
+      "fingerprint": "ce07426ca28e6164a66280f456698a4394058a1aa4b16f9d4cfb078cc2cecb82",
       "layout": "split",
       "section": "listening"
     },
@@ -7285,6 +7357,12 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/harlem-renaissance/": {
+      "output": "musical-genres/harlem-renaissance.jpg",
+      "fingerprint": "d0c3946dd68f9d936f963c0ef8d5ab81481fccef6f64e0a93ababbd1518354c4",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/harmonica-blues/": {
       "output": "musical-genres/harmonica-blues.jpg",
       "fingerprint": "0f09ea9905e0e1a230447acebabd5743f09df7af0f16223b8c40b59da20e489f",
@@ -7294,6 +7372,12 @@
     "/musical-genres/harpsichord/": {
       "output": "musical-genres/harpsichord.jpg",
       "fingerprint": "0337c9f7c8e10ca4aebda0d3021633d1ac547af4083c99c234e00cad57ef7dee",
+      "layout": "split",
+      "section": "listening"
+    },
+    "/musical-genres/heartland-rock/": {
+      "output": "musical-genres/heartland-rock.jpg",
+      "fingerprint": "7370ef118b46fee917e197fe8b6508275ec44fff5e85090f12c0257f7e364e1f",
       "layout": "split",
       "section": "listening"
     },
@@ -7423,6 +7507,12 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/indietronica/": {
+      "output": "musical-genres/indietronica.jpg",
+      "fingerprint": "0c7aeb3f2b09a26aa58db730a178c5502e8bec6cede1b9decd9ab4ab15fbe33f",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/indorock/": {
       "output": "musical-genres/indorock.jpg",
       "fingerprint": "34e58b8185348a336eab95b392add1daa0cfc6c9ee7004da5dd1168b3a514075",
@@ -7480,6 +7570,12 @@
     "/musical-genres/italian-baroque/": {
       "output": "musical-genres/italian-baroque.jpg",
       "fingerprint": "0c278185e126d3d132002b9e36e2d873e78559e619b19e116a02923c79f12bab",
+      "layout": "split",
+      "section": "listening"
+    },
+    "/musical-genres/italian-romanticism/": {
+      "output": "musical-genres/italian-romanticism.jpg",
+      "fingerprint": "f4511f516f35f2846de7440072cfd0e6d349e3f6d50fd10eddc8d2f4a88dd7d3",
       "layout": "split",
       "section": "listening"
     },
@@ -7582,6 +7678,12 @@
     "/musical-genres/jazz-fusion/": {
       "output": "musical-genres/jazz-fusion.jpg",
       "fingerprint": "6dc5ae6f0f4674c96c0fed1d783675fec6f0b8df206d1272f52009a264b1ce7d",
+      "layout": "split",
+      "section": "listening"
+    },
+    "/musical-genres/jazz-guitar-trio/": {
+      "output": "musical-genres/jazz-guitar-trio.jpg",
+      "fingerprint": "875d0d8f44a2a9086a08a2b8b3a4482501fe6519fcf33d3e5c0640c5c284a399",
       "layout": "split",
       "section": "listening"
     },
@@ -7843,6 +7945,12 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/modern-blues-rock/": {
+      "output": "musical-genres/modern-blues-rock.jpg",
+      "fingerprint": "860e7886e1f6bd85bd554e18322e345cc05b7578ddccfd33206d52245f00a632",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/modern-blues/": {
       "output": "musical-genres/modern-blues.jpg",
       "fingerprint": "2f35d470b7bdc3443982d9f36cb00be5d27f92cde9e306ff69b143d811cbf69b",
@@ -7864,6 +7972,12 @@
     "/musical-genres/modern-jazz-piano/": {
       "output": "musical-genres/modern-jazz-piano.jpg",
       "fingerprint": "2b53ef9ee331ab02a708eba2902d5124d4105db65c65291e628b17610dfcede3",
+      "layout": "split",
+      "section": "listening"
+    },
+    "/musical-genres/modern-old-time/": {
+      "output": "musical-genres/modern-old-time.jpg",
+      "fingerprint": "599c6c95d738776b6243e82c49b78f324b3cb5e9557aabc36a33f1a4e74f113a",
       "layout": "split",
       "section": "listening"
     },
@@ -7900,6 +8014,12 @@
     "/musical-genres/musique-concr%C3%A8te/": {
       "output": "musical-genres/musique-concr%C3%A8te.jpg",
       "fingerprint": "d7d96183bc8d3fbdfe0470e0784d7bbcf39335241c1e2a50336ffeb9ae529a48",
+      "layout": "split",
+      "section": "listening"
+    },
+    "/musical-genres/nashville-singer-songwriter/": {
+      "output": "musical-genres/nashville-singer-songwriter.jpg",
+      "fingerprint": "ad5b1319336ed67070b4cbdb52b6d1d947c183281d6d31da95af5a1b09ba8d80",
       "layout": "split",
       "section": "listening"
     },
@@ -7942,6 +8062,12 @@
     "/musical-genres/neoclassical/": {
       "output": "musical-genres/neoclassical.jpg",
       "fingerprint": "93638aeea6fb978a0f00fd75ad332645d638296e26a7700f5a732e52590ae135",
+      "layout": "split",
+      "section": "listening"
+    },
+    "/musical-genres/neoclassicism/": {
+      "output": "musical-genres/neoclassicism.jpg",
+      "fingerprint": "4c9ab919436381599060f603855ead0d02e0831e3efe973c953b3dc32d42e4a2",
       "layout": "split",
       "section": "listening"
     },
@@ -8029,6 +8155,12 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/norwegian-classical/": {
+      "output": "musical-genres/norwegian-classical.jpg",
+      "fingerprint": "ecb5a7cb9ecf1d2bf0fe1c03d4dc18ffde5fb81b509effd486625c8cfd1653fc",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/nu-jazz/": {
       "output": "musical-genres/nu-jazz.jpg",
       "fingerprint": "93946dd780bbb3deaf539553729bd4797d4eeaeb9fc6eb80f06de2bb5dc57166",
@@ -8068,6 +8200,12 @@
     "/musical-genres/old-school-hip-hop/": {
       "output": "musical-genres/old-school-hip-hop.jpg",
       "fingerprint": "1b80cee9dd82836f3052836947786665d9a6399b927a2955b227b255103df0b0",
+      "layout": "split",
+      "section": "listening"
+    },
+    "/musical-genres/old-time/": {
+      "output": "musical-genres/old-time.jpg",
+      "fingerprint": "d01bb9a48bb935fdef60c17ed322b072c2b75fda58568d0b3f6e70b233c42441",
       "layout": "split",
       "section": "listening"
     },
@@ -8257,6 +8395,12 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/proto-metal/": {
+      "output": "musical-genres/proto-metal.jpg",
+      "fingerprint": "2e28111010710c0298cea283362cf34890351780bf4f65c10de3a4916072ea5f",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/proto-punk/": {
       "output": "musical-genres/proto-punk.jpg",
       "fingerprint": "bdcad46945c84ff32c295502e434c63f1f4dedae7fdbe43c2a48855245eab2e7",
@@ -8281,9 +8425,21 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/psychedelic-punk/": {
+      "output": "musical-genres/psychedelic-punk.jpg",
+      "fingerprint": "4d0eb110821755733412387c59f72304767d6ec2486373ba9c2bd83c4dc53af0",
+      "layout": "full",
+      "section": "listening"
+    },
     "/musical-genres/psychedelic-rock/": {
       "output": "musical-genres/psychedelic-rock.jpg",
       "fingerprint": "9772d47fa43df9b16d6f34ea7c723f17d1f10ae186966e3816167b6746088440",
+      "layout": "full",
+      "section": "listening"
+    },
+    "/musical-genres/psychedelic-soul/": {
+      "output": "musical-genres/psychedelic-soul.jpg",
+      "fingerprint": "36bd2582412821adfad49886c34ba32332aba77340dbc4503e1c821b29ca9298",
       "layout": "full",
       "section": "listening"
     },
@@ -8491,6 +8647,12 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/russian-romanticism/": {
+      "output": "musical-genres/russian-romanticism.jpg",
+      "fingerprint": "f0a1297c5ae66f31584c871b188d524eeee8b2cf59125342fdd6244e0e0e56e4",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/rva-indie/": {
       "output": "musical-genres/rva-indie.jpg",
       "fingerprint": "42afcd4119a467868a5f3cf2d467d0451e870b0953cc36c3b5e5b0c84768bc4b",
@@ -8548,6 +8710,12 @@
     "/musical-genres/singer-songwriter/": {
       "output": "musical-genres/singer-songwriter.jpg",
       "fingerprint": "4817109f7ea34cd55c7857528af787e7243e88be9d6d3b9af446a83108e00351",
+      "layout": "split",
+      "section": "listening"
+    },
+    "/musical-genres/ska-mexicano/": {
+      "output": "musical-genres/ska-mexicano.jpg",
+      "fingerprint": "57f8080f6085d80e7f7958f3be3cec2b3c4e08e20f7c46de6417df171416dbc3",
       "layout": "split",
       "section": "listening"
     },
@@ -8683,6 +8851,12 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/spiritual-jazz/": {
+      "output": "musical-genres/spiritual-jazz.jpg",
+      "fingerprint": "66f9eab9cbfcca126f7dc15801d16b50ec5addc7624ea14ff965882e5e5af363",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/spoken-word/": {
       "output": "musical-genres/spoken-word.jpg",
       "fingerprint": "daa8f944430b18429f9467ec04c984b7c8adf3e861d1f5ec6d5d8e8afd89f73b",
@@ -8737,6 +8911,12 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/supergroup/": {
+      "output": "musical-genres/supergroup.jpg",
+      "fingerprint": "93f83ade0256f651efa2794bfefaa0de1877d48aaa1c73089cf23195cd7e3049",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/swamp-blues/": {
       "output": "musical-genres/swamp-blues.jpg",
       "fingerprint": "e70da8ea36a9a5d1c3f9c57924db595a51060bc7eca1f1d244f6baa3a5095a35",
@@ -8755,6 +8935,12 @@
       "layout": "split",
       "section": "listening"
     },
+    "/musical-genres/swing/": {
+      "output": "musical-genres/swing.jpg",
+      "fingerprint": "d8bf74ab2e9237be670a950adf8e7e4958a20dcc813f45eefce3f2b98e3d98b5",
+      "layout": "split",
+      "section": "listening"
+    },
     "/musical-genres/symfonicky-orchestr/": {
       "output": "musical-genres/symfonicky-orchestr.jpg",
       "fingerprint": "69be8c7eefbbc7442de38bfb54a114ba2ccdc171781ff1fb7006fd526ff25a77",
@@ -8763,8 +8949,8 @@
     },
     "/musical-genres/synth-punk/": {
       "output": "musical-genres/synth-punk.jpg",
-      "fingerprint": "1ca6e7271232870c0586a641930f8eb435d35cf091340523d28895626cdb319c",
-      "layout": "full",
+      "fingerprint": "ab49244135ddc113e691983c88d52709f2bf60c4842deaff949f2cd0498ed9a5",
+      "layout": "split",
       "section": "listening"
     },
     "/musical-genres/synthpop/": {
@@ -8985,7 +9171,7 @@
     },
     "/musical-genres/west-coast-rap/": {
       "output": "musical-genres/west-coast-rap.jpg",
-      "fingerprint": "294324d0cc7f2010e7527ba57deb32d1eea0df1d12f260cfe53d1d45c5cf83a7",
+      "fingerprint": "9914ebb4b107508c7f25374aa80fba5f72b8d1e9f78cce7700f1f00e65c34974",
       "layout": "split",
       "section": "listening"
     },

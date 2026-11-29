@@ -46,7 +46,7 @@
     {{- /* Filter controls */ -}}
     <div class="flex flex-wrap gap-3 p-4 bg-neutral-100 dark:bg-neutral-800 rounded-lg mb-4">
       <div class="flex-1 min-w-[200px]">
-        <label class="block text-xs text-neutral-500 dark:text-neutral-400 mb-1">Search</label>
+        <label class="block text-sm text-neutral-600 dark:text-neutral-300 mb-1">Search</label>
         <input
           x-model="search"
           type="search"
@@ -60,7 +60,7 @@
              on it, aborting the component. init() in assets/js/extended.js
              already drops an unknown ?tag=, and links never change after init. */}}
       <div>
-        <label class="block text-xs text-neutral-500 dark:text-neutral-400 mb-1">Tag</label>
+        <label class="block text-sm text-neutral-600 dark:text-neutral-300 mb-1">Tag</label>
         <select x-model="selectedTag" class="px-3 py-2 border border-neutral-300 dark:border-neutral-600 rounded-md bg-white dark:bg-neutral-700 dark:text-neutral-100 text-sm">
           <option value="">All Tags</option>
           <template x-for="tag in availableTags" :key="tag">
@@ -82,7 +82,7 @@
     </div>
 
     {{- /* Results count */ -}}
-    <div class="text-sm text-neutral-500 dark:text-neutral-400 mb-4">
+    <div class="text-sm text-neutral-600 dark:text-neutral-300 mb-4">
       <span x-text="filteredLinks.length"></span>&nbsp;link<span x-show="filteredLinks.length !== 1">s</span>
     </div>
 
@@ -100,21 +100,21 @@
                   class="font-semibold text-rose-600 hover:text-rose-800 dark:text-rose-400 dark:hover:text-rose-200"
                   x-text="link.title"
                 ></a>
-                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-neutral-400"></i>
+                <i class="fa-solid fa-arrow-up-right-from-square text-sm text-neutral-600 dark:text-neutral-300"></i>
               </div>
-              <p x-show="link.description" x-text="link.description" class="mt-1 text-sm text-neutral-600 dark:text-neutral-400"></p>
-              <div class="mt-2 flex flex-wrap gap-2 items-center text-xs">
-                <span class="text-neutral-400">
+              <p x-show="link.description" x-text="link.description" class="mt-1 text-sm text-neutral-600 dark:text-neutral-300"></p>
+              <div class="mt-2 flex flex-wrap gap-2 items-center text-sm">
+                <span class="text-neutral-600 dark:text-neutral-300">
                   <i class="fa-regular fa-calendar mr-1"></i>
                   <span x-text="link.dateFormatted"></span>
                 </span>
-                <a :href="link.permalink" class="text-neutral-400 hover:text-rose-500" title="Permalink">
+                <a :href="link.permalink" class="text-neutral-600 dark:text-neutral-300 hover:text-rose-500" title="Permalink">
                   <i class="fa-solid fa-link"></i>
                 </a>
                 <template x-for="tag in link.tags" :key="tag">
                   <button
                     @click="selectedTag = tag"
-                    class="px-2 py-0.5 bg-neutral-100 text-neutral-600 dark:bg-neutral-800 dark:text-neutral-400 rounded hover:bg-rose-100 hover:text-rose-700 dark:hover:bg-rose-900 dark:hover:text-rose-300 cursor-pointer"
+                    class="px-2 py-0.5 bg-neutral-100 text-neutral-600 dark:bg-neutral-800 dark:text-neutral-300 rounded hover:bg-rose-100 hover:text-rose-700 dark:hover:bg-rose-900 dark:hover:text-rose-300 cursor-pointer"
                     x-text="'#' + tag"
                   ></button>
                 </template>
@@ -126,7 +126,7 @@
     </div>
 
     {{- /* No results message */ -}}
-    <div x-show="filteredLinks.length === 0" style="display:none" class="py-16 text-center text-neutral-400 dark:text-neutral-500">
+    <div x-show="filteredLinks.length === 0" style="display:none" class="py-16 text-center text-neutral-600 dark:text-neutral-300">
       <i class="fa-solid fa-magnifying-glass text-4xl mb-4 block"></i>
       <p class="text-lg">No links match your filters.</p>
       <button

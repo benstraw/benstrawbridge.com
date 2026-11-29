@@ -1,3 +1,6 @@
+{{/* logo_tagline is set here because pages from a content adaptor don't get
+     the [cascade] in content/listening/_index.md. Keep it in step with that
+     file. It is the tagline under the wordmark, in the header and on OG cards. */}}
 {{ range $year, $weeks := hugo.Data.spotify.weekly }}
   {{ range $weekId, $week := $weeks }}
     {{ $date := time.AsTime (printf "%sT00:00:00Z" $week.date_start) }}
@@ -8,6 +11,7 @@
     {{ $params := dict
       "hideAsideBar" true
       "schemaType" "WebPage"
+      "logo_tagline" "MUSIC BRAIN"
       "week" $week.week
       "weekDataKey" $weekId
       "yearDataKey" $year

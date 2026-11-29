@@ -13,13 +13,13 @@
     <img src="{{ . }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="{{ $.Title }}"
          class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
     {{- else -}}
-    <div class="w-full h-full flex items-center justify-center text-neutral-400 dark:text-neutral-500">
+    <div class="w-full h-full flex items-center justify-center text-neutral-600 dark:text-neutral-300">
       <i class="fab fa-spotify text-4xl text-emerald-400"></i>
     </div>
     {{- end -}}
   </div>
   <div class="p-2">
     <p class="font-semibold text-sm truncate text-neutral-900 dark:text-neutral-100">{{ .Title }}</p>
-    <p class="text-xs text-neutral-500 dark:text-neutral-400">{{ .Params.total_plays | int }} plays</p>
+    <p class="text-sm text-neutral-600 dark:text-neutral-300">{{ .Params.total_plays | int }} plays</p>
   </div>
 </a>
