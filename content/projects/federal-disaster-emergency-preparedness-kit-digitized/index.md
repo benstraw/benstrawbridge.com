@@ -55,7 +55,7 @@ Options:
   <span class="text-6xl text-indigo-300">https://</span><i class="block text-6xl text-indigo-300 fa-regular fa-folder-open"></i>
 </div>
 {{< /pass >}}
-- [256-Bit Hardware-Encrypted USB 3.2 Type C Flash Drive, FIPS 140-3 Level 3 Validated]({{< relref "/projects/product-marketing/catalog/Apricorn-128GB-Aegis-Secure-Key-3-NXC" >}})
+- 256-bit hardware-encrypted USB 3.2 Type-C flash drive, FIPS 140-3 Level 3 validated, such as the Apricorn Aegis Secure Key 3 NXC
 
 ## Digital Wallet
 

@@ -61,7 +61,6 @@ copyright = '<i class="fa-regular fa-copyright"></i>  2026 benstrawbridge.com'
   # "listening" is excluded because its weekly + artist pages would swamp the
   # feed; the latest week gets its own module instead (home-listening-module).
   excludedSections = ["fineprint", "portfolio", "goals", "consulting", "everything-everywhere", "links", "listening"]
-  excludedCategories = ["catalog"]
   showDarkToggle = true
   showShareButtons = true
   showSummaryMeta = false

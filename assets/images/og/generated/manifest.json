@@ -7,12 +7,6 @@
       "layout": "abstract",
       "section": "other"
     },
-    "/categories/catalog/": {
-      "output": "categories/catalog.jpg",
-      "fingerprint": "98636973740f335c6247232e83783dc1a73664af698bf8ba0316cf1cc29ea2cb",
-      "layout": "abstract",
-      "section": "categories"
-    },
     "/categories/hiking/": {
       "output": "categories/hiking.jpg",
       "fingerprint": "c52d4d92819f87ad7715e5f4db586f5a147e9555c9756d1c8c1561ac018bb7db",
@@ -72,12 +66,6 @@
       "fingerprint": "5435ae6171dffccfee9d1e562387812279f1101fe03d94db41f593d6bc0c839a",
       "layout": "full",
       "section": "ingredients"
-    },
-    "/link-builder/": {
-      "output": "link-builder.jpg",
-      "fingerprint": "888632884a3e4ba46edcb3594347d75efd10c5844a8ca389501ce5cef7c80b08",
-      "layout": "split",
-      "section": "projects"
     },
     "/links/": {
       "output": "links.jpg",
@@ -9221,60 +9209,6 @@
       "output": "projects/pick-a-square-game/grid-basic.jpg",
       "fingerprint": "0b0de0e43ef5a669dcaf81b060979751eb55cf3ca6af9f444a3ebabddbe09a00",
       "layout": "full",
-      "section": "projects"
-    },
-    "/projects/product-marketing/": {
-      "output": "projects/product-marketing.jpg",
-      "fingerprint": "ac14d647983eceae7c27fcfb8fca1b8a9907f4e636bee0e851fe65df5fe1d34e",
-      "layout": "full",
-      "section": "projects"
-    },
-    "/projects/product-marketing/catalog/": {
-      "output": "projects/product-marketing/catalog.jpg",
-      "fingerprint": "f97364dfa3373cec82369128311f80c17ffac277f868e74d8d9d997b2004578b",
-      "layout": "full",
-      "section": "projects"
-    },
-    "/projects/product-marketing/catalog/all-purpose-epoxy-putty-stick/": {
-      "output": "projects/product-marketing/catalog/all-purpose-epoxy-putty-stick.jpg",
-      "fingerprint": "78e9cea30d8373d7b416e21bee8d688dec1c0530f58d97bb905b39bcda7adb51",
-      "layout": "abstract",
-      "section": "projects"
-    },
-    "/projects/product-marketing/catalog/apricorn-128gb-aegis-secure-key-3-nxc/": {
-      "output": "projects/product-marketing/catalog/apricorn-128gb-aegis-secure-key-3-nxc.jpg",
-      "fingerprint": "226335f75650dd7b169cf0cba985ac1be7b0413972d3274f86201f7450fa2ebf",
-      "layout": "split",
-      "section": "projects"
-    },
-    "/projects/product-marketing/catalog/bluestorm-cirrus-26-inflatable-life-jacket-pfd-for-adults/": {
-      "output": "projects/product-marketing/catalog/bluestorm-cirrus-26-inflatable-life-jacket-pfd-for-adults.jpg",
-      "fingerprint": "38144e573fda1091138ff2e68af2b8664ba49565e73f558d7ef2adeadb541a41",
-      "layout": "abstract",
-      "section": "projects"
-    },
-    "/projects/product-marketing/catalog/deco-gear-39-curved-ultrawide-gaming-monitor/": {
-      "output": "projects/product-marketing/catalog/deco-gear-39-curved-ultrawide-gaming-monitor.jpg",
-      "fingerprint": "3399824fc102f7bd33b9e4e47ef5a080a40e85eedf7a9f0375c1993b1b510daa",
-      "layout": "split",
-      "section": "projects"
-    },
-    "/projects/product-marketing/catalog/keter-kentwood-50-gallon-resin-deck-box/": {
-      "output": "projects/product-marketing/catalog/keter-kentwood-50-gallon-resin-deck-box.jpg",
-      "fingerprint": "fb495e1de27f7948cdc777c75b2da851f6bfd6f80a0a4aba902ba2fe3cdc259d",
-      "layout": "abstract",
-      "section": "projects"
-    },
-    "/projects/product-marketing/catalog/midori-md-dot-square-notebook/": {
-      "output": "projects/product-marketing/catalog/midori-md-dot-square-notebook.jpg",
-      "fingerprint": "1b78495f1951494c86f3ee2aff3dfe3aed163c6cc254fff675bed98d571edc4d",
-      "layout": "split",
-      "section": "projects"
-    },
-    "/projects/product-marketing/catalog/nitecore-headlamp/": {
-      "output": "projects/product-marketing/catalog/nitecore-headlamp.jpg",
-      "fingerprint": "9b3f6494e1fb7d1de5574a89887437a120b4c196219f2bef50d68de35d318379",
-      "layout": "split",
       "section": "projects"
     },
     "/projects/recipes/": {
