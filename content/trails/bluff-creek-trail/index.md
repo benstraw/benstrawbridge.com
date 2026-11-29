@@ -66,6 +66,14 @@ The Bluff Creek Trail is a 4-mile loop that can be accessed from three locations
 2. **Bluff Creek Drive**: Across the street from Yahoo and the Annenberg PetSpace Adoption Center.
 3. **Lincoln Boulevard**: Near the fountain, although there is no parking near this entrance. However, you can usually park easily at the [Sports Park](/trails/pv-tour/#where-to-park-for-bluff-creek-trail) next to Playa Vista Elementary, just down the hill from the trailhead.
 
+{{< float-pic src="images/dunbarton-end-of-street.jpg" overlay="images/bs_full_wordmark.png" alt="The end of a residential cul-de-sac with a gap between two houses where the trail starts, and a street sign reading Altamor Dr" title="The Dunbarton end: the trail starts in the gap between the houses" >}}
+
+{{< float-pic src="images/dunbarton-cul-de-sac.jpg" overlay="images/bs_full_wordmark.png" alt="Looking down a quiet residential street toward a cul-de-sac with palm trees and parked cars" title="Looking back down the street toward the Dunbarton entrance" >}}
+
+{{< float-pic src="images/petspace-and-yahoo.jpg" overlay="images/bs_full_wordmark.png" alt="A street intersection with the Wallis Annenberg PetSpace building and a Yahoo sign on the right" title="The Bluff Creek Drive end, with PetSpace and the Yahoo sign across the street" >}}
+
+{{< float-pic src="images/lincoln-gate-and-lmu-sign.jpg" overlay="images/bs_full_wordmark.png" alt="A paved path through a chain-link gate beside a grassy slope with the Loyola Marymount University sign and palm trees" title="The Lincoln Boulevard entrance, with the LMU sign on the hill beside it" >}}
+
 {{< float-pic src="images/lmu-entrance-sign.jpg" overlay="images/bs_full_wordmark.png" alt="The Loyola Marymount University entrance sign with tall palm trees, near the Lincoln Boulevard trail entrance" title="The LMU entrance on Lincoln Boulevard, right above the Lincoln trail entrance" >}}
 
 ## Bluff Creek Trail or Bluff Trail?
