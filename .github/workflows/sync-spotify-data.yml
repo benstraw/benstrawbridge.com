@@ -70,7 +70,10 @@ jobs:
           else
             git commit -m "spotify: sync play data $(date -u +%Y-%m-%d)"
             # The card steps take a few minutes; main may have moved meanwhile.
-            git pull --rebase
+            # Fetch main only and skip the submodule: the checkout is shallow, so a
+            # plain pull fetches every branch's history and tries to fetch old Ryder
+            # commits that no longer exist upstream, which fails the job.
+            git pull --rebase --no-recurse-submodules origin main
             git push
           fi
 
