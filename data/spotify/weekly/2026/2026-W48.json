@@ -1,0 +1,1367 @@
+{
+  "week": "2026-W48",
+  "title": "Week of Nov 23, 2026",
+  "year": 2026,
+  "week_num": 48,
+  "date_start": "2026-11-23",
+  "date_end": "2026-11-29",
+  "total_plays": 190,
+  "unique_artists": 28,
+  "topArtistName": "Stephen Wilson Jr.",
+  "topArtistImages": [
+    {
+      "url": "https://i.scdn.co/image/ab6761610000e5eb2e25871e208b1befa79b4c44",
+      "height": 640,
+      "width": 640
+    },
+    {
+      "url": "https://i.scdn.co/image/ab676161000051742e25871e208b1befa79b4c44",
+      "height": 320,
+      "width": 320
+    },
+    {
+      "url": "https://i.scdn.co/image/ab6761610000f1782e25871e208b1befa79b4c44",
+      "height": 160,
+      "width": 160
+    }
+  ],
+  "top_genres": [
+    {
+      "name": "free jazz",
+      "plays": 36
+    },
+    {
+      "name": "experimental jazz",
+      "plays": 36
+    },
+    {
+      "name": "avant-garde",
+      "plays": 36
+    },
+    {
+      "name": "jazz",
+      "plays": 36
+    },
+    {
+      "name": "hard bop",
+      "plays": 36
+    },
+    {
+      "name": "country",
+      "plays": 22
+    },
+    {
+      "name": "outlaw country",
+      "plays": 17
+    },
+    {
+      "name": "alt country",
+      "plays": 16
+    },
+    {
+      "name": "red dirt",
+      "plays": 16
+    },
+    {
+      "name": "americana",
+      "plays": 14
+    }
+  ],
+  "top_artists": [
+    {
+      "slug": "stephen-wilson-jr",
+      "name": "Stephen Wilson Jr.",
+      "plays": 107,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb2e25871e208b1befa79b4c44",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051742e25871e208b1befa79b4c44",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1782e25871e208b1befa79b4c44",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "albert-ayler",
+      "name": "Albert Ayler",
+      "plays": 36,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/66696cb3f0de48a4dcc02a3bafdd0640d8095dfd",
+          "height": 1000,
+          "width": 1000
+        },
+        {
+          "url": "https://i.scdn.co/image/174bd182ac54895b4c04d8a0d70be650ba515c2a",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/614920eb5b7fd1791bdddabf53910ac76e62637b",
+          "height": 200,
+          "width": 200
+        },
+        {
+          "url": "https://i.scdn.co/image/db0e2b56a75d389d1911681717187a960c58370d",
+          "height": 64,
+          "width": 64
+        }
+      ]
+    },
+    {
+      "slug": "sturgill-simpson",
+      "name": "Sturgill Simpson",
+      "plays": 5,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb1791f31121a24318e91cbda3",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051741791f31121a24318e91cbda3",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1781791f31121a24318e91cbda3",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "wu-tang-clan",
+      "name": "Wu-Tang Clan",
+      "plays": 4,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebe60866298962b71792b2bf1a",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174e60866298962b71792b2bf1a",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178e60866298962b71792b2bf1a",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "logan-mac",
+      "name": "Logan Mac",
+      "plays": 4,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb7c1655a87f3cd885618b0612",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051747c1655a87f3cd885618b0612",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1787c1655a87f3cd885618b0612",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "fred-armisen",
+      "name": "Fred Armisen",
+      "plays": 3,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb9f4e50573346003f770d0bc4",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051749f4e50573346003f770d0bc4",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1789f4e50573346003f770d0bc4",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "oliver-anthony-music",
+      "name": "Oliver Anthony Music",
+      "plays": 2,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebc98f2b2e51b8b42a525942e5",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174c98f2b2e51b8b42a525942e5",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178c98f2b2e51b8b42a525942e5",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "turnpike-troubadours",
+      "name": "Turnpike Troubadours",
+      "plays": 2,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebefef937e4fbe2faf0e47350d",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174efef937e4fbe2faf0e47350d",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178efef937e4fbe2faf0e47350d",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "luke-grimes",
+      "name": "Luke Grimes",
+      "plays": 2,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb2bde1b8ff7bf95e45cfcc988",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051742bde1b8ff7bf95e45cfcc988",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1782bde1b8ff7bf95e45cfcc988",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "nathaniel-rateliff",
+      "name": "Nathaniel Rateliff",
+      "plays": 2,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb300ea225eb9e436c6c4a0c54",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174300ea225eb9e436c6c4a0c54",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178300ea225eb9e436c6c4a0c54",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "tyler-childers",
+      "name": "Tyler Childers",
+      "plays": 2,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebf4e08c9a3cea561e8f3332a5",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174f4e08c9a3cea561e8f3332a5",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178f4e08c9a3cea561e8f3332a5",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "whiskey-myers",
+      "name": "Whiskey Myers",
+      "plays": 2,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb55725bcabcb716077626bd97",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000517455725bcabcb716077626bd97",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f17855725bcabcb716077626bd97",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "lori-mckenna",
+      "name": "Lori McKenna",
+      "plays": 2,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb84e4f84f23c7e087cf67422a",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000517484e4f84f23c7e087cf67422a",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f17884e4f84f23c7e087cf67422a",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "uncle-lucius",
+      "name": "Uncle Lucius",
+      "plays": 2,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb9dac0f52f5d69f4c0ff4f4f2",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051749dac0f52f5d69f4c0ff4f4f2",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1789dac0f52f5d69f4c0ff4f4f2",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "nathaniel-rateliff-the-night-sweats",
+      "name": "Nathaniel Rateliff & The Night Sweats",
+      "plays": 2,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb2c539b323a31bd5fbaaa5834",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051742c539b323a31bd5fbaaa5834",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1782c539b323a31bd5fbaaa5834",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "johnny-blue-skies",
+      "name": "Johnny Blue Skies",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebf69a05334162fa60d57f6349",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174f69a05334162fa60d57f6349",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178f69a05334162fa60d57f6349",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "sam-barber",
+      "name": "Sam Barber",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb3cee164a9017847b35ebcf32",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051743cee164a9017847b35ebcf32",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1783cee164a9017847b35ebcf32",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "shaboozey",
+      "name": "Shaboozey",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebeb786bf6ceec60d49c2f39f0",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174eb786bf6ceec60d49c2f39f0",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178eb786bf6ceec60d49c2f39f0",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "mumford-sons",
+      "name": "Mumford & Sons",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb00fe341805b27976b4302be0",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000517400fe341805b27976b4302be0",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f17800fe341805b27976b4302be0",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "larry-fleet",
+      "name": "Larry Fleet",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb0613b67ffa426023e6180960",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051740613b67ffa426023e6180960",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1780613b67ffa426023e6180960",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "kolton-moore-the-clever-few",
+      "name": "Kolton Moore & the Clever Few",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb7e015938ef2276bf29ebbaf0",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051747e015938ef2276bf29ebbaf0",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1787e015938ef2276bf29ebbaf0",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "charley-crockett",
+      "name": "Charley Crockett",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb1ee3021c55376818b43f80f7",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051741ee3021c55376818b43f80f7",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1781ee3021c55376818b43f80f7",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "paul-cauthen",
+      "name": "Paul Cauthen",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb55a0c2894538b55e74ca6899",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000517455a0c2894538b55e74ca6899",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f17855a0c2894538b55e74ca6899",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "max-mcnown",
+      "name": "Max McNown",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb826c15f087842bd6a08f0bab",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174826c15f087842bd6a08f0bab",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178826c15f087842bd6a08f0bab",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "trampled-by-turtles",
+      "name": "Trampled by Turtles",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebd4cf2946b17505a08693a3d9",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174d4cf2946b17505a08693a3d9",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178d4cf2946b17505a08693a3d9",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "chris-stapleton",
+      "name": "Chris Stapleton",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eba0c87c8f329b436eac8b9784",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174a0c87c8f329b436eac8b9784",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178a0c87c8f329b436eac8b9784",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "caamp",
+      "name": "Caamp",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb1e45e8b0ae27e638a2c139d2",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051741e45e8b0ae27e638a2c139d2",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1781e45e8b0ae27e638a2c139d2",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "ryan-bingham",
+      "name": "Ryan Bingham",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb60e831c2b3f57da260fdeb3e",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000517460e831c2b3f57da260fdeb3e",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f17860e831c2b3f57da260fdeb3e",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    }
+  ],
+  "top_tracks": [
+    {
+      "name": "billy",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 4
+    },
+    {
+      "name": "Cuckoo",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 4
+    },
+    {
+      "name": "Calico Creek - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "the devil - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "All the Wars from Now On - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "American Gothic - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "kid - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "patches - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Grief is Only Love - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Father’s Søn - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Year to Be Young 1994 - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Cuckoo - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "The Beginning",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "You",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Henry",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "kid",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "All the Wars from Now On",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "For What It's Worth",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Not Letting Go",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Hometown",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Hang in There",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Grief is Only Love",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Father's Søn",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "twisted",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Year to Be Young 1994",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Werewolf",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "American Gothic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "patches",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "the devil",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "I'm A Song - Live at The Print Shop",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Stand By Me - Live at The Print Shop",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Time Stands",
+      "artist": "Nathaniel Rateliff",
+      "artist_slug": "nathaniel-rateliff",
+      "plays": 2
+    },
+    {
+      "name": "Breakers Roar",
+      "artist": "Sturgill Simpson",
+      "artist_slug": "sturgill-simpson",
+      "plays": 2
+    },
+    {
+      "name": "Cørnerman",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Nose On The Grindstone",
+      "artist": "Tyler Childers",
+      "artist_slug": "tyler-childers",
+      "plays": 2
+    },
+    {
+      "name": "Stone",
+      "artist": "Whiskey Myers",
+      "artist_slug": "whiskey-myers",
+      "plays": 2
+    },
+    {
+      "name": "Dance Under Stars - Live at the Print Shop",
+      "artist": "Logan Mac",
+      "artist_slug": "logan-mac",
+      "plays": 2
+    },
+    {
+      "name": "The Tunnel",
+      "artist": "Lori McKenna",
+      "artist_slug": "lori-mckenna",
+      "plays": 2
+    },
+    {
+      "name": "Keep The Wolves Away",
+      "artist": "Uncle Lucius",
+      "artist_slug": "uncle-lucius",
+      "plays": 2
+    },
+    {
+      "name": "Just Let Go",
+      "artist": "Sturgill Simpson",
+      "artist_slug": "sturgill-simpson",
+      "plays": 2
+    },
+    {
+      "name": "Face Down In The Moment",
+      "artist": "Nathaniel Rateliff & The Night Sweats",
+      "artist_slug": "nathaniel-rateliff-the-night-sweats",
+      "plays": 2
+    },
+    {
+      "name": "Holler from the Holler",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Calico Creek",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Mighty Beast",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Camping and Leisure",
+      "artist": "Fred Armisen",
+      "artist_slug": "fred-armisen",
+      "plays": 2
+    },
+    {
+      "name": "Tearz",
+      "artist": "Wu-Tang Clan",
+      "artist_slug": "wu-tang-clan",
+      "plays": 1
+    },
+    {
+      "name": "Protect Ya Neck",
+      "artist": "Wu-Tang Clan",
+      "artist_slug": "wu-tang-clan",
+      "plays": 1
+    },
+    {
+      "name": "Jupiter's Faerie",
+      "artist": "Johnny Blue Skies",
+      "artist_slug": "johnny-blue-skies",
+      "plays": 1
+    },
+    {
+      "name": "Man You Raised",
+      "artist": "Sam Barber",
+      "artist_slug": "sam-barber",
+      "plays": 1
+    },
+    {
+      "name": "Always Love You Like A Good Old Dog",
+      "artist": "Oliver Anthony Music",
+      "artist_slug": "oliver-anthony-music",
+      "plays": 1
+    },
+    {
+      "name": "Took A Walk - from \"The Long Walk\"",
+      "artist": "Shaboozey",
+      "artist_slug": "shaboozey",
+      "plays": 1
+    },
+    {
+      "name": "Here (with Sierra Ferrell) - Apple Music Sessions",
+      "artist": "Mumford & Sons",
+      "artist_slug": "mumford-sons",
+      "plays": 1
+    },
+    {
+      "name": "Living the Dream",
+      "artist": "Sturgill Simpson",
+      "artist_slug": "sturgill-simpson",
+      "plays": 1
+    },
+    {
+      "name": "On The Red River",
+      "artist": "Turnpike Troubadours",
+      "artist_slug": "turnpike-troubadours",
+      "plays": 1
+    },
+    {
+      "name": "Gary (Live At CMA Fest 2026)",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Where I Find God (Live)",
+      "artist": "Larry Fleet",
+      "artist_slug": "larry-fleet",
+      "plays": 1
+    },
+    {
+      "name": "Peace in the Pines",
+      "artist": "Kolton Moore & the Clever Few",
+      "artist_slug": "kolton-moore-the-clever-few",
+      "plays": 1
+    },
+    {
+      "name": "Oh Ohio",
+      "artist": "Luke Grimes",
+      "artist_slug": "luke-grimes",
+      "plays": 1
+    },
+    {
+      "name": "Weeds",
+      "artist": "Logan Mac",
+      "artist_slug": "logan-mac",
+      "plays": 1
+    },
+    {
+      "name": "$10 Cowboy",
+      "artist": "Charley Crockett",
+      "artist_slug": "charley-crockett",
+      "plays": 1
+    },
+    {
+      "name": "Country as Fuck",
+      "artist": "Paul Cauthen",
+      "artist_slug": "paul-cauthen",
+      "plays": 1
+    },
+    {
+      "name": "A Lot More Free",
+      "artist": "Max McNown",
+      "artist_slug": "max-mcnown",
+      "plays": 1
+    },
+    {
+      "name": "Good Lord Lorrie",
+      "artist": "Turnpike Troubadours",
+      "artist_slug": "turnpike-troubadours",
+      "plays": 1
+    },
+    {
+      "name": "Whiskey",
+      "artist": "Trampled by Turtles",
+      "artist_slug": "trampled-by-turtles",
+      "plays": 1
+    },
+    {
+      "name": "Country Roads",
+      "artist": "Oliver Anthony Music",
+      "artist_slug": "oliver-anthony-music",
+      "plays": 1
+    },
+    {
+      "name": "No Horse To Ride",
+      "artist": "Luke Grimes",
+      "artist_slug": "luke-grimes",
+      "plays": 1
+    },
+    {
+      "name": "Hunger Strike",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Memories - Live at the Print Shop",
+      "artist": "Logan Mac",
+      "artist_slug": "logan-mac",
+      "plays": 1
+    },
+    {
+      "name": "Mountains Of My Mind",
+      "artist": "Chris Stapleton",
+      "artist_slug": "chris-stapleton",
+      "plays": 1
+    },
+    {
+      "name": "Feels Like Home",
+      "artist": "Caamp",
+      "artist_slug": "caamp",
+      "plays": 1
+    },
+    {
+      "name": "Dig A Hole",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "The Lucky Ones",
+      "artist": "Ryan Bingham",
+      "artist_slug": "ryan-bingham",
+      "plays": 1
+    },
+    {
+      "name": "Gary",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Angels - Live At The Village Vanguard/1966",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Prophet",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "C.T.",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Music Is The Healing Force Of The Universe",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Water Music",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Truth Is Marching In - Live At The Village Vanguard/1966",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Ol' Man River",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Albert Ayler Interview: Music and the Creator",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Sun Watcher",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "For John Coltrane - Live At The Village Theatre/1967",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "When The Saints Go Marching In",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Down By The Riverside",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Everybody's Movin'",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Bells",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Toiling",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Deep River",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Vibrations",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Omega",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Holy Family",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "New Generation",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Nobody Knows The Trouble I've Seen",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Love Flower",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Ghosts: Second Variation",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Our Prayer - Live At The Village Vanguard/1966",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Dancing Flowers",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Goin' Home",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Don's Dawn",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Heart Love",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Spirits",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Change Has Come - Live At The Village Theatre/1967",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Love Cry",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "New Ghosts",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Ghosts",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "The Wizard",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Ghosts: First Variation",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Summertime",
+      "artist": "Albert Ayler",
+      "artist_slug": "albert-ayler",
+      "plays": 1
+    },
+    {
+      "name": "Music Venues",
+      "artist": "Fred Armisen",
+      "artist_slug": "fred-armisen",
+      "plays": 1
+    },
+    {
+      "name": "Ya'll Been Warned (feat. Method Man, RZA, Inspectah Deck, Raekwon & Masta Killa)",
+      "artist": "Wu-Tang Clan",
+      "artist_slug": "wu-tang-clan",
+      "plays": 1
+    },
+    {
+      "name": "Frozen (feat. Method Man, Killa Priest and Chris Rivers)",
+      "artist": "Wu-Tang Clan",
+      "artist_slug": "wu-tang-clan",
+      "plays": 1
+    }
+  ]
+}

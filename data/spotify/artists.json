@@ -8048,9 +8048,9 @@
     "id": "34EP7KEpOjXcM2TCat1ISk",
     "name": "Wu-Tang Clan",
     "spotify_url": "https://open.spotify.com/artist/34EP7KEpOjXcM2TCat1ISk",
-    "total_plays": 52,
+    "total_plays": 56,
     "first_seen": "2026-02-26",
-    "last_seen": "2026-11-22",
+    "last_seen": "2026-11-29",
     "genres": [
       "old school hip hop",
       "east coast hip hop",
@@ -8083,15 +8083,15 @@
         "plays": 5
       },
       {
-        "name": "C.R.E.A.M. (Cash Rules Everything Around Me)",
-        "album": "Enter The Wu-Tang (36 Chambers) [Expanded Edition]",
-        "spotify_url": "https://open.spotify.com/track/119c93MHjrDLJTApCVGpvx",
-        "plays": 4
-      },
-      {
         "name": "Protect Ya Neck",
         "album": "Enter The Wu-Tang (36 Chambers) [Expanded Edition]",
         "spotify_url": "https://open.spotify.com/track/1Sgj10byiGzPpI2IrXSFEn",
+        "plays": 5
+      },
+      {
+        "name": "C.R.E.A.M. (Cash Rules Everything Around Me)",
+        "album": "Enter The Wu-Tang (36 Chambers) [Expanded Edition]",
+        "spotify_url": "https://open.spotify.com/track/119c93MHjrDLJTApCVGpvx",
         "plays": 4
       },
       {
@@ -8143,6 +8143,12 @@
         "plays": 2
       },
       {
+        "name": "Frozen (feat. Method Man, Killa Priest and Chris Rivers)",
+        "album": "The Saga Continues",
+        "spotify_url": "https://open.spotify.com/track/32WLytuvV4HDsdPqzfdqSs",
+        "plays": 2
+      },
+      {
         "name": "Mandingo",
         "album": "Mandingo",
         "spotify_url": "https://open.spotify.com/track/0JvDcQ2LAzuhV1HujQrAHR",
@@ -8152,12 +8158,6 @@
         "name": "Wu-Tang: 7th Chamber",
         "album": "Enter The Wu-Tang (36 Chambers) [Expanded Edition]",
         "spotify_url": "https://open.spotify.com/track/5wcY4XgawQ2se8VjDLhedQ",
-        "plays": 1
-      },
-      {
-        "name": "Frozen (feat. Method Man, Killa Priest and Chris Rivers)",
-        "album": "The Saga Continues",
-        "spotify_url": "https://open.spotify.com/track/32WLytuvV4HDsdPqzfdqSs",
         "plays": 1
       },
       {
@@ -8254,6 +8254,18 @@
         "name": "C.R.E.A.M. - Call of Duty: Modern Warfare 4 Remix",
         "album": "C.R.E.A.M. (Call of Duty: Modern Warfare 4 Remix)",
         "spotify_url": "https://open.spotify.com/track/3vMJu8ZXevRbVNUb5fDLLZ",
+        "plays": 1
+      },
+      {
+        "name": "Tearz",
+        "album": "Enter The Wu-Tang (36 Chambers) [Expanded Edition]",
+        "spotify_url": "https://open.spotify.com/track/7y5zXpTN4J7K0PngQYa655",
+        "plays": 1
+      },
+      {
+        "name": "Ya'll Been Warned (feat. Method Man, RZA, Inspectah Deck, Raekwon & Masta Killa)",
+        "album": "Iron Flag",
+        "spotify_url": "https://open.spotify.com/track/509rwAITvuYXGnlAjR4LnM",
         "plays": 1
       },
       {
@@ -17349,9 +17361,9 @@
     "id": "3gd8FJtBJtkRxdfbTu19U2",
     "name": "Mumford & Sons",
     "spotify_url": "https://open.spotify.com/artist/3gd8FJtBJtkRxdfbTu19U2",
-    "total_plays": 3,
+    "total_plays": 4,
     "first_seen": "2026-03-03",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-11-29",
     "genres": [
       "folk",
       "indie folk",
@@ -17385,6 +17397,12 @@
         "name": "Forever",
         "album": "Delta",
         "spotify_url": "https://open.spotify.com/track/5VemD3t5rwdj4zZlpiX8xh",
+        "plays": 1
+      },
+      {
+        "name": "Here (with Sierra Ferrell) - Apple Music Sessions",
+        "album": "Prizefighter (Extended Edition)",
+        "spotify_url": "https://open.spotify.com/track/4o00WujxVwpSm8Cp7SkEvf",
         "plays": 1
       }
     ]
@@ -17865,9 +17883,9 @@
     "id": "6IkfE2JyVoKwBZXvuytKX3",
     "name": "Oliver Anthony Music",
     "spotify_url": "https://open.spotify.com/artist/6IkfE2JyVoKwBZXvuytKX3",
-    "total_plays": 3,
+    "total_plays": 5,
     "first_seen": "2026-03-03",
-    "last_seen": "2026-11-20",
+    "last_seen": "2026-11-29",
     "genres": [
       "country"
     ],
@@ -17905,6 +17923,18 @@
         "name": "Scornful Woman",
         "album": "Scornful Woman",
         "spotify_url": "https://open.spotify.com/track/5scSQflwXhtc2lbyOlGA3s",
+        "plays": 1
+      },
+      {
+        "name": "Always Love You Like A Good Old Dog",
+        "album": "Hymnal Of A Troubled Man's Mind",
+        "spotify_url": "https://open.spotify.com/track/3r3ptJ1aNi1Q5hCrmpo1l3",
+        "plays": 1
+      },
+      {
+        "name": "Country Roads",
+        "album": "Country Roads",
+        "spotify_url": "https://open.spotify.com/track/5LIYhE9sv2iZUEf4PdHWB7",
         "plays": 1
       }
     ]
@@ -20250,9 +20280,9 @@
     "id": "4DSDa4HvAWqvb3dMHUOAfd",
     "name": "Stephen Wilson Jr.",
     "spotify_url": "https://open.spotify.com/artist/4DSDa4HvAWqvb3dMHUOAfd",
-    "total_plays": 114,
+    "total_plays": 221,
     "first_seen": "2026-03-20",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-11-29",
     "genres": [],
     "images": [
       {
@@ -20276,85 +20306,133 @@
         "name": "Cuckoo",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/28YtdreXdwCSYDWUadCfOu",
-        "plays": 9
+        "plays": 13
       },
       {
         "name": "patches",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/6SARKgR2JIcVu7XcM1JIOT",
-        "plays": 8
+        "plays": 11
       },
       {
         "name": "the devil",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/6Dj9AtyawJc4YS3xjFnv5b",
-        "plays": 7
+        "plays": 10
       },
       {
         "name": "I'm A Song - Live at The Print Shop",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/6YrkatdanWuKHmF4mBxX2i",
-        "plays": 7
-      },
-      {
-        "name": "Stand By Me - Live at The Print Shop",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/72RX8sK4OKFnUX2MBDOdBD",
-        "plays": 6
-      },
-      {
-        "name": "Father's Søn",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/6BqroNusompVGz4QVjj2SZ",
-        "plays": 6
+        "plays": 10
       },
       {
         "name": "billy",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/0DV8bAff6bqe6ur3XFpDsw",
-        "plays": 6
+        "plays": 10
       },
       {
-        "name": "Gary",
-        "album": "Gary",
-        "spotify_url": "https://open.spotify.com/track/5HMmz01XM5IYaGP0KSsDvQ",
-        "plays": 5
+        "name": "Stand By Me - Live at The Print Shop",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/72RX8sK4OKFnUX2MBDOdBD",
+        "plays": 9
+      },
+      {
+        "name": "Father's Søn",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/6BqroNusompVGz4QVjj2SZ",
+        "plays": 9
       },
       {
         "name": "Year to Be Young 1994",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/4zHap579Bjo01DMtsat8GH",
-        "plays": 4
+        "plays": 7
       },
       {
         "name": "American Gothic",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/4zf6vFQIjMrzMcjLtWQeyS",
-        "plays": 4
+        "plays": 7
       },
       {
         "name": "Calico Creek - Acoustic",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/06WgZrTGIET3rMzZ1dwubT",
-        "plays": 4
+        "plays": 7
+      },
+      {
+        "name": "Gary",
+        "album": "Gary",
+        "spotify_url": "https://open.spotify.com/track/5HMmz01XM5IYaGP0KSsDvQ",
+        "plays": 6
+      },
+      {
+        "name": "Werewolf",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/3edwO3E4ZsyEekW7UNC3ep",
+        "plays": 6
       },
       {
         "name": "Cørnerman",
         "album": "Cørnerman",
         "spotify_url": "https://open.spotify.com/track/0TuXbHxORpTdkD1b1r6FL2",
-        "plays": 4
+        "plays": 6
+      },
+      {
+        "name": "Mighty Beast",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/1SeluntXpvf0hnBFZwg5PL",
+        "plays": 5
       },
       {
         "name": "Dig A Hole",
         "album": "Dig A Hole",
         "spotify_url": "https://open.spotify.com/track/5hBTLtFdMIEcv0MB5fOPPY",
-        "plays": 3
+        "plays": 4
       },
       {
         "name": "Hunger Strike",
         "album": "Blankets",
         "spotify_url": "https://open.spotify.com/track/1KX8lvTaPh4dHmJzqmaYmD",
-        "plays": 3
+        "plays": 4
+      },
+      {
+        "name": "the devil - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/17xfTAoQe7NKbn7qBJUuDg",
+        "plays": 4
+      },
+      {
+        "name": "Calico Creek",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/1DllWwmc6AnAlr9xwBkr6I",
+        "plays": 4
+      },
+      {
+        "name": "Father’s Søn - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/3ZMIozrnoYr0wrHpBpM9aX",
+        "plays": 4
+      },
+      {
+        "name": "Hang in There",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/3koXqjCSU8ZwINcg85SMZ1",
+        "plays": 4
+      },
+      {
+        "name": "Grief is Only Love",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/6ALqNuQS6RaJzcjDvU21g0",
+        "plays": 4
+      },
+      {
+        "name": "twisted",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/54GdeYvLfm8YbOoUg1yK1v",
+        "plays": 4
       },
       {
         "name": "Hardwired (feat. Miranda Lambert)",
@@ -20363,15 +20441,99 @@
         "plays": 3
       },
       {
-        "name": "Mighty Beast",
+        "name": "Holler from the Holler",
         "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/1SeluntXpvf0hnBFZwg5PL",
+        "spotify_url": "https://open.spotify.com/track/4mO7kNrNYmfUtRpf4nDRgc",
         "plays": 3
       },
       {
-        "name": "Werewolf",
+        "name": "All the Wars from Now On - Acoustic",
         "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/3edwO3E4ZsyEekW7UNC3ep",
+        "spotify_url": "https://open.spotify.com/track/0Lx58OyE9iuXDuOAIhKhK7",
+        "plays": 3
+      },
+      {
+        "name": "American Gothic - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/2XtBdWipIu1on89Jp7IeOi",
+        "plays": 3
+      },
+      {
+        "name": "kid - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/4NObeuyXL5cYG7EpZIdy4O",
+        "plays": 3
+      },
+      {
+        "name": "patches - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/0FobYSG0mEYwGYXSjP7v7Z",
+        "plays": 3
+      },
+      {
+        "name": "Grief is Only Love - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/3hLvzro9hdVzLwjgjmQ8Sf",
+        "plays": 3
+      },
+      {
+        "name": "Year to Be Young 1994 - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/2jaE7yeDR99RL0JBzjBNLB",
+        "plays": 3
+      },
+      {
+        "name": "Cuckoo - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/6H35XUy74crMKkTNkgrF4G",
+        "plays": 3
+      },
+      {
+        "name": "The Beginning",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/4ayw1sI4lCCfcbaMXDP6eW",
+        "plays": 3
+      },
+      {
+        "name": "You",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/6i4Gs9CbFgjOPImQlIv0MM",
+        "plays": 3
+      },
+      {
+        "name": "Henry",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/0ts1PE4tc7cuGYY4SClqbg",
+        "plays": 3
+      },
+      {
+        "name": "kid",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/5sadIkuuHmGdTnROpL9ty1",
+        "plays": 3
+      },
+      {
+        "name": "All the Wars from Now On",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/5EAeVny7aOppdfoMXKeg4J",
+        "plays": 3
+      },
+      {
+        "name": "For What It's Worth",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/533gZ5b0Vtk2eMuWRbZW4K",
+        "plays": 3
+      },
+      {
+        "name": "Not Letting Go",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/2TvHu1tEmY6jjoZrIG37aA",
+        "plays": 3
+      },
+      {
+        "name": "Hometown",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/1WabVMzsAD4QwQOXs4X4dy",
         "plays": 3
       },
       {
@@ -20381,15 +20543,15 @@
         "plays": 2
       },
       {
-        "name": "Tonight, Tonight",
-        "album": "Blankets",
-        "spotify_url": "https://open.spotify.com/track/130TbbLfE1ffUMkvvF1nWJ",
+        "name": "Gary (Live At CMA Fest 2026)",
+        "album": "Gary (Live At CMA Fest 2026)",
+        "spotify_url": "https://open.spotify.com/track/7M91EL66jghIXS3S9BRaYv",
         "plays": 2
       },
       {
-        "name": "Calico Creek",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/1DllWwmc6AnAlr9xwBkr6I",
+        "name": "Tonight, Tonight",
+        "album": "Blankets",
+        "spotify_url": "https://open.spotify.com/track/130TbbLfE1ffUMkvvF1nWJ",
         "plays": 2
       },
       {
@@ -20402,12 +20564,6 @@
         "name": "Year to Be Young 1994 (Unplugged)",
         "album": "Year to Be Young 1994 (Unplugged)",
         "spotify_url": "https://open.spotify.com/track/51KPnH3eYGhRHm5PNovhBM",
-        "plays": 1
-      },
-      {
-        "name": "Gary (Live At CMA Fest 2026)",
-        "album": "Gary (Live At CMA Fest 2026)",
-        "spotify_url": "https://open.spotify.com/track/7M91EL66jghIXS3S9BRaYv",
         "plays": 1
       },
       {
@@ -20426,12 +20582,6 @@
         "name": "Hardwired (feat. Miranda Lambert)",
         "album": "Cørnerman",
         "spotify_url": "https://open.spotify.com/track/2VkjtI1R7BYFYctM3hVZzX",
-        "plays": 1
-      },
-      {
-        "name": "the devil - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/17xfTAoQe7NKbn7qBJUuDg",
         "plays": 1
       },
       {
@@ -20483,12 +20633,6 @@
         "plays": 1
       },
       {
-        "name": "Father’s Søn - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/3ZMIozrnoYr0wrHpBpM9aX",
-        "plays": 1
-      },
-      {
         "name": "patches",
         "album": "søn of dad",
         "spotify_url": "https://open.spotify.com/track/0YofiEuDlQQdV5ScKEwi2X",
@@ -20498,30 +20642,6 @@
         "name": "Hunger Strike - Live from Ohana Fest / 2026",
         "album": "Hunger Strike (Live from Ohana Fest / 2026)",
         "spotify_url": "https://open.spotify.com/track/4j3MfshlTT9PnxCvor4jwJ",
-        "plays": 1
-      },
-      {
-        "name": "Holler from the Holler",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/4mO7kNrNYmfUtRpf4nDRgc",
-        "plays": 1
-      },
-      {
-        "name": "Hang in There",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/3koXqjCSU8ZwINcg85SMZ1",
-        "plays": 1
-      },
-      {
-        "name": "Grief is Only Love",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/6ALqNuQS6RaJzcjDvU21g0",
-        "plays": 1
-      },
-      {
-        "name": "twisted",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/54GdeYvLfm8YbOoUg1yK1v",
         "plays": 1
       },
       {
@@ -20579,9 +20699,9 @@
     "id": "1OV5mEATxtVma7fleFaUyl",
     "name": "Lori McKenna",
     "spotify_url": "https://open.spotify.com/artist/1OV5mEATxtVma7fleFaUyl",
-    "total_plays": 3,
+    "total_plays": 5,
     "first_seen": "2026-03-20",
-    "last_seen": "2026-09-08",
+    "last_seen": "2026-11-29",
     "genres": [
       "americana",
       "alt country"
@@ -20608,7 +20728,7 @@
         "name": "The Tunnel",
         "album": "The Tunnel",
         "spotify_url": "https://open.spotify.com/track/3sSyvsyG3chmMvsWgPqV6J",
-        "plays": 3
+        "plays": 5
       }
     ]
   },
@@ -25385,9 +25505,9 @@
     "id": "3BJX1nYizKvWpZTY5HOAr4",
     "name": "Charley Crockett",
     "spotify_url": "https://open.spotify.com/artist/3BJX1nYizKvWpZTY5HOAr4",
-    "total_plays": 23,
+    "total_plays": 24,
     "first_seen": "2026-04-03",
-    "last_seen": "2026-09-08",
+    "last_seen": "2026-11-29",
     "genres": [
       "americana",
       "outlaw country",
@@ -25543,6 +25663,12 @@
         "name": "Crucified Son",
         "album": "Dollar A Day",
         "spotify_url": "https://open.spotify.com/track/6GniZoAv7dAL3djoMjxVZa",
+        "plays": 1
+      },
+      {
+        "name": "$10 Cowboy",
+        "album": "$10 Cowboy",
+        "spotify_url": "https://open.spotify.com/track/77tSuH7nEYx2IWJm9TboDX",
         "plays": 1
       }
     ]
@@ -28026,9 +28152,9 @@
     "id": "3GjVVVcFmUgEJEAAsbGkf4",
     "name": "Trampled by Turtles",
     "spotify_url": "https://open.spotify.com/artist/3GjVVVcFmUgEJEAAsbGkf4",
-    "total_plays": 8,
+    "total_plays": 9,
     "first_seen": "2026-04-21",
-    "last_seen": "2026-08-02",
+    "last_seen": "2026-11-29",
     "genres": [
       "bluegrass",
       "newgrass",
@@ -28061,15 +28187,15 @@
         "plays": 4
       },
       {
-        "name": "At Your Window",
-        "album": "Songs from a Ghost Town",
-        "spotify_url": "https://open.spotify.com/track/2S1p6Q1OEHL9ITiuDSBEAU",
-        "plays": 1
-      },
-      {
         "name": "Whiskey",
         "album": "Songs from a Ghost Town",
         "spotify_url": "https://open.spotify.com/track/5WsxLkPL1QRKRfCed6qTTn",
+        "plays": 2
+      },
+      {
+        "name": "At Your Window",
+        "album": "Songs from a Ghost Town",
+        "spotify_url": "https://open.spotify.com/track/2S1p6Q1OEHL9ITiuDSBEAU",
         "plays": 1
       },
       {
@@ -28275,9 +28401,9 @@
     "id": "3vDpQbGnzRbRVirXlfQagB",
     "name": "Sturgill Simpson",
     "spotify_url": "https://open.spotify.com/artist/3vDpQbGnzRbRVirXlfQagB",
-    "total_plays": 28,
+    "total_plays": 33,
     "first_seen": "2026-05-03",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-11-29",
     "genres": [
       "outlaw country",
       "alt country",
@@ -28339,6 +28465,18 @@
         "name": "Paradise",
         "album": "Broken Hearts & Dirty Windows: Songs of John Prine, Vol. 2",
         "spotify_url": "https://open.spotify.com/track/1ZS3ON442UGUMg87rNdo8v",
+        "plays": 2
+      },
+      {
+        "name": "Breakers Roar",
+        "album": "A Sailor's Guide to Earth",
+        "spotify_url": "https://open.spotify.com/track/7rR5X9RKz5VprclstYOLb5",
+        "plays": 2
+      },
+      {
+        "name": "Just Let Go",
+        "album": "Metamodern Sounds in Country Music",
+        "spotify_url": "https://open.spotify.com/track/4jQedbzJPjy0moyeJcAyLr",
         "plays": 2
       },
       {
@@ -28411,6 +28549,12 @@
         "name": "Prologue",
         "album": "The Ballad of Dood & Juanita",
         "spotify_url": "https://open.spotify.com/track/5epqxoalj5YWZhUWIgcK7X",
+        "plays": 1
+      },
+      {
+        "name": "Living the Dream",
+        "album": "Metamodern Sounds in Country Music",
+        "spotify_url": "https://open.spotify.com/track/5QWCAA46QPczllv7BkF5tj",
         "plays": 1
       }
     ]
@@ -38608,9 +38752,9 @@
     "id": "5R55ruC73ANyzDSOzIZjNc",
     "name": "Johnny Blue Skies",
     "spotify_url": "https://open.spotify.com/artist/5R55ruC73ANyzDSOzIZjNc",
-    "total_plays": 3,
+    "total_plays": 4,
     "first_seen": "2026-06-23",
-    "last_seen": "2026-09-08",
+    "last_seen": "2026-11-29",
     "genres": [
       "alt country"
     ],
@@ -38648,6 +38792,12 @@
         "name": "Mint Tea",
         "album": "Passage Du Desir",
         "spotify_url": "https://open.spotify.com/track/0pidskUWUo5NUbeomO7oCE",
+        "plays": 1
+      },
+      {
+        "name": "Jupiter's Faerie",
+        "album": "Passage Du Desir",
+        "spotify_url": "https://open.spotify.com/track/1WweH9wK4YYNlGmYO4FHTQ",
         "plays": 1
       }
     ]
@@ -44405,9 +44555,9 @@
     "id": "31z9f9AyPawiq0qlBO1M3i",
     "name": "Ryan Bingham",
     "spotify_url": "https://open.spotify.com/artist/31z9f9AyPawiq0qlBO1M3i",
-    "total_plays": 5,
+    "total_plays": 6,
     "first_seen": "2026-08-08",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-11-26",
     "genres": [
       "red dirt",
       "texas country",
@@ -44462,6 +44612,12 @@
         "name": "Nobody Knows My Trouble",
         "album": "Fear and Saturday Night",
         "spotify_url": "https://open.spotify.com/track/5qyIIrOLV5CCi4YzicRdwT",
+        "plays": 1
+      },
+      {
+        "name": "The Lucky Ones",
+        "album": "They Call Us The Lucky Ones",
+        "spotify_url": "https://open.spotify.com/track/6Zvxi8MXrSuBFkGtwM2XQK",
         "plays": 1
       }
     ]
@@ -45255,9 +45411,9 @@
     "id": "3y2cIKLjiOlp1Np37WiUdH",
     "name": "Shaboozey",
     "spotify_url": "https://open.spotify.com/artist/3y2cIKLjiOlp1Np37WiUdH",
-    "total_plays": 4,
+    "total_plays": 5,
     "first_seen": "2026-08-06",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-11-29",
     "genres": [],
     "images": [
       {
@@ -45281,7 +45437,7 @@
         "name": "Took A Walk - from \"The Long Walk\"",
         "album": "Took A Walk (from \"The Long Walk\")",
         "spotify_url": "https://open.spotify.com/track/6nKaT12DSliz1PcbVT1Rb4",
-        "plays": 3
+        "plays": 4
       },
       {
         "name": "Burn It Down (feat. Leon Bridges)",
@@ -47027,9 +47183,9 @@
     "id": "0wyMPXGfOuQzNR54ujR9Ix",
     "name": "Caamp",
     "spotify_url": "https://open.spotify.com/artist/0wyMPXGfOuQzNR54ujR9Ix",
-    "total_plays": 2,
+    "total_plays": 3,
     "first_seen": "2026-08-15",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-28",
     "genres": [
       "indie folk",
       "folk"
@@ -47062,6 +47218,12 @@
         "name": "By and By",
         "album": "By and By",
         "spotify_url": "https://open.spotify.com/track/2HQsCNZ50sGTMQFPJeiHMu",
+        "plays": 1
+      },
+      {
+        "name": "Feels Like Home",
+        "album": "By and By",
+        "spotify_url": "https://open.spotify.com/track/4t68aXxSUe58YYg3kGHsoQ",
         "plays": 1
       }
     ]
@@ -48865,9 +49027,9 @@
     "id": "7Cezk2wEDBPfYCwEuKum1Y",
     "name": "Luke Grimes",
     "spotify_url": "https://open.spotify.com/artist/7Cezk2wEDBPfYCwEuKum1Y",
-    "total_plays": 3,
+    "total_plays": 5,
     "first_seen": "2026-09-08",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-11-29",
     "genres": [
       "country"
     ],
@@ -48900,6 +49062,18 @@
         "album": "Luke Grimes",
         "spotify_url": "https://open.spotify.com/track/2A3zwswlFF2Kd5f9DhJB4G",
         "plays": 1
+      },
+      {
+        "name": "Oh Ohio",
+        "album": "Luke Grimes",
+        "spotify_url": "https://open.spotify.com/track/1aU2TP7n3AkOXZnZe5NARh",
+        "plays": 1
+      },
+      {
+        "name": "No Horse To Ride",
+        "album": "Luke Grimes",
+        "spotify_url": "https://open.spotify.com/track/1KNuxvWSka5wOXQOOOyFsw",
+        "plays": 1
       }
     ]
   },
@@ -48907,9 +49081,9 @@
     "id": "6yHM0XQEdu9sIlbILMaKBp",
     "name": "Paul Cauthen",
     "spotify_url": "https://open.spotify.com/artist/6yHM0XQEdu9sIlbILMaKBp",
-    "total_plays": 1,
+    "total_plays": 2,
     "first_seen": "2026-09-08",
-    "last_seen": "2026-09-08",
+    "last_seen": "2026-11-29",
     "genres": [
       "outlaw country",
       "alt country"
@@ -48936,7 +49110,7 @@
         "name": "Country as Fuck",
         "album": "Country Coming Down",
         "spotify_url": "https://open.spotify.com/track/0ZphrJjSCb4hXHo6q64nMk",
-        "plays": 1
+        "plays": 2
       }
     ]
   },
@@ -49092,9 +49266,9 @@
     "id": "1YSA4byX5AL1zoTsSTlB03",
     "name": "Turnpike Troubadours",
     "spotify_url": "https://open.spotify.com/artist/1YSA4byX5AL1zoTsSTlB03",
-    "total_plays": 2,
+    "total_plays": 4,
     "first_seen": "2026-09-08",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-11-29",
     "genres": [
       "red dirt",
       "texas country",
@@ -49131,6 +49305,18 @@
         "name": "Feelin' Good Again",
         "album": "Feelin' Good Again",
         "spotify_url": "https://open.spotify.com/track/7ur3BWiEDGPx7V9QkAwGBx",
+        "plays": 1
+      },
+      {
+        "name": "On The Red River",
+        "album": "The Price of Admission",
+        "spotify_url": "https://open.spotify.com/track/4Dux8krNnAru08XQTiiIYM",
+        "plays": 1
+      },
+      {
+        "name": "Good Lord Lorrie",
+        "album": "Goodbye Normal Street",
+        "spotify_url": "https://open.spotify.com/track/0pghPocTwFg6ckBUs52SQ8",
         "plays": 1
       }
     ]
@@ -53697,9 +53883,9 @@
     "id": "26opZSJcXshCmCwxgZQmBc",
     "name": "Whiskey Myers",
     "spotify_url": "https://open.spotify.com/artist/26opZSJcXshCmCwxgZQmBc",
-    "total_plays": 2,
+    "total_plays": 4,
     "first_seen": "2026-11-15",
-    "last_seen": "2026-11-20",
+    "last_seen": "2026-11-29",
     "genres": [
       "red dirt",
       "texas country",
@@ -53730,6 +53916,12 @@
         "name": "Heart of Stone",
         "album": "Tornillo",
         "spotify_url": "https://open.spotify.com/track/7dHnVfXljNwvlLGlr6lMlc",
+        "plays": 2
+      },
+      {
+        "name": "Stone",
+        "album": "Mud",
+        "spotify_url": "https://open.spotify.com/track/2KanmpA3AMVY5YNw7bii1o",
         "plays": 2
       }
     ]
@@ -55203,9 +55395,9 @@
     "id": "4qKpLkR911SUlnd4HAtF79",
     "name": "Nathaniel Rateliff",
     "spotify_url": "https://open.spotify.com/artist/4qKpLkR911SUlnd4HAtF79",
-    "total_plays": 2,
+    "total_plays": 4,
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-11-29",
     "genres": [
       "indie folk",
       "americana"
@@ -55228,6 +55420,12 @@
       }
     ],
     "top_tracks": [
+      {
+        "name": "Time Stands",
+        "album": "And It’s Still Alright",
+        "spotify_url": "https://open.spotify.com/track/1U2ahyThq23V2R7rgfOSRr",
+        "plays": 2
+      },
       {
         "name": "Flowers",
         "album": "Flowers",
@@ -55322,9 +55520,9 @@
     "id": "02seUFsFQP7TH4hLrTj77o",
     "name": "Nathaniel Rateliff & The Night Sweats",
     "spotify_url": "https://open.spotify.com/artist/02seUFsFQP7TH4hLrTj77o",
-    "total_plays": 1,
+    "total_plays": 3,
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-11-29",
     "genres": [],
     "images": [
       {
@@ -55344,6 +55542,12 @@
       }
     ],
     "top_tracks": [
+      {
+        "name": "Face Down In The Moment",
+        "album": "The Future",
+        "spotify_url": "https://open.spotify.com/track/5yTpyXVKcB20zOGXU1ffgf",
+        "plays": 2
+      },
       {
         "name": "South of Here",
         "album": "South of Here",
@@ -55492,9 +55696,9 @@
     "id": "4YLtscXsxbVgi031ovDDdh",
     "name": "Chris Stapleton",
     "spotify_url": "https://open.spotify.com/artist/4YLtscXsxbVgi031ovDDdh",
-    "total_plays": 2,
+    "total_plays": 3,
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-11-28",
     "genres": [
       "country",
       "outlaw country"
@@ -55527,6 +55731,12 @@
         "name": "White Horse",
         "album": "Higher",
         "spotify_url": "https://open.spotify.com/track/1DgtQlVNotingln271ZKCx",
+        "plays": 1
+      },
+      {
+        "name": "Mountains Of My Mind",
+        "album": "Higher",
+        "spotify_url": "https://open.spotify.com/track/4CUZSk2o1EGqIxdY8bPH4P",
         "plays": 1
       },
       {
@@ -55601,9 +55811,9 @@
     "id": "13ZEDW6vyBF12HYcZRr4EV",
     "name": "Tyler Childers",
     "spotify_url": "https://open.spotify.com/artist/13ZEDW6vyBF12HYcZRr4EV",
-    "total_plays": 1,
+    "total_plays": 3,
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-11-29",
     "genres": [
       "country",
       "outlaw country",
@@ -55630,6 +55840,12 @@
       }
     ],
     "top_tracks": [
+      {
+        "name": "Nose On The Grindstone",
+        "album": "Snipe Hunter",
+        "spotify_url": "https://open.spotify.com/track/7MVELI3PNucjlskWhNZESi",
+        "plays": 2
+      },
       {
         "name": "House Fire",
         "album": "Country Squire",
@@ -57428,9 +57644,9 @@
     "id": "1Hi2diSDw8tjSQXUHlhouA",
     "name": "Logan Mac",
     "spotify_url": "https://open.spotify.com/artist/1Hi2diSDw8tjSQXUHlhouA",
-    "total_plays": 1,
+    "total_plays": 5,
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-29",
     "genres": [],
     "images": [
       {
@@ -57451,9 +57667,519 @@
     ],
     "top_tracks": [
       {
+        "name": "Dance Under Stars - Live at the Print Shop",
+        "album": "Live at the Print Shop",
+        "spotify_url": "https://open.spotify.com/track/0DAmY8zlRMD1dd5Z9wFxnN",
+        "plays": 2
+      },
+      {
         "name": "Dance Under Stars",
         "album": "Dance Under Stars",
         "spotify_url": "https://open.spotify.com/track/5eQUPTrXBzp2Ki51NFg3FL",
+        "plays": 1
+      },
+      {
+        "name": "Weeds",
+        "album": "Weeds",
+        "spotify_url": "https://open.spotify.com/track/24QMDMJQDMXesleFNAeXrm",
+        "plays": 1
+      },
+      {
+        "name": "Memories - Live at the Print Shop",
+        "album": "Live at the Print Shop",
+        "spotify_url": "https://open.spotify.com/track/33uZN8hEyBaDQzGegMpWH5",
+        "plays": 1
+      }
+    ]
+  },
+  "sam-barber": {
+    "id": "08GfvCW09pv2QP4y9sle2a",
+    "name": "Sam Barber",
+    "spotify_url": "https://open.spotify.com/artist/08GfvCW09pv2QP4y9sle2a",
+    "total_plays": 1,
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "genres": [
+      "country"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb3cee164a9017847b35ebcf32",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051743cee164a9017847b35ebcf32",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1783cee164a9017847b35ebcf32",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Man You Raised",
+        "album": "Restless Mind",
+        "spotify_url": "https://open.spotify.com/track/2r1JoPQLh3nZFpot08URwN",
+        "plays": 1
+      }
+    ]
+  },
+  "larry-fleet": {
+    "id": "6MWr1SmTaCU5BJzOZxwJEw",
+    "name": "Larry Fleet",
+    "spotify_url": "https://open.spotify.com/artist/6MWr1SmTaCU5BJzOZxwJEw",
+    "total_plays": 1,
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "genres": [
+      "country christian",
+      "country"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb0613b67ffa426023e6180960",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051740613b67ffa426023e6180960",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1780613b67ffa426023e6180960",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Where I Find God (Live)",
+        "album": "Larry Fleet - The Live Sessions, Vol. 1",
+        "spotify_url": "https://open.spotify.com/track/4e5busrpvxSqRKpSOiBg7q",
+        "plays": 1
+      }
+    ]
+  },
+  "kolton-moore-the-clever-few": {
+    "id": "14V8ZRhL66NIzXAmYtQ8Vj",
+    "name": "Kolton Moore & the Clever Few",
+    "spotify_url": "https://open.spotify.com/artist/14V8ZRhL66NIzXAmYtQ8Vj",
+    "total_plays": 1,
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "genres": [
+      "red dirt",
+      "texas country"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb7e015938ef2276bf29ebbaf0",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051747e015938ef2276bf29ebbaf0",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1787e015938ef2276bf29ebbaf0",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Peace in the Pines",
+        "album": "Everything Has Changed",
+        "spotify_url": "https://open.spotify.com/track/3Aw7AkVsRDZfcJ4LfGCDj0",
+        "plays": 1
+      }
+    ]
+  },
+  "max-mcnown": {
+    "id": "340PS4ZcZ4UCBgyrXzEjcp",
+    "name": "Max McNown",
+    "spotify_url": "https://open.spotify.com/artist/340PS4ZcZ4UCBgyrXzEjcp",
+    "total_plays": 1,
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "genres": [
+      "country"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb826c15f087842bd6a08f0bab",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174826c15f087842bd6a08f0bab",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178826c15f087842bd6a08f0bab",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "A Lot More Free",
+        "album": "Wandering (Love Me Back)",
+        "spotify_url": "https://open.spotify.com/track/3i86MS9vF1VCf0h2IEpKWY",
+        "plays": 1
+      }
+    ]
+  },
+  "uncle-lucius": {
+    "id": "49zZ2lRNpfwWfUnASUxCYW",
+    "name": "Uncle Lucius",
+    "spotify_url": "https://open.spotify.com/artist/49zZ2lRNpfwWfUnASUxCYW",
+    "total_plays": 2,
+    "first_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
+    "genres": [
+      "red dirt",
+      "texas country",
+      "outlaw country",
+      "country"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb9dac0f52f5d69f4c0ff4f4f2",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051749dac0f52f5d69f4c0ff4f4f2",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1789dac0f52f5d69f4c0ff4f4f2",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Keep The Wolves Away",
+        "album": "And You Are Me",
+        "spotify_url": "https://open.spotify.com/track/1YzIpqwnj5M8qylwn1Tr9Z",
+        "plays": 2
+      },
+      {
+        "name": "Hold On Your Heart",
+        "album": "Pick Your Head Up",
+        "spotify_url": "https://open.spotify.com/track/7uZCOe3vER1uYRDYJZSZaU",
+        "plays": 2
+      },
+      {
+        "name": "Coming Down",
+        "album": "Pick Your Head Up",
+        "spotify_url": "https://open.spotify.com/track/5gYWamKmU6GmGNIGAFwd0D",
+        "plays": 1
+      }
+    ]
+  },
+  "albert-ayler": {
+    "id": "2wn2nqzITvJ1vcMRO8Wzv6",
+    "name": "Albert Ayler",
+    "spotify_url": "https://open.spotify.com/artist/2wn2nqzITvJ1vcMRO8Wzv6",
+    "total_plays": 36,
+    "first_seen": "2026-11-25",
+    "last_seen": "2026-11-25",
+    "genres": [
+      "free jazz",
+      "experimental jazz",
+      "avant-garde",
+      "jazz",
+      "hard bop"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/66696cb3f0de48a4dcc02a3bafdd0640d8095dfd",
+        "height": 1000,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/174bd182ac54895b4c04d8a0d70be650ba515c2a",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/614920eb5b7fd1791bdddabf53910ac76e62637b",
+        "height": 200,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/db0e2b56a75d389d1911681717187a960c58370d",
+        "height": 64,
+        "width": 64
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Angels - Live At The Village Vanguard/1966",
+        "album": "Live In Greenwich Village: The Complete Impulse Recordings",
+        "spotify_url": "https://open.spotify.com/track/6VF0DLKHPZ359qufjW7ZqM",
+        "plays": 1
+      },
+      {
+        "name": "Prophet",
+        "album": "Spirits Rejoice",
+        "spotify_url": "https://open.spotify.com/track/5kcK534CB5RpKrHhopTPHR",
+        "plays": 1
+      },
+      {
+        "name": "C.T.",
+        "album": "My Name Is Albert Ayler",
+        "spotify_url": "https://open.spotify.com/track/7iDI5q2LrXn1VpUw0TXySR",
+        "plays": 1
+      },
+      {
+        "name": "Music Is The Healing Force Of The Universe",
+        "album": "Music Is The Healing Force Of The Universe",
+        "spotify_url": "https://open.spotify.com/track/7CswNoJUJcH5ehTMKfzfu9",
+        "plays": 1
+      },
+      {
+        "name": "Water Music",
+        "album": "The Last Album",
+        "spotify_url": "https://open.spotify.com/track/2zNz61N2ZF47RDFgpn4YP1",
+        "plays": 1
+      },
+      {
+        "name": "Truth Is Marching In - Live At The Village Vanguard/1966",
+        "album": "In Greenwich Village",
+        "spotify_url": "https://open.spotify.com/track/6WEEYMa3Nc2wqC2v7BWIkI",
+        "plays": 1
+      },
+      {
+        "name": "Ol' Man River",
+        "album": "Goin' Home",
+        "spotify_url": "https://open.spotify.com/track/4mpXRvMra1EHvnwpH5XDwx",
+        "plays": 1
+      },
+      {
+        "name": "Albert Ayler Interview: Music and the Creator",
+        "album": "The Albert Ayler Story",
+        "spotify_url": "https://open.spotify.com/track/6KslVUKBEjxS3uAkqecauv",
+        "plays": 1
+      },
+      {
+        "name": "Sun Watcher",
+        "album": "New Grass",
+        "spotify_url": "https://open.spotify.com/track/3IxH7ev4l6GyvDNC0Vfed0",
+        "plays": 1
+      },
+      {
+        "name": "For John Coltrane - Live At The Village Theatre/1967",
+        "album": "In Greenwich Village",
+        "spotify_url": "https://open.spotify.com/track/5sC6ivxIyMdK7TAap9v1IL",
+        "plays": 1
+      },
+      {
+        "name": "When The Saints Go Marching In",
+        "album": "Goin' Home",
+        "spotify_url": "https://open.spotify.com/track/3ytNnbNXHXIT2uVTlQTgF2",
+        "plays": 1
+      },
+      {
+        "name": "Down By The Riverside",
+        "album": "Goin' Home",
+        "spotify_url": "https://open.spotify.com/track/5e41MnR29QTW1nTZIWATao",
+        "plays": 1
+      },
+      {
+        "name": "Everybody's Movin'",
+        "album": "New Grass",
+        "spotify_url": "https://open.spotify.com/track/4vSqPFtlTf2TH2Y6GTTi5T",
+        "plays": 1
+      },
+      {
+        "name": "Bells",
+        "album": "Love Cry (Expanded Edition)",
+        "spotify_url": "https://open.spotify.com/track/1US952BXc6sPRXuFnxapA3",
+        "plays": 1
+      },
+      {
+        "name": "Toiling",
+        "album": "The Last Album",
+        "spotify_url": "https://open.spotify.com/track/4XyE8yG16t52biyUbQSRYX",
+        "plays": 1
+      },
+      {
+        "name": "Deep River",
+        "album": "Goin' Home",
+        "spotify_url": "https://open.spotify.com/track/1OjdGd1z8DTX8bEVFO4j2B",
+        "plays": 1
+      },
+      {
+        "name": "Vibrations",
+        "album": "Spiritual Unity 50th Anniversary Expanded Edition",
+        "spotify_url": "https://open.spotify.com/track/1sbeSO2AFwg7ZE9YPe1XZH",
+        "plays": 1
+      },
+      {
+        "name": "Omega",
+        "album": "Love Cry (Expanded Edition)",
+        "spotify_url": "https://open.spotify.com/track/5ZDk1z6MpgbJu2IoWW0YNr",
+        "plays": 1
+      },
+      {
+        "name": "Holy Family",
+        "album": "Spirits Rejoice",
+        "spotify_url": "https://open.spotify.com/track/07aNCHrzraq8ybkfOFlADE",
+        "plays": 1
+      },
+      {
+        "name": "New Generation",
+        "album": "New Grass",
+        "spotify_url": "https://open.spotify.com/track/0u3D74HuayI21tepFmjQJe",
+        "plays": 1
+      },
+      {
+        "name": "Nobody Knows The Trouble I've Seen",
+        "album": "Goin' Home",
+        "spotify_url": "https://open.spotify.com/track/5YrtETxRLlBbJpzqVEdDJx",
+        "plays": 1
+      },
+      {
+        "name": "Love Flower",
+        "album": "Love Cry (Expanded Edition)",
+        "spotify_url": "https://open.spotify.com/track/24SuhsWNoM2LagowQ2WogC",
+        "plays": 1
+      },
+      {
+        "name": "Ghosts: Second Variation",
+        "album": "Spiritual Unity 50th Anniversary Expanded Edition",
+        "spotify_url": "https://open.spotify.com/track/4xOmsQ4xqQebz82VWpVJqx",
+        "plays": 1
+      },
+      {
+        "name": "Our Prayer - Live At The Village Vanguard/1966",
+        "album": "In Greenwich Village",
+        "spotify_url": "https://open.spotify.com/track/1O0cPv3ciD6faHZFaQQVEp",
+        "plays": 1
+      },
+      {
+        "name": "Dancing Flowers",
+        "album": "Love Cry (Expanded Edition)",
+        "spotify_url": "https://open.spotify.com/track/0SvIDiWiX02bFNgJXkceLz",
+        "plays": 1
+      },
+      {
+        "name": "Goin' Home",
+        "album": "Goin' Home",
+        "spotify_url": "https://open.spotify.com/track/6AGrHC2dUWnZBX2BOYZsPB",
+        "plays": 1
+      },
+      {
+        "name": "Don's Dawn",
+        "album": "New York Eye & Ear Control",
+        "spotify_url": "https://open.spotify.com/track/7LpjmDw13OSsxiagJRisp7",
+        "plays": 1
+      },
+      {
+        "name": "Heart Love",
+        "album": "New Grass",
+        "spotify_url": "https://open.spotify.com/track/60axeMyzshCc7VUTqdOISI",
+        "plays": 1
+      },
+      {
+        "name": "Spirits",
+        "album": "Spiritual Unity 50th Anniversary Expanded Edition",
+        "spotify_url": "https://open.spotify.com/track/1iuTQp6LR81qqHcQLbhIWe",
+        "plays": 1
+      },
+      {
+        "name": "Change Has Come - Live At The Village Theatre/1967",
+        "album": "In Greenwich Village",
+        "spotify_url": "https://open.spotify.com/track/5dRrq4RqEupvR1aRZtNgFh",
+        "plays": 1
+      },
+      {
+        "name": "Love Cry",
+        "album": "Love Cry (Expanded Edition)",
+        "spotify_url": "https://open.spotify.com/track/0ITd3WG4iRjstkTyVTypHq",
+        "plays": 1
+      },
+      {
+        "name": "New Ghosts",
+        "album": "New Grass",
+        "spotify_url": "https://open.spotify.com/track/5JfzsMDKQcJKde7SSwgiMv",
+        "plays": 1
+      },
+      {
+        "name": "Ghosts",
+        "album": "Love Cry (Expanded Edition)",
+        "spotify_url": "https://open.spotify.com/track/4IfjnNG3AA8ZIlYBSWiHyt",
+        "plays": 1
+      },
+      {
+        "name": "The Wizard",
+        "album": "Spiritual Unity 50th Anniversary Expanded Edition",
+        "spotify_url": "https://open.spotify.com/track/4z6XwySH5fqkFUnE0D62HI",
+        "plays": 1
+      },
+      {
+        "name": "Ghosts: First Variation",
+        "album": "Spiritual Unity 50th Anniversary Expanded Edition",
+        "spotify_url": "https://open.spotify.com/track/5s2AG3CgBFCDzTkAZyTKj2",
+        "plays": 1
+      },
+      {
+        "name": "Summertime",
+        "album": "My Name Is Albert Ayler",
+        "spotify_url": "https://open.spotify.com/track/2bPeAxNC1S1C359ds8Tw3X",
+        "plays": 1
+      }
+    ]
+  },
+  "fred-armisen": {
+    "id": "0kiisaxpTLv4c9MdeKgNL6",
+    "name": "Fred Armisen",
+    "spotify_url": "https://open.spotify.com/artist/0kiisaxpTLv4c9MdeKgNL6",
+    "total_plays": 3,
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-24",
+    "genres": [],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb9f4e50573346003f770d0bc4",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051749f4e50573346003f770d0bc4",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1789f4e50573346003f770d0bc4",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Camping and Leisure",
+        "album": "100 Sound Effects",
+        "spotify_url": "https://open.spotify.com/track/38Blbs0BwlJWUBoo6fogCB",
+        "plays": 2
+      },
+      {
+        "name": "Music Venues",
+        "album": "100 Sound Effects",
+        "spotify_url": "https://open.spotify.com/track/1M4UBt9RHOLRKPGHZSh3Zy",
         "plays": 1
       }
     ]
@@ -77280,67 +78006,6 @@
         "name": "Turismo [Feat. Julia Shuren]",
         "album": "Solar Music",
         "spotify_url": "https://open.spotify.com/track/5r6WBqx2kpN7fntqnz8RlU",
-        "plays": 1
-      }
-    ]
-  },
-  "albert-ayler": {
-    "id": "2wn2nqzITvJ1vcMRO8Wzv6",
-    "name": "Albert Ayler",
-    "spotify_url": "https://open.spotify.com/artist/2wn2nqzITvJ1vcMRO8Wzv6",
-    "total_plays": 5,
-    "first_seen": "",
-    "last_seen": "",
-    "genres": [
-      "avant-garde jazz",
-      "free jazz",
-      "jazz saxophone"
-    ],
-    "images": [
-      {
-        "height": 1000,
-        "url": "https://i.scdn.co/image/66696cb3f0de48a4dcc02a3bafdd0640d8095dfd",
-        "width": 1000
-      },
-      {
-        "height": 640,
-        "url": "https://i.scdn.co/image/174bd182ac54895b4c04d8a0d70be650ba515c2a",
-        "width": 640
-      },
-      {
-        "height": 200,
-        "url": "https://i.scdn.co/image/614920eb5b7fd1791bdddabf53910ac76e62637b",
-        "width": 200
-      },
-      {
-        "height": 64,
-        "url": "https://i.scdn.co/image/db0e2b56a75d389d1911681717187a960c58370d",
-        "width": 64
-      }
-    ],
-    "top_tracks": [
-      {
-        "name": "Dancing Flowers",
-        "album": "Love Cry (Expanded Edition)",
-        "spotify_url": "https://open.spotify.com/track/0SvIDiWiX02bFNgJXkceLz",
-        "plays": 2
-      },
-      {
-        "name": "Ghosts: Second Variation",
-        "album": "Spiritual Unity 50th Anniversary Expanded Edition",
-        "spotify_url": "https://open.spotify.com/track/4xOmsQ4xqQebz82VWpVJqx",
-        "plays": 1
-      },
-      {
-        "name": "Ghosts: First Variation",
-        "album": "Spiritual Unity 50th Anniversary Expanded Edition",
-        "spotify_url": "https://open.spotify.com/track/5s2AG3CgBFCDzTkAZyTKj2",
-        "plays": 1
-      },
-      {
-        "name": "Don's Dawn",
-        "album": "New York Eye & Ear Control",
-        "spotify_url": "https://open.spotify.com/track/7LpjmDw13OSsxiagJRisp7",
         "plays": 1
       }
     ]
