@@ -19,6 +19,16 @@ showTOC = true
 
 <!--more-->
 
+## What the Spotify data is used for
+
+The [listening pages](/listening/) are built by [Obsidian Music Garden](https://github.com/benstraw/obsidian-music-garden), an open source tool I wrote. It reads my own Spotify account through the Spotify API:
+
+- **Recently played tracks**, collected five times a day, become the artist and weekly pages.
+- **Weekly playlists:** after each week ends, it creates a public playlist on my Spotify account with every song I played that week, most played first. They're listed on [Weekly Playlists](/listening/playlists/).
+- **My Shazam playlist:** it reads the playlist that Shazam saves to my Spotify account, only to count how many new songs I added each week. Those songs aren't copied into the weekly playlists.
+
+It only reads and writes my account; it collects nothing about visitors to this site. The playlist pages link to Spotify and don't embed its player.
+
 ## Affiliate Disclosure
 
 We participate in affiliate marketing programs, which means we may earn commissions from qualifying purchases made through links on this site, including on Spotify data pages. These commissions help support the site and allow us to continue providing quality content. 

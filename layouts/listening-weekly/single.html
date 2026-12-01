@@ -13,6 +13,13 @@
   {{- if not $found -}}{{- $prev = . -}}{{- end -}}
 {{- end -}}
 
+{{- /* This week's Spotify playlist, if obsidian-music-garden made one
+       (data/spotify/playlists.json, optional). */ -}}
+{{- $playlistURL := "" -}}
+{{- with hugo.Data.spotify -}}{{- with .playlists -}}{{- with .weeks -}}
+  {{- with index . $weekKey -}}{{- $playlistURL = .url | default "" -}}{{- end -}}
+{{- end -}}{{- end -}}{{- end -}}
+
 {{- $heroImg := partial "spotify-image.html" (dict "images" $weekData.topArtistImages "width" 640) -}}
 
 {{- $topArtistSlug := "" -}}
@@ -98,6 +105,15 @@
         </div>
         {{- end -}}
       </div>
+
+      {{- with $playlistURL }}
+      <a href="{{ . }}"
+         class="wk-notch-sm mt-6 inline-flex items-center gap-2 px-5 py-3
+                bg-emerald-500 hover:bg-emerald-400 text-neutral-950 font-bold transition-colors">
+        <i class="fab fa-spotify text-lg" aria-hidden="true"></i> Listen on Spotify
+      </a>
+      <a href="{{ relURL "/listening/playlists/" }}" class="ml-3 text-sm text-neutral-300 underline hover:text-emerald-400">All weekly playlists</a>
+      {{- end }}
     </div>
   </div>
 
