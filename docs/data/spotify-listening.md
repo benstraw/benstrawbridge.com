@@ -8,6 +8,7 @@ Spotify play history. Nobody writes these pages by hand.
 ```
 Spotify API ──(5×/day)──▶ benstraw/obsidian-music-garden  data/plays/, data/genres.json
                            └─(weekly)─▶ public Spotify playlist per finished week ──▶ data/playlists.json
+                           └─(weekly)─▶ reads Ben's Shazam playlist ──▶ data/shazam.json
                                    │
               .github/workflows/sync-spotify-data.yml  (Mondays 06:00 UTC, or manual)
                                    │  scripts/sync-spotify-data.sh <garden path>
@@ -15,6 +16,7 @@ Spotify API ──(5×/day)──▶ benstraw/obsidian-music-garden  data/plays/
 data/spotify/plays/<year>/<YYYY-Www>.json   rsync --delete of raw weekly shards
 data/spotify/genres.json                    copied genre cache, keyed by artist id
 data/spotify/playlists.json                 copied weekly playlist index, if the garden has one
+data/spotify/shazam.json                    copied Shazam playlist tracks, if the garden has them
         └── scripts/aggregate_spotify.py ──▶ data/spotify/artists.json
                                              data/spotify/weekly/<year>/<YYYY-Www>.json
                                              data/spotify/genre_history.json (append-only)
@@ -63,6 +65,7 @@ git add data/spotify && git commit -m "spotify: sync play data $(date -u +%F)"
 | `plays/<year>/*.json` | Raw weekly play shards | sync (rsync) |
 | `genres.json` | Genre cache by Spotify artist id | sync (copy) |
 | `playlists.json` | Optional. `shazam` (`id`, `url` of Ben's Shazam playlist) and `weeks`, keyed `YYYY-Www`: `id`, `url`, `name`, `tracks`, `shazam_added`, `created_at`. A week can carry only `shazam_added`, with no playlist | sync (copy), written by the garden |
+| `shazam.json` | Optional. `playlist` (`id`, `url`) and `tracks`, newest added first: `added_at`, `id`, `name`, `url`, `artists` (`id`, `name`), `album`, `images` | sync (copy), written by the garden |
 | `artists.json` | One record per artist slug: `id`, `name`, `spotify_url`, `total_plays`, `first_seen`, `last_seen`, `genres`, `images`, `top_tracks` | `aggregate_spotify.py` |
 | `weekly/<year>/*.json` | Per-week summary: totals, unique artists, top artist and images | `aggregate_spotify.py` |
 | `genre_history.json` | Append-only. Spotify artist id → `{name, genres}`, every genre that artist has ever carried on this site. Never edit entries out | `aggregate_spotify.py` |
@@ -99,7 +102,10 @@ As of 2026-10-04: 940 artists, 7,354 total plays, weekly shards 2026-W07 →
 - `content/listening/playlists/index.md` → `/listening/playlists/`,
   `type = "listening-playlists"`: a Linktree-style column of weekly Spotify
   playlists, latest first ([below](#weekly-playlists)).
-- Layouts: `layouts/listening/`, `listening-playlists/`, `listening-artist/`, `listening-weekly/`,
+- `content/listening/shazam/index.md` → `/listening/shazam/`,
+  `type = "listening-shazam"`: every Shazamed track, newest first, grouped by
+  the day it was added ([below](#shazam)).
+- Layouts: `layouts/listening/`, `listening-playlists/`, `listening-shazam/`, `listening-artist/`, `listening-weekly/`,
   `musical-genres/`; cards `card-artist.html`, `card-weekly.html`.
 - Tagline: everything under `/listening/` and `/musical-genres/` shows
   `logo_tagline = "MUSIC BRAIN"` under the wordmark, in the header and on OG
@@ -129,8 +135,9 @@ skipped.
   `hugo.Data.spotify.weekly` with `playlists.weeks` by week key. Weeks with no
   playlist `url` are left out. The newest gets the large notched card with a
   "Listen on Spotify" button; the rest are cream/green rows linking to Spotify
-  and to their `/listening/weekly/` page. The "+N new on my Shazam playlist"
-  line appears only when `shazam_added > 0`.
+  and to their `/listening/weekly/` page. The "+N new on my Shazam list"
+  line appears only when `shazam_added > 0` and links to
+  [`/listening/shazam/`](#shazam).
 - Each weekly page's hero shows a "Listen on Spotify" button when that week
   has a playlist url.
 - No `playlists.json`, or none with a url: the page shows an empty state and
@@ -138,6 +145,33 @@ skipped.
   so the CSP is unchanged: anchors to `open.spotify.com` need no directive.
 - The page's OG card is generated once real data lands:
   `npm run og:generate -- --only /listening/playlists/`.
+
+## Shazam
+
+**The Shazam track list is published.** The garden reads the playlist Shazam
+saves to Ben's Spotify account and writes `data/shazam.json`; the Monday sync
+copies it to `data/spotify/shazam.json` when it exists.
+
+- `/listening/` ends with "Recently Shazamed", under Top Musical Genres: the
+  10 newest tracks with album art, artists, the date added and a link to
+  `/listening/shazam/`. The section is hidden when the file is missing or has
+  no tracks.
+- `/listening/shazam/` (`layouts/listening-shazam/single.html`) lists every
+  track, grouped by the **UTC** day it was added, the same clock as the ISO
+  weeks and the playlists page's weekly `shazam_added` count. A song tagged on
+  a Sunday evening in Los Angeles therefore lands on Monday. Group headings use
+  `<time datetime>`. Each row links to the track on Spotify; the header links
+  to the Shazam playlist and to `/listening/playlists/`. With no data it shows
+  an empty state.
+- Rows come from `layouts/partials/shazam-track-row.html`. An artist links to
+  `/listening/artists/<slug>/` only when its Spotify id is in `artists.json`
+  (`spotify-artist-id-slugs.html`, called with `partialCached`); otherwise the
+  name is plain text, because a Shazamed artist may never have been played.
+- The playlists page's "+N new on my Shazam list" lines link here, not to
+  Spotify.
+- Album art loads from `i.scdn.co`, already in the CSP `img-src`.
+- The page's OG card is generated once real data lands:
+  `npm run og:generate -- --only /listening/shazam/`.
 
 ## Genre pages never drop out
 

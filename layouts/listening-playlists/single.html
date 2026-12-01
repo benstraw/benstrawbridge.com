@@ -7,8 +7,6 @@
 {{- $pl := dict -}}
 {{- with hugo.Data.spotify -}}{{- with .playlists -}}{{- $pl = . -}}{{- end -}}{{- end -}}
 {{- $plWeeks := $pl.weeks | default dict -}}
-{{- $shazamURL := "" -}}
-{{- with $pl.shazam -}}{{- $shazamURL = .url | default "" -}}{{- end -}}
 
 {{- $rows := slice -}}
 {{- range $year, $weeks := hugo.Data.spotify.weekly -}}
@@ -78,9 +76,9 @@
           <i class="fab fa-spotify text-xl" aria-hidden="true"></i> Listen on Spotify
         </a>
 
-        {{- if and $shazamURL (gt ($p.shazam_added | default 0) 0) }}
+        {{- if gt ($p.shazam_added | default 0) 0 }}
         <p class="mt-4 text-sm">
-          <a href="{{ $shazamURL }}" class="text-emerald-400 hover:text-emerald-300 hover:underline">+{{ $p.shazam_added }} new on my Shazam playlist →</a>
+          <a href="{{ relURL "/listening/shazam/" }}" class="text-emerald-400 hover:text-emerald-300 hover:underline">+{{ $p.shazam_added }} new on my Shazam list →</a>
         </p>
         {{- end }}
       </div>
@@ -107,9 +105,9 @@
               · {{ (time.AsTime $w.date_start).Format "Jan 2" }} – {{ (time.AsTime $w.date_end).Format "Jan 2" }}
               · <a href="{{ .weekURL }}" class="relative underline hover:text-emerald-700 dark:hover:text-emerald-400">{{ $w.week }}</a>
             </p>
-            {{- if and $shazamURL (gt ($p.shazam_added | default 0) 0) }}
+            {{- if gt ($p.shazam_added | default 0) 0 }}
             <p class="mt-1 text-[13px]">
-              <a href="{{ $shazamURL }}" class="relative text-emerald-800 dark:text-emerald-400 hover:underline">+{{ $p.shazam_added }} new on my Shazam playlist →</a>
+              <a href="{{ relURL "/listening/shazam/" }}" class="relative text-emerald-800 dark:text-emerald-400 hover:underline">+{{ $p.shazam_added }} new on my Shazam list →</a>
             </p>
             {{- end }}
           </div>

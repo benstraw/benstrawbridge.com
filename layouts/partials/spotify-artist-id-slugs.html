@@ -1,0 +1,8 @@
+{{- /* Spotify artist id → artist page slug, from data/spotify/artists.json.
+       Call with partialCached: it walks every artist once per build. */ -}}
+{{- $s := newScratch -}}
+{{- $s.Set "m" dict -}}
+{{- range $slug, $artist := hugo.Data.spotify.artists -}}
+  {{- with $artist.id -}}{{- $s.SetInMap "m" . $slug -}}{{- end -}}
+{{- end -}}
+{{- return $s.Get "m" -}}

@@ -25,7 +25,7 @@ The [listening pages](/listening/) are built by [Obsidian Music Garden](https://
 
 - **Recently played tracks**, collected five times a day, become the artist and weekly pages.
 - **Weekly playlists:** after each week ends, it creates a public playlist on my Spotify account with every song I played that week, most played first. They're listed on [Weekly Playlists](/listening/playlists/).
-- **My Shazam playlist:** it reads the playlist that Shazam saves to my Spotify account, only to count how many new songs I added each week. Those songs aren't copied into the weekly playlists.
+- **My Shazam playlist:** it reads the playlist that Shazam saves to my Spotify account. The tracks, with the date I added each one, are published on [Shazamed Songs](/listening/shazam/), and each week's count of new ones shows on the weekly playlists. Those songs aren't copied into the weekly playlists.
 
 It only reads and writes my account; it collects nothing about visitors to this site. The playlist pages link to Spotify and don't embed its player.
 
