@@ -20,7 +20,7 @@
     {{ if eq ($start.Format "Jan") ($end.Format "Jan") }}
       {{ $range = printf "%s–%s" ($start.Format "Jan 2") ($end.Format "2, 2006") }}
     {{ end }}
-    {{ $base := printf "My Spotify listening, %s: %d plays from %d artists" $range ($week.total_plays | int) ($week.unique_artists | int) }}
+    {{ $base := printf "Benstraw's Music Brain, %s: %d plays from %d artists" $range ($week.total_plays | int) ($week.unique_artists | int) }}
     {{ with $week.topArtistName }}{{ $base = printf "%s, led by %s" $base . }}{{ end }}
     {{/* No second period after a name that ends in one ("Stephen Wilson Jr."). */}}
     {{ $base = printf "%s%s" $base (cond (hasSuffix $base ".") "" ".") }}

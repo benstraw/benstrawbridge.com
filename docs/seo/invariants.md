@@ -23,8 +23,8 @@ not templates — several are decided by fallback chains.
 - **Generated pages set their own descriptions.** The artist adaptor
   (`content/listening/artists/_content.gotmpl`) sets one explicitly because the
   page body read "1 plays" on artists heard once. The weekly adaptor does too
-  (since 2026-12-02): dates, plays, artists, the top artist and up to three
-  genres, within 160 characters. Its body alone was a 40-character "190 plays
+  (since 2026-12-02): "Benstraw's Music Brain, <dates>:" then plays,
+  artists, the top artist and up to three genres, within 160 characters. Its body alone was a 40-character "190 plays
   · Top artist: X".
 - **`params.titleShort` ("Ben Strawbridge") is the `<title>` suffix.** Precedence:
   per-page `sectionTitle` → `titleShort` → `site.Title` (34 chars, truncated
