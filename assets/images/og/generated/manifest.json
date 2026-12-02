@@ -79,6 +79,12 @@
       "layout": "full",
       "section": "posts"
     },
+    "/posts/a-night-of-site-work/": {
+      "output": "posts/a-night-of-site-work.jpg",
+      "fingerprint": "cfc2be036784f5478dd11ee95ae5c55adb68b50ba1d798db1b029b3c7c68bc5d",
+      "layout": "abstract",
+      "section": "posts"
+    },
     "/posts/a-theme-meets-a-stranger/": {
       "output": "posts/a-theme-meets-a-stranger.jpg",
       "fingerprint": "2f6039a32fd4daa1148cf6a10bf8aa4ed48fcc8da5aebd709042354c473ae47b",
