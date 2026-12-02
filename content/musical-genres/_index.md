@@ -12,7 +12,13 @@ tags = ["musical-genres"]
 # The tagline under the wordmark, in the header and on OG cards. Set here
 # for this page and in the cascade for everything under it.
 logo_tagline = "MUSIC BRAIN"
+# The theme's breadcrumbs (visible and BreadcrumbList) would read "Home »
+# Musical Genres": Hugo puts a taxonomy under home whatever its URL. The genre
+# layout and head/schema-extra.html draw Home » Listening » Genres instead
+# (partials/utils/genre-crumbs.html).
+showBreadCrumbs = false
 [cascade]
+  showBreadCrumbs = false
   logo_tagline = "MUSIC BRAIN"
   sectionTitle = "Benstraw's Music Brain"
   homeFeatureIcon = "fa-solid fa-headphones"

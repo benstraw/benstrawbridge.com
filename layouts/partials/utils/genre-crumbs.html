@@ -1,0 +1,19 @@
+{{- /* The breadcrumb trail for genre pages (the musical-genres taxonomy and its
+       terms), between Home and the page itself. Hugo puts a taxonomy directly
+       under home whatever its URL, so the moved pages (/listening/genres/,
+       since 2026-12-02) would read "Home » Musical Genres". This returns
+       Listening, then Genres on term pages, as a slice of pages-with-names:
+       (dict "name" "page"). Used by layouts/musical-genres/list.html (visible
+       trail) and head/schema-extra.html (BreadcrumbList). The theme's own trail
+       is off for these pages: showBreadCrumbs = false in
+       content/musical-genres/_index.md. */ -}}
+{{- $crumbs := slice -}}
+{{- with site.GetPage "/listening" -}}
+  {{- $crumbs = $crumbs | append (dict "name" .LinkTitle "page" .) -}}
+{{- end -}}
+{{- if eq .Kind "term" -}}
+  {{- with site.GetPage "/musical-genres" -}}
+    {{- $crumbs = $crumbs | append (dict "name" "Genres" "page" .) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $crumbs -}}

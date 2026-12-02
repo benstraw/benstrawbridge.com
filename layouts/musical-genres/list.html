@@ -1,4 +1,19 @@
 {{- define "main" -}}
+  {{- /* Home » Listening (» Genres): see partials/utils/genre-crumbs.html.
+         Same markup and spot as the theme's trail (baseof.html). */ -}}
+  <div class="mx-auto max-w-screen-lg px-3 md:px-8 lg:px-12">
+    <nav aria-label="breadcrumb" class="flex items-center justify-between pt-3">
+      <ol class="flex space-x-2 ml-2">
+        <li><a href="{{ site.Home.RelPermalink }}" class="text-md">Home</a></li>
+        {{- range partial "utils/genre-crumbs.html" . }}
+        <li>
+          <i class="text-base fa-solid fa-angles-right" aria-hidden="true"></i>
+          <a href="{{ .page.RelPermalink }}" class="text-md">{{ .name }}</a>
+        </li>
+        {{- end }}
+      </ol>
+    </nav>
+  </div>
 <div class="p-2 max-w-screen-lg mx-auto">
   {{- partial "content-header.html" . -}}
 

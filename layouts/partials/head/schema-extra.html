@@ -122,3 +122,17 @@
   {{- $items = $items | append (dict "@type" "ListItem" "position" (add $pos 1) "name" .Title) -}}
   <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items | jsonify | safeJS }}</script>
 {{- end }}
+
+{{- /* BreadcrumbList for the genre pages, whose theme trail is off (see
+       partials/utils/genre-crumbs.html): Home, Listening, Genres on term pages,
+       then the page with no `item`. */ -}}
+{{- if and (in (slice "taxonomy" "term") .Kind) (eq .Data.Plural "musical-genres") }}
+  {{- $items := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" site.BaseURL) -}}
+  {{- $pos := 1 -}}
+  {{- range partial "utils/genre-crumbs.html" . -}}
+    {{- $pos = add $pos 1 -}}
+    {{- $items = $items | append (dict "@type" "ListItem" "position" $pos "name" .name "item" .page.Permalink) -}}
+  {{- end -}}
+  {{- $items = $items | append (dict "@type" "ListItem" "position" (add $pos 1) "name" .Title) -}}
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items | jsonify | safeJS }}</script>
+{{- end }}
