@@ -58,9 +58,11 @@
 <div class="weekly-cell{{ if $featured }} weekly-feature{{ end }}">
 {{- /* Compact cards are a shade lighter, with less shade over the photo,
        so a grid of them doesn't read as a wall of black. Featured cards keep
-       the hero's neutral-900. */ -}}
+       the hero's neutral-900. The featured shade only blends the photo's
+       left edge into the panel and is clear from 40% on (2026-12-02): the
+       full-width fade it had made dark artist photos murky. */ -}}
 {{- $panel := cond $featured "bg-neutral-900" "bg-neutral-800" -}}
-{{- $shade := cond $featured "from-neutral-900 via-neutral-900/60 to-neutral-900/10" "from-neutral-800 via-neutral-800/25 to-transparent" }}
+{{- $shade := cond $featured "from-neutral-900 from-0% via-neutral-900/45 via-20% to-transparent to-40%" "from-neutral-800 via-neutral-800/25 to-transparent" }}
 <article class="weekly-card wk-notch-md group relative flex flex-col h-full overflow-hidden {{ $panel }} text-neutral-300">
 
   {{- with $img.url }}
