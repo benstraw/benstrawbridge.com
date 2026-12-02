@@ -173,6 +173,10 @@ copies it to `data/spotify/shazam.json` when it exists.
   6 newest tracks with album art, artists, the date added and a link to
   `/listening/shazam/`. The section is hidden when the file is missing or has
   no tracks.
+- Each weekly page ends with "Shazamed this week" (since 2026-12-02): the
+  tracks whose `added_at` UTC date falls between the week's `date_start` and
+  `date_end`, in the same rows. Six show, and the rest are in a native
+  `<details>`. The section is hidden when nothing was added that week.
 - `/listening/shazam/` (`layouts/listening-shazam/single.html`) lists every
   track, grouped by the **UTC** day it was added, the same clock as the ISO
   weeks and the playlists page's weekly `shazam_added` count. A song tagged on

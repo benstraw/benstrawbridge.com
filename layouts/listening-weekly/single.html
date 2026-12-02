@@ -205,6 +205,43 @@
 
   </div>
 
+  {{- /* Shazamed this week: tracks from data/spotify/shazam.json (optional)
+         whose added_at date falls inside this week. Both are UTC, so a
+         plain string compare on YYYY-MM-DD matches the weekly
+         shazam_added count. Hidden when nothing was added. */ -}}
+  {{- $weekShazam := slice -}}
+  {{- with hugo.Data.spotify -}}{{- with .shazam -}}
+    {{- range .tracks -}}
+      {{- $day := substr (.added_at | default "") 0 10 -}}
+      {{- if and (ge $day $weekData.date_start) (le $day $weekData.date_end) -}}
+        {{- $weekShazam = $weekShazam | append . -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}{{- end -}}
+  {{- with $weekShazam }}
+  {{- $slugs := partialCached "spotify-artist-id-slugs.html" $ }}
+  <section class="mt-8" aria-labelledby="week-shazam">
+    <h2 id="week-shazam" class="text-2xl font-bold mb-2">Shazamed this week</h2>
+    <p class="mb-2 text-sm text-neutral-600 dark:text-neutral-300">{{ len . }} song{{ cond (eq (len .) 1) "" "s" }} I heard out in the world and tagged with Shazam.</p>
+    <ol class="px-4 bg-[#f5f1e8] dark:bg-[#1b2723] divide-y divide-[#e2dbc9] dark:divide-[#2c3a35]">
+      {{- range first 6 . }}
+      {{- partial "shazam-track-row.html" (dict "track" . "slugs" $slugs "showDate" true) }}
+      {{- end }}
+    </ol>
+    {{- with after 6 . }}
+    <details class="group/more">
+      <summary class="mt-2 cursor-pointer py-2 text-sm font-bold uppercase tracking-[0.18em] text-emerald-800 hover:underline dark:text-emerald-300">Show {{ len . }} more</summary>
+      <ol class="px-4 bg-[#f5f1e8] dark:bg-[#1b2723] divide-y divide-[#e2dbc9] dark:divide-[#2c3a35]">
+        {{- range . }}
+        {{- partial "shazam-track-row.html" (dict "track" . "slugs" $slugs "showDate" true) }}
+        {{- end }}
+      </ol>
+    </details>
+    {{- end }}
+    <p class="mt-4 text-sm"><a href="{{ relURL "/listening/shazam/" }}" class="underline">All Shazamed songs →</a></p>
+  </section>
+  {{- end }}
+
   <div class="mt-8">
     {{ partial "weeknav.html" (dict "prev" $prev "next" $next) }}
   </div>
