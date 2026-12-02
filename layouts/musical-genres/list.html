@@ -1,8 +1,7 @@
 {{- define "main" -}}
 <div class="p-2 max-w-screen-lg mx-auto">
-  {{- /* Title and intro share the theme's article header (the shell, band
-         and white panel from Ryder's single.html, styled in its main.css),
-         like regular pages. intro-panel is defined at the end of this file. */ -}}
+  {{- partial "content-header.html" . -}}
+
   {{- if eq .Kind "term" -}}
   {{- /* A genre's pages are its artists (content/listening/artists/) and the
          weeks it was among the top genres (content/listening/weekly/). The
@@ -28,26 +27,23 @@
          optional and doesn't exist yet: { "<genre-slug>": "Text." }. */ -}}
   {{- $written := "" -}}
   {{- with hugo.Data.spotify -}}{{- with .genre_descriptions -}}{{- $written = index . $termSlug | default "" -}}{{- end -}}{{- end }}
-  {{- $intro := "" -}}
-  {{- if $written -}}
-    {{- $intro = printf "<p>%s</p>" ($written | markdownify) -}}
-  {{- else -}}
+  <div class="mt-2 prose w-full max-w-none lg:prose-lg dark:prose-invert">
+    {{- .Content -}}
+    {{- if $written }}
+    <p>{{ $written | markdownify }}</p>
+    {{- else }}
     {{- $top := first 3 (sort $artists "Params.total_plays" "desc") -}}
     {{- $counts := slice -}}
     {{- with len $artists -}}{{- $counts = $counts | append (printf "%d artist%s" . (cond (eq . 1) "" "s")) -}}{{- end -}}
     {{- with len $weeks -}}{{- $counts = $counts | append (printf "%d week%s" . (cond (eq . 1) "" "s")) -}}{{- end }}
-    {{- $parts := slice -}}
-    {{- with $top -}}
-      {{- $links := slice -}}
-      {{- range . -}}{{- $links = $links | append (printf "<a href=\"%s\">%s</a>" .RelPermalink (.Title | htmlEscape)) -}}{{- end -}}
-      {{- $parts = $parts | append (printf "Most played here: %s." (delimit $links ", ")) -}}
-    {{- end -}}
-    {{- with $counts -}}
-      {{- $parts = $parts | append (printf "%s of my listening %s under %s." (delimit . " and ") (cond (eq (add (len $artists) (len $weeks)) 1) "falls" "fall") ($name | htmlEscape)) -}}
-    {{- end -}}
-    {{- with $parts }}{{ $intro = printf "<p>%s</p>" (delimit . " ") }}{{ end -}}
-  {{- end -}}
-  {{- partial "inline/intro-panel.html" (dict "page" . "body" (printf "%s%s" .Content $intro)) }}
+    <p>
+      {{- with $top }}Most played here:
+        {{- range $i, $a := . }}{{ if $i }},{{ end }} <a href="{{ $a.RelPermalink }}">{{ $a.Title }}</a>{{ end }}.
+      {{- end }}
+      {{- with $counts }} {{ delimit . " and " }} of my listening {{ cond (eq (add (len $artists) (len $weeks)) 1) "falls" "fall" }} under {{ $name }}.{{ end -}}
+    </p>
+    {{- end }}
+  </div>
 
   {{- if eq $paginator.PageNumber 1 }}
   {{- $rows := slice -}}
@@ -79,35 +75,12 @@
   {{- template "_internal/pagination.html" . -}}
 
   {{- else -}}
-  {{- partial "inline/intro-panel.html" (dict "page" . "body" .Content) }}
+  <div class="mt-2 prose w-full max-w-none lg:prose-lg dark:prose-invert">
+    {{- .Content -}}
+  </div>
   <div class="m-2">
     {{- partial "taxonomy-cloud.html" . -}}
   </div>
   {{- end -}}
 </div>
-{{- end -}}
-
-{{- /* The theme's article header with the intro in its white panel. body is
-       trusted HTML: the page's rendered content and the data-built sentence,
-       whose names are escaped above. */ -}}
-{{- define "partials/inline/intro-panel.html" -}}
-{{- $p := .page -}}
-{{- $band := $p.Param "twClasses.headerBackgroundFrameOuter" | default "" -}}
-<header class="article-header mt-2">
-  <div class="article-header-shell">
-    <div class="article-header-band {{ $band }}">
-      <div class="article-header-title-row">
-        {{- with $p.Params.homeFeatureIcon }}
-        <i class="{{ . }} article-header-icon" aria-hidden="true"></i>
-        {{- end }}
-        <h1 class="article-header-title">{{ $p.Title }}</h1>
-      </div>
-    </div>
-    {{- with .body }}
-    <div class="border-t border-slate-200/80 dark:border-slate-700/70 px-4 py-4 sm:px-5 md:px-6 prose max-w-none lg:prose-lg dark:prose-invert">
-      {{ . | safeHTML }}
-    </div>
-    {{- end }}
-  </div>
-</header>
 {{- end -}}

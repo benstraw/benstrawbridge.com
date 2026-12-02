@@ -249,13 +249,6 @@ weekly adaptor sets each week's `top_genres` names, all 10. A genre page
   title-cases term titles. If `data/spotify/genre_descriptions.json`
   (`{"<genre-slug>": "Text."}`) ever exists, its text replaces the sentence.
   No genre descriptions exist yet, here or in obsidian-music-garden.
-- **Header panel** (since 2026-12-02). The title and intro, on genre pages
-  and on `/musical-genres/`, sit in Ryder's article header: the
-  `article-header-shell` with the colored band and the white prose panel
-  that regular pages get from the theme's `single.html`. It's the
-  `inline/intro-panel.html` partial at the end of the list layout, and it
-  replaces `content-header.html` there. Names in the built sentence are
-  HTML-escaped, because the panel prints its body as HTML.
 - **Weeks with <genre>**, on page 1 only: dark notched rows, newest first,
   showing the week, the genre's plays that week and a Listen button when the
   week has a playlist. Six show; the rest are in a native `<details>`. The
