@@ -7,5 +7,9 @@ hideAsideBar = true
 # A list of tracks, not an article (Ryder marks regular pages BlogPosting).
 schemaType = "WebPage"
 logo_tagline = "MUSIC BRAIN"
+# Compact wordmark + menu header at the column width, no breadcrumbs
+# (layouts/partials/header-compact.html).
+headerType = "-compact"
+showBreadCrumbs = false
 +++
 Songs I heard out in the world and tagged with Shazam, newest first.

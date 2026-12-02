@@ -1,0 +1,36 @@
+{{- /* Compact header for the narrow, Linktree-style listening pages
+       (/listening/playlists/, /listening/shazam/). Pick it with
+       headerType = "-compact" in front matter; baseof.html loads
+       header<headerType>.html.
+
+       Just the wordmark and the menu toggle, at the same max-w-xl width and
+       px-2 gutter as the page column, with no header artwork. The toggle shows
+       at every width and the menu opens as a dropdown: the theme's horizontal
+       md+ menu doesn't fit in this column. assets/css/extended/compact-header.css
+       keeps the list vertical at md+.
+
+       The toggle markup and the mobileMenu Alpine component are the theme's
+       (themes/ryder/layouts/partials/header.html); keep them in step on a
+       Ryder bump. */ -}}
+<header class="compact-header w-full">
+  <div class="mx-auto flex max-w-xl items-start gap-2 px-2 pt-4">
+    <div class="mr-auto min-w-0">
+      {{- partial "logo.html" . -}}
+    </div>
+    <div class="relative z-50 shrink-0" x-data="mobileMenu" @click.away="openMenu = false">
+      <button
+          type="button"
+          aria-label="Toggle Menu"
+          aria-controls="nav-menu"
+          class="relative z-50 cursor-pointer p-3 text-ryder-brand-700 bg-neutral-200 rounded-full"
+          @click="openMenu = ! openMenu">
+          <div x-bind:class="openMenu ? 'hidden' : 'visible'" class="flex flex-col text-xs"><i class="size-8 text-2xl fas fa-bars"></i></div>
+          <div x-bind:class="openMenu ? 'visible' : 'hidden'" class="flex flex-col text-xs"><i class="size-8 text-2xl fas fa-xmark"></i></div>
+      </button>
+      <div id="nav-menu" x-bind:class="{ 'hidden': !openMenu, 'block': openMenu }"
+           class="hidden absolute right-0 top-full mt-1 z-50 w-max text-xl">
+        {{- partial "menu.html" (dict "menuID" "main" "page" . "navClass" "main-menu-nav") -}}
+      </div>
+    </div>
+  </div>
+</header>

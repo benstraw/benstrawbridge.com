@@ -7,5 +7,9 @@ hideAsideBar = true
 # A list of links, not an article (Ryder marks regular pages BlogPosting).
 schemaType = "WebPage"
 logo_tagline = "MUSIC BRAIN"
+# Compact wordmark + menu header at the column width, no breadcrumbs
+# (layouts/partials/header-compact.html).
+headerType = "-compact"
+showBreadCrumbs = false
 +++
 Every song I played each week, most played first.

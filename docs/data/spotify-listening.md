@@ -105,6 +105,13 @@ As of 2026-10-04: 940 artists, 7,354 total plays, weekly shards 2026-W07 →
 - `content/listening/shazam/index.md` → `/listening/shazam/`,
   `type = "listening-shazam"`: every Shazamed track, newest first, grouped by
   the day it was added ([below](#shazam)).
+- The playlists and Shazam pages are a narrow, Linktree-style column. They set
+  `headerType = "-compact"` and `showBreadCrumbs = false`: the header is just
+  the wordmark and the menu toggle at the column's `max-w-xl` width
+  (`layouts/partials/header-compact.html`). The menu is a dropdown at every
+  width; `assets/css/extended/compact-header.css` undoes the theme's md+
+  horizontal row. The toggle copies Ryder's `header.html` markup, so check it
+  on a Ryder bump.
 - Layouts: `layouts/listening/`, `listening-playlists/`, `listening-shazam/`, `listening-artist/`, `listening-weekly/`,
   `musical-genres/`; cards `card-artist.html`, `card-weekly.html`.
 - Tagline: everything under `/listening/` and `/musical-genres/` shows
