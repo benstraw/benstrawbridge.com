@@ -61,8 +61,8 @@ before "jazz" (97), growing with the library.
 
 The fork orders by page count, applies `minCount` as a floor, then caps at
 `maxTerms` on each `[[params.footer.taxonomies]]` entry. Removing `maxTerms`
-restores the unbounded list for that group. Currently 34 genres + 20 tags =
-**54 links**.
+restores the unbounded list for that group. Currently 32 genres + 20 tags =
+**52 links**.
 
 Before retuning the caps:
 
@@ -77,23 +77,27 @@ Before retuning the caps:
 
   | genres cap | threshold | tags cap | threshold |
   | --- | --- | --- | --- |
-  | 48 | 13+ artists | 40 | 4+ uses |
-  | 41 | 14+ | 33 | 5+ |
-  | 39 | 15+ | 23 | 6+ |
-  | **34** ← set | **16+** | **20** ← set | **7+** |
-  | 33 | 17+ | 15 | 8+ |
-  | 29 | 19+ | 13 | 9+ |
-  | 28 | 20+ | 11 | 10+ |
-  | 24 | 21+ | 10 | 11+ |
-  | 21 | 22+ | 8 | 12+ |
+  | 44 | 20+ pages | 40 | 4+ uses |
+  | 41 | 22+ | 33 | 5+ |
+  | 38 | 23+ | 23 | 6+ |
+  | **32** ← set | **24+** | **20** ← set | **7+** |
+  | 30 | 25+ | 15 | 8+ |
+  | 28 | 28+ | 13 | 9+ |
+  | 27 | 30+ | 11 | 10+ |
+  | 26 | 31+ | 10 | 11+ |
+  | 23 | 32+ | 8 | 12+ |
 
+  A genre's count is its artists **plus the weeks** it was a top genre in:
+  weekly pages carry `musical-genres` terms since 2026-12-01, so each genre
+  page can list its weeks and their playlists. Genre counts measured that day
+  from `public/musical-genres/index.html` (575 terms, 95 with 10+ pages).
   Gaps are counts absent from the data (nothing has exactly 18 artists).
   These counts drift as the weekly Spotify sync adds artists.
 - **Derive this table from built output**, not source. `public/tags/index.html`
   is unfiltered and carries every term with its count. An earlier version
   regex-parsed front matter across mixed TOML/YAML and was off by one to three
-  in every row. Genre counts survive that shortcut (1:1 with
-  `data/spotify/artists.json`); tags don't.
+  in every row. Genre counts no longer map 1:1 to `data/spotify/artists.json`
+  either, since weeks count too, so read them from the built cloud as well.
 - **Ordering and bounding matter more than size.** Even at caps that barely
   shrink the list, the fork buys `jazz` leading, and a fixed ceiling as the
   library grows.
@@ -102,7 +106,7 @@ Before retuning the caps:
 
 `params.taxonomyCloud.minCount` is a **per-taxonomy** table; a taxonomy absent
 from it, or set to 1, gets the theme's behaviour. Currently
-`"musical-genres" = 2` (512 terms → 268 chips). `/tags/` is deliberately not
+`"musical-genres" = 2` (575 terms → 325 chips on 2026-12-01). `/tags/` is deliberately not
 listed and shows every term.
 
 Dropping a term from the cloud does **not** orphan it: Hugo still builds every

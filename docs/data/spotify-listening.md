@@ -141,13 +141,12 @@ skipped.
 - `/listening/playlists/` (`layouts/listening-playlists/single.html`) joins
   `hugo.Data.spotify.weekly` with `playlists.weeks` by week key. Weeks with no
   playlist `url` are left out. The newest gets the large notched card with a
-  "Listen on Spotify" button. The next 3 (`$recentCount`) are cream/green rows
-  linking to Spotify and to their `/listening/weekly/` page. Everything older
-  is an **Archive** of native `<details>` blocks, one per month the week starts
-  in, newest open, with one compact line per week. No Alpine, so every playlist
-  link is in the HTML whether a month is open or not. With the garden's 42
-  weeks (W07–W48, measured 2026-12-01) that cut the page from about 4,900px to
-  2,200px tall at desktop width. The "+N new on my Shazam list"
+  "Listen on Spotify" button. The next 3 are dark notched rows linking to
+  Spotify and to their `/listening/weekly/` page, then a big "See every past
+  week" button to `/listening/weekly/`, where every card has its own Listen
+  button. (A month-by-month archive was tried and dropped on 2026-12-01: the
+  weekly list already covers every week.) A "← Listening" link at the top goes
+  back to the hub, here and on `/listening/shazam/`. The "+N new on my Shazam list"
   line appears only when `shazam_added > 0` and links to
   [`/listening/shazam/`](#shazam).
 - Each weekly page's hero shows a "Listen on Spotify" button when that week
@@ -223,7 +222,24 @@ New genres and returning ones change the genre counts below and need OG cards
 
 ## Genre taxonomy effects
 
-Every new artist can add genre terms. That moves the footer and cloud counts
+Weekly pages carry `musical-genres` terms too (since 2026-12-01): the
+weekly adaptor sets each week's `top_genres` names, all 10. A genre page
+(`layouts/musical-genres/list.html`) therefore has two kinds of pages:
+
+- **Intro sentence.** Built from the three most played artists and the page
+  counts: "Most played here: A, B, C. 116 artists and 16 weeks of my listening
+  fall under jazz." The genre name comes from a page's own term, because Hugo
+  title-cases term titles. If `data/spotify/genre_descriptions.json`
+  (`{"<genre-slug>": "Text."}`) ever exists, its text replaces the sentence.
+  No genre descriptions exist yet, here or in obsidian-music-garden.
+- **Weeks with <genre>**, on page 1 only: dark notched rows, newest first,
+  showing the week, the genre's plays that week and a Listen button when the
+  week has a playlist. Six show; the rest are in a native `<details>`.
+- **Artists**, paginated as before. Weeks are left out of the paginated set.
+- The Amazon "CD's and Vinyl" affiliate callout was removed on 2026-12-01: it
+  never earned anything.
+
+Every new artist or week can add genre terms. That moves the footer and cloud counts
 documented in [theme/ryder-forks.md](../theme/ryder-forks.md) — the caps are
 bounded on purpose so the footer can't grow without limit. Re-derive the cap
 table from `public/musical-genres/index.html` if you retune it.
@@ -236,11 +252,16 @@ accurate if the pipeline starts collecting anything new.
 
 ## Weekly cards and portraits
 
-The listening landing page and weekly archive use the same grid. Weeks stack
-on phones and sit two across from the medium breakpoint. Each card grows to
-fit its names, genre chips and totals. Archive portraits scale with the card
-width so the wider desktop layout keeps faces in view. The two featured weeks switch to a
-side-by-side image when the card itself has enough room.
+`layouts/partials/card-weekly.html` is styled after the weekly page's hero: a
+notched `bg-neutral-900` panel (`.wk-notch-*` in
+`assets/css/extended/weekly.css`, shared by every listening page), the top
+artist's photo on the right fading into the panel, a faint week number behind,
+white stat numbers, `bg-white/10` genre chips, and a notched "Listen" button
+when the week has a playlist. It is dark in both themes. The listening landing
+page, the weekly list and the home module all use it. Weeks stack on phones
+and sit two across from the medium breakpoint. Each cell is a size container:
+the two featured weeks also show their top three artists and more genres once
+the card itself is 28rem wide.
 
 The weekly detail page renders every artist link in the initial HTML. Portraits
 in the collapsed list get a source on first expansion. Both disclosures expose

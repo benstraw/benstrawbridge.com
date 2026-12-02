@@ -4,6 +4,12 @@
 {{ range $year, $weeks := hugo.Data.spotify.weekly }}
   {{ range $weekId, $week := $weeks }}
     {{ $date := time.AsTime (printf "%sT00:00:00Z" $week.date_start) }}
+    {{/* The week's genres as musical-genres terms, so each genre page lists the
+         weeks (and their playlists) it appears in, next to its artists. Set in
+         params, the same way the artist adaptor sets them. Genre counts on
+         /musical-genres/ and in the footer include these weeks. */}}
+    {{ $genres := slice }}
+    {{ range $week.top_genres }}{{ $genres = $genres | append .name }}{{ end }}
 
 {{/* schemaType: a listening log, not an article. Ryder v0.5.2+ marks regular pages
      BlogPosting unless this is set. A section cascade does not reach adapter pages
@@ -22,6 +28,7 @@
       "unique_artists" $week.unique_artists
       "topArtistImages" ($week.topArtistImages | default slice)
       "topArtistName" $week.topArtistName
+      "musical-genres" $genres
     }}
     {{ $page := dict
       "content" (dict "mediaType" "text/markdown" "value" (printf "%d plays · Top artist: %s" ($week.total_plays | int) $week.topArtistName))
