@@ -17,7 +17,10 @@
   {{- end -}}
   {{- /* Paginate once, before anything reads .Paginator: Hugo fixes the
          paginated set on first use. Weeks are left out of it. */ -}}
-  {{- $paginator := .Paginate (where .Pages "Type" "ne" "listening-weekly") -}}
+  {{- /* Artists most played first, across all pages; ties keep Hugo's default
+         (alphabetical) order. Until 2026-12-01 each page of 24 was taken
+         alphabetically and then flipped by an empty lastmod sort. */ -}}
+  {{- $paginator := .Paginate (sort (where .Pages "Type" "ne" "listening-weekly") "Params.total_plays" "desc") -}}
 
   {{- /* Intro: a written description if one exists, else a sentence built
          from the most played artists. data/spotify/genre_descriptions.json is
@@ -61,7 +64,7 @@
   <h2 class="mt-10 mx-2 mb-3 text-sm font-bold uppercase tracking-[0.18em] text-neutral-600 dark:text-neutral-300">Artists</h2>
   {{- end }}
   <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6 m-2">
-    {{- range $paginator.Pages.ByLastmod.Reverse -}}
+    {{- range $paginator.Pages -}}
       {{- if eq .Type "listening-artist" -}}
         {{- partial "card-artist.html" . -}}
       {{- else -}}

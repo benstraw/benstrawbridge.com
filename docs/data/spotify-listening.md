@@ -112,6 +112,10 @@ As of 2026-10-04: 940 artists, 7,354 total plays, weekly shards 2026-W07 →
   width; `assets/css/extended/compact-header.css` undoes the theme's md+
   horizontal row. The toggle copies Ryder's `header.html` markup, so check it
   on a Ryder bump.
+- The hub, `/listening/` (`layouts/listening/list.html`), shows short lists,
+  each with a link to the full one: the 4 newest weeks (the first 2
+  featured), the top 8 recent artists, the top 8 genres and the 6 newest
+  Shazamed songs (trimmed on 2026-12-01).
 - Layouts: `layouts/listening/`, `listening-playlists/`, `listening-shazam/`, `listening-artist/`, `listening-weekly/`,
   `musical-genres/`; cards `card-artist.html`, `card-weekly.html`.
 - Tagline: everything under `/listening/` and `/musical-genres/` shows
@@ -166,7 +170,7 @@ saves to Ben's Spotify account and writes `data/shazam.json`; the Monday sync
 copies it to `data/spotify/shazam.json` when it exists.
 
 - `/listening/` ends with "Recently Shazamed", under Top Musical Genres: the
-  10 newest tracks with album art, artists, the date added and a link to
+  6 newest tracks with album art, artists, the date added and a link to
   `/listening/shazam/`. The section is hidden when the file is missing or has
   no tracks.
 - `/listening/shazam/` (`layouts/listening-shazam/single.html`) lists every
