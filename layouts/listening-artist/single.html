@@ -39,7 +39,7 @@
         {{- $chosen := partial "spotify-image.html" (dict "images" . "width" 640) -}}
         {{- with $chosen.url -}}
         <figure class="not-prose">
-          <img src="{{ . }}" width="{{ $chosen.width }}" height="{{ $chosen.height }}" alt="{{ $.Title }}" class="rounded">
+          <img src="{{ . }}" width="{{ $chosen.width }}" height="{{ $chosen.height }}" alt="{{ $.Title }}" fetchpriority="high" class="rounded">
         </figure>
         {{- end -}}
       {{- end -}}

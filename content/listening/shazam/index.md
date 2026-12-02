@@ -11,5 +11,6 @@ logo_tagline = "MUSIC BRAIN"
 # (layouts/partials/header-compact.html).
 headerType = "-compact"
 showBreadCrumbs = false
+schemaBreadcrumbs = true
 +++
 Songs I heard out in the world and tagged with Shazam, newest first.

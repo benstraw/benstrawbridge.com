@@ -80,7 +80,7 @@
 <div x-data="taxonomyCloudSort" class="relative left-1/2 -translate-x-1/2 w-[calc(100vw-1.5rem)] px-2">
   <div x-cloak class="mb-4 flex items-center justify-center gap-2 text-sm">
     <span class="opacity-75">Sort by</span>
-    {{- $sortButton := "rounded-full border-2 border-ryder-accent-500 px-3 py-1 font-semibold no-underline focus:outline-none focus:ring-2 focus:ring-ryder-accent-300 aria-pressed:bg-ryder-accent-500 aria-pressed:border-ryder-accent-600 aria-pressed:text-white" }}
+    {{- $sortButton := "rounded-full border-2 border-ryder-accent-500 px-3 py-1 font-semibold no-underline focus:outline-none focus:ring-2 focus:ring-ryder-accent-300 aria-pressed:bg-ryder-accent-700 aria-pressed:border-ryder-accent-700 aria-pressed:text-white" }}
     <button type="button" @click="sortAlpha" :aria-pressed="isAlpha" aria-pressed="true"
             class="{{ $sortButton }}">A&ndash;Z</button>
     <button type="button" @click="sortCount" :aria-pressed="isCount" aria-pressed="false"

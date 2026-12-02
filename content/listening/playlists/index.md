@@ -11,5 +11,6 @@ logo_tagline = "MUSIC BRAIN"
 # (layouts/partials/header-compact.html).
 headerType = "-compact"
 showBreadCrumbs = false
+schemaBreadcrumbs = true
 +++
 Every song I played each week, most played first.

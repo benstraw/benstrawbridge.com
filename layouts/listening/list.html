@@ -81,11 +81,11 @@
     <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
       {{- range first 8 (sort $recentArtists "plays" "desc") -}}
         {{- $recentName := index . "name" -}}
-        {{- $img := partial "spotify-image.html" (dict "images" .images "width" 320) -}}
+        {{- $img := partial "spotify-image.html" (dict "images" .images "width" 300) -}}
       <a href="{{ relURL (printf "/listening/artists/%s/" (index . "slug")) }}" class="group flex flex-col rounded-xl overflow-hidden bg-neutral-100 dark:bg-neutral-800 hover:ring-2 hover:ring-emerald-500 transition">
         <div class="aspect-square w-full overflow-hidden bg-neutral-200 dark:bg-neutral-700">
           {{- with $img.url -}}
-          <img src="{{ . }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="{{ $recentName }}"
+          <img src="{{ . }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="{{ $recentName }}" loading="lazy" decoding="async"
                class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
           {{- else -}}
           <div class="w-full h-full flex items-center justify-center text-neutral-600 dark:text-neutral-300">

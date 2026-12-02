@@ -103,3 +103,22 @@
   {{- end }}
 
 {{- end }}
+
+{{- /* BreadcrumbList for pages that hide the visible trail but still sit in a
+       section: the playlists and Shazam pages use the compact header with
+       showBreadCrumbs = false, which also drops the theme's BreadcrumbList
+       (themes/ryder/layouts/partials/head/schema.html). They set
+       schemaBreadcrumbs = true to keep the structured data; the "← Listening"
+       link is their visible crumb. Same shape as the theme's: Home, the
+       ancestors, then the page as a final item with no `item`. Exactly one
+       BreadcrumbList per page: only pages with the trail off may set this. */ -}}
+{{- if and .Params.schemaBreadcrumbs (eq .Params.showBreadCrumbs false) (gt (len .Ancestors) 1) }}
+  {{- $items := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" site.BaseURL) -}}
+  {{- $pos := 1 -}}
+  {{- range after 1 .Ancestors.Reverse -}}
+    {{- $pos = add $pos 1 -}}
+    {{- $items = $items | append (dict "@type" "ListItem" "position" $pos "name" .LinkTitle "item" .Permalink) -}}
+  {{- end -}}
+  {{- $items = $items | append (dict "@type" "ListItem" "position" (add $pos 1) "name" .Title) -}}
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items | jsonify | safeJS }}</script>
+{{- end }}

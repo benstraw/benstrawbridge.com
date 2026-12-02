@@ -22,7 +22,10 @@ not templates — several are decided by fallback chains.
   meta tag. `/tags/` itself keeps the site description by design.
 - **Generated pages set their own descriptions.** The artist adaptor
   (`content/listening/artists/_content.gotmpl`) sets one explicitly because the
-  page body read "1 plays" on artists heard once.
+  page body read "1 plays" on artists heard once. The weekly adaptor does too
+  (since 2026-12-02): dates, plays, artists, the top artist and up to three
+  genres, within 160 characters. Its body alone was a 40-character "190 plays
+  · Top artist: X".
 - **`params.titleShort` ("Ben Strawbridge") is the `<title>` suffix.** Precedence:
   per-page `sectionTitle` → `titleShort` → `site.Title` (34 chars, truncated
   nearly every SERP title). Only `listening` and `musical-genres` ("Benstraw's
@@ -55,7 +58,11 @@ not templates — several are decided by fallback chains.
   articles; a section `[[cascade]]` did not reach adapter pages on Hugo 0.167.
   Measured 2026-11-29: 1,093 `WebPage`, 881 `CollectionPage`, 69 `BlogPosting`.
   Per-page extras (trail `TouristTrip`, etc.) are in
-  `layouts/partials/head/schema-extra.html`. Validate with Google's Rich
+  `layouts/partials/head/schema-extra.html`. That file also emits the
+  BreadcrumbList for pages that hide the visible trail (`showBreadCrumbs =
+  false`, which drops the theme's) but set `schemaBreadcrumbs = true`: the
+  playlists and Shazam pages, whose compact header has a "← Listening" link
+  instead. Validate with Google's Rich
   Results test after changing it.
 - **`/llms.txt`** is a home output format (`LLMSTxt`). Keep it in
   `[outputs] home` — outputs aren't inherited from the theme.

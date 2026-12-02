@@ -47,7 +47,7 @@
     <div class="wk-notch-lg relative overflow-hidden bg-neutral-900">
       {{- with $img.url -}}
       <div class="absolute right-0 top-0 bottom-0 w-1/2 pointer-events-none select-none">
-        <img src="{{ . }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="" class="w-full h-full object-cover object-top">
+        <img src="{{ . }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="" fetchpriority="high" class="w-full h-full object-cover object-top">
         <div class="absolute inset-0 bg-gradient-to-r from-neutral-900 via-neutral-900/60 to-neutral-900/10"></div>
       </div>
       {{- end -}}

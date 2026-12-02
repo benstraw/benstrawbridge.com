@@ -11,6 +11,28 @@
     {{ $genres := slice }}
     {{ range $week.top_genres }}{{ $genres = $genres | append .name }}{{ end }}
 
+    {{/* Meta description. The page body ("190 plays · Top artist: X") was the
+         whole description until 2026-12-02: 40-odd characters and no dates.
+         Longest form within 160 characters: shed genres from 3 down to 0. */}}
+    {{ $start := time.AsTime $week.date_start }}
+    {{ $end := time.AsTime $week.date_end }}
+    {{ $range := printf "%s – %s" ($start.Format "Jan 2") ($end.Format "Jan 2, 2006") }}
+    {{ if eq ($start.Format "Jan") ($end.Format "Jan") }}
+      {{ $range = printf "%s–%s" ($start.Format "Jan 2") ($end.Format "2, 2006") }}
+    {{ end }}
+    {{ $base := printf "My Spotify listening, %s: %d plays from %d artists" $range ($week.total_plays | int) ($week.unique_artists | int) }}
+    {{ with $week.topArtistName }}{{ $base = printf "%s, led by %s" $base . }}{{ end }}
+    {{/* No second period after a name that ends in one ("Stephen Wilson Jr."). */}}
+    {{ $base = printf "%s%s" $base (cond (hasSuffix $base ".") "" ".") }}
+    {{ $description := $base }}
+    {{ range $n := slice 3 2 1 }}
+      {{ $g := first $n $genres }}
+      {{ if and $g (eq $description $base) }}
+        {{ $d := printf "%s Top genres: %s." $base (delimit $g ", ") }}
+        {{ if le (len $d) 160 }}{{ $description = $d }}{{ end }}
+      {{ end }}
+    {{ end }}
+
 {{/* schemaType: a listening log, not an article. Ryder v0.5.2+ marks regular pages
      BlogPosting unless this is set. A section cascade does not reach adapter pages
      here (checked 2026-11-29, Hugo 0.167), so it is set per page. */}}
@@ -30,7 +52,10 @@
       "topArtistName" $week.topArtistName
       "musical-genres" $genres
     }}
+    {{/* description at the top level of the page dict, not in params: see
+         the artist adaptor for why. */}}
     {{ $page := dict
+      "description" $description
       "content" (dict "mediaType" "text/markdown" "value" (printf "%d plays · Top artist: %s" ($week.total_plays | int) $week.topArtistName))
       "kind" "page"
       "title" $week.title

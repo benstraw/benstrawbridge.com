@@ -50,7 +50,7 @@
 
     {{- with $heroImg.url -}}
     <div class="absolute right-0 top-0 bottom-0 w-1/2 md:w-5/12 pointer-events-none select-none">
-      <img src="{{ . }}" width="{{ $heroImg.width }}" height="{{ $heroImg.height }}" alt="{{ $weekData.topArtistName }}" class="w-full h-full object-cover object-top">
+      <img src="{{ . }}" width="{{ $heroImg.width }}" height="{{ $heroImg.height }}" alt="{{ $weekData.topArtistName }}" fetchpriority="high" class="w-full h-full object-cover object-top">
       <div class="absolute inset-0 bg-gradient-to-r from-neutral-900 via-neutral-900/20 to-transparent"></div>
     </div>
     {{- end -}}

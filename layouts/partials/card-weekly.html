@@ -1,8 +1,12 @@
 {{- $page := . -}}
 {{- $featured := false -}}
+{{- $level := 3 -}}
 {{- if reflect.IsMap . -}}
   {{- $page = .page -}}
   {{- $featured = .featured | default false -}}
+  {{- /* The card title's heading level: 3 under a section h2 (the hub, the
+         home module), 2 straight under the page h1 (/listening/weekly/). */ -}}
+  {{- $level = .headingLevel | default 3 -}}
 {{- end -}}
 {{- with $page -}}
 
@@ -85,9 +89,9 @@
       {{- end }}
     </div>
 
-    <h3 class="weekly-title text-lg font-bold leading-snug text-white">
+    <h{{ $level }} class="weekly-title text-lg font-bold leading-snug text-white">
       <a href="{{ .RelPermalink }}" class="before:absolute before:inset-0 before:content-[''] group-hover:text-emerald-300 transition-colors">{{ .Title }}</a>
-    </h3>
+    </h{{ $level }}>
 
     {{- with $topArtistName }}
     <p class="weekly-summary text-[13px] text-neutral-300">

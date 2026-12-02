@@ -8,7 +8,7 @@
   {{- end }}
   {{ $paginator := .Paginate (.Pages.ByDate.Reverse) }}
   <div class="mt-8">
-  {{ partial "weekly-grid.html" (dict "weeks" $paginator.Pages "featureLatest" (eq $paginator.PageNumber 1)) }}
+  {{ partial "weekly-grid.html" (dict "weeks" $paginator.Pages "featureLatest" (eq $paginator.PageNumber 1) "headingLevel" 2) }}
   </div>
   {{ template "_internal/pagination.html" . }}
 </div>

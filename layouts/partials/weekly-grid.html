@@ -1,5 +1,5 @@
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
   {{- range $i, $week := .weeks }}
-    {{- partial "card-weekly.html" (dict "page" $week "featured" (and $.featureLatest (lt $i 2))) }}
+    {{- partial "card-weekly.html" (dict "page" $week "featured" (and $.featureLatest (lt $i 2)) "headingLevel" ($.headingLevel | default 3)) }}
   {{- end }}
 </div>
