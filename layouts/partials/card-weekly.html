@@ -24,6 +24,13 @@
 {{- $maxPlays := 1 -}}
 {{- with $topArtists -}}{{- $maxPlays = (index . 0).plays | default 1 -}}{{- end -}}
 
+{{- /* This week's Spotify playlist, if obsidian-music-garden made one
+       (data/spotify/playlists.json, optional). */ -}}
+{{- $playlistURL := "" -}}
+{{- with hugo.Data.spotify -}}{{- with .playlists -}}{{- with .weeks -}}
+  {{- with index . ($page.Params.weekDataKey | string) -}}{{- $playlistURL = .url | default "" -}}{{- end -}}
+{{- end -}}{{- end -}}{{- end -}}
+
 {{- $topArtistName := .Params.topArtistName -}}
 {{- $topArtistSlug := "" -}}
 {{- with $weekData.top_artists -}}{{- $topArtistSlug = (index . 0).slug -}}{{- end -}}
@@ -126,6 +133,14 @@
         <span aria-hidden="true">·</span>
         <span><span class="font-bold text-[#14201c] dark:text-[#f0ece1]">{{ $trackCount }}</span> tracks</span>
         {{- end -}}
+        {{- with $playlistURL }}
+        {{/* relative lifts it above the title's stretched link. */}}
+        <a href="{{ . }}" aria-label="Listen to the {{ $page.Params.week }} playlist on Spotify"
+           class="relative z-10 ml-auto inline-flex items-center gap-1.5 px-3 py-1.5
+                  bg-emerald-500 hover:bg-emerald-400 text-neutral-950 font-bold transition-colors">
+          <i class="fab fa-spotify" aria-hidden="true"></i> Listen
+        </a>
+        {{- end }}
       </div>
     </div>
 

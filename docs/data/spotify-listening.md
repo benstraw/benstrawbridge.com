@@ -151,7 +151,9 @@ skipped.
   line appears only when `shazam_added > 0` and links to
   [`/listening/shazam/`](#shazam).
 - Each weekly page's hero shows a "Listen on Spotify" button when that week
-  has a playlist url.
+  has a playlist url, and so does each weekly card (`card-weekly.html`: a
+  small "Listen" button in the stats rail, on `/listening/`, `/listening/weekly/`
+  and the home page).
 - No `playlists.json`, or none with a url: the page shows an empty state and
   the build still passes. Links only, no Spotify embed (decided 2026-12-01),
   so the CSP is unchanged: anchors to `open.spotify.com` need no directive.
