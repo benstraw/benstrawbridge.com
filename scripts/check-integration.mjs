@@ -65,7 +65,10 @@ try {
             return !rect.height || (rect.bottom <= box.bottom && rect.right <= box.right + 1 && node.scrollWidth <= node.clientWidth + 1)
           })
         })
-        assert(fits, 'Clipped text in ' + await card.locator('h3').innerText())
+        // The title's heading level varies (card-weekly.html), so find it by
+        // class, and only when the card fails: an assert message is built
+        // even when the assert passes.
+        if (!fits) assert.fail('Clipped text in ' + await card.locator('.weekly-title').innerText())
       }
     }
   }
