@@ -143,9 +143,20 @@
              taxonomy and slug: that pointed at production from `hugo server`
              and a preview, dropped the trailing slash (a redirect per click),
              and would miss a permalink change. */ -}}
+      {{- /* Genre chips are colored like the artist pills on /listening/artists/
+             (layouts/listening-artist/list.html): a hue from a hash of the
+             name, the same pastel style for every hue. The color carries no
+             meaning; it just tells neighbors apart. Other taxonomies keep the
+             theme's gradient chip. */ -}}
+      {{- $style := printf "--oc: %d; font-size: min(%vrem, 10vw);" (mul $tagCount -1) $fontSize }}
+      {{- $chip := printf "%s %s" $classes $gradientClass }}
+      {{- if eq $taxonomy "musical-genres" }}
+        {{- $style = printf "%s --h: %d;" $style (mod (hash.FNV32a $name) 360) }}
+        {{- $chip = "py-2 px-4 rounded-full no-underline inline-block text-center break-words ring-emerald-500 hover:ring-2 focus:outline-none focus-visible:ring-2 bg-[hsl(var(--h)_60%_90%)] text-[hsl(var(--h)_50%_22%)] dark:bg-[hsl(var(--h)_30%_22%)] dark:text-[hsl(var(--h)_70%_82%)]" }}
+      {{- end }}
       <a href="{{ $taxonomyPage.Page.RelPermalink }}"
-         class="tagcloud-item px-2 [order:var(--oc)]" style="--oc: {{ mul $tagCount -1 }}; font-size: min({{ $fontSize }}rem, 10vw);">
-         <span class="{{ $classes }} {{ $gradientClass }}">{{ $name }}<sup>{{ $tagCount }}</sup></span></a>
+         class="tagcloud-item px-2 [order:var(--oc)]" style="{{ $style | safeCSS }}">
+         <span class="{{ $chip }}">{{ $name }}<sup>{{ $tagCount }}</sup></span></a>
     {{- end }}
   {{- end }}
 {{- end }}
