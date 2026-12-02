@@ -8,7 +8,7 @@ hideAsideBar = true
 logo_tagline = "MUSIC BRAIN"
 [cascade]
   logo_tagline = "MUSIC BRAIN"
-  homeFeatureIcon = "fa-brands fa-spotify"
+  homeFeatureIcon = "fa-solid fa-headphones"
   sectionTitle = "Benstraw's Music Brain"
 +++
 
