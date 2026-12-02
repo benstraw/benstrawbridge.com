@@ -30,7 +30,10 @@ not templates — several are decided by fallback chains.
   per-page `sectionTitle` → `titleShort` → `site.Title` (34 chars, truncated
   nearly every SERP title). Only `listening` and `musical-genres` ("Benstraw's
   Music Brain") and `trails` ("benstrawbridge.com") set a different
-  `sectionTitle`. One equal to `titleShort` is redundant.
+  `sectionTitle`. One equal to `titleShort` is redundant. Pages from content
+  adapters (artists, weeks) don't get a section cascade, so their adapters
+  set it themselves (since 2026-12-02; until then they ended in
+  "| Ben Strawbridge").
 - **One `<h1>` per page, and it's the page title, never the wordmark.** Ryder
   v0.5.0 made the wordmark a `<span>`; `showHomeTitle = true` renders the home
   title as `<h1>` (unset it and the home page has no heading). Measured: 2,158
