@@ -186,6 +186,16 @@ logo_firstWord = 'Ben'
   musical-genre = 'musical-genres'
   tag = 'tags'
   category = 'categories'
+# The genre taxonomy lives inside the listening section's URLs (since
+# 2026-12-02; it was /musical-genres/). Only the URLs moved: the taxonomy,
+# its content/musical-genres/ folder, its layouts and every
+# .Section == "musical-genres" check are unchanged. The old URLs 301 here
+# from static/_redirects.
+[permalinks]
+  [permalinks.taxonomy]
+    musical-genres = '/listening/genres/'
+  [permalinks.term]
+    musical-genres = '/listening/genres/:slug/'
 [menu]
 [[menu.recipes]]
     name = 'Why?'

@@ -80,7 +80,10 @@ not templates — several are decided by fallback chains.
   used to paginate 24 per page (pages 1–40). Rules in `static/_redirects` send
   `page/1/` to `/listening/artists/` and every other `page/:n/` to
   `/listening/a-z/`. Don't remove them when "cleaning up" the redirects file.
-- **`/musical-genres/<genre>/` pages never drop out once published.** Spotify
+- **Genre pages never move or drop out once published.** They live at
+  `/listening/genres/<genre>/` (the `musical-genres` taxonomy, remapped by
+  `[permalinks]` in `hugo.toml` on 2026-12-02); `/musical-genres/*` 301s
+  there via `static/_redirects`. Keep those rules for good. Spotify
   re-tags artists (E-40 went from "west coast rap" to "west coast hip hop"),
   which used to delete the old genre's term page and turn ranked URLs into 404s
   (`/musical-genres/west-coast-rap/` had 142 impressions in 180 days when it

@@ -174,7 +174,7 @@ if (window.Alpine && window.Alpine !== Alpine) {
   registerLinksPage(window.Alpine)
 }
 
-// Sort toggle for the tag clouds on taxonomy listings (/musical-genres/,
+// Sort toggle for the tag clouds on taxonomy listings (/listening/genres/,
 // /tags/), used by layouts/partials/taxonomy-cloud.html.
 //
 // This holds one string and nothing else. The reordering itself is CSS: the

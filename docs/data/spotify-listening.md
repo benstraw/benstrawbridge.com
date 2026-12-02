@@ -129,7 +129,7 @@ As of 2026-10-04: 940 artists, 7,354 total plays, weekly shards 2026-W07 →
   Shazamed songs (trimmed on 2026-12-01).
 - Layouts: `layouts/listening/`, `listening-playlists/`, `listening-shazam/`, `listening-artist/`, `listening-weekly/`,
   `musical-genres/`; cards `card-artist.html`, `card-weekly.html`.
-- Tagline: everything under `/listening/` and `/musical-genres/` shows
+- Tagline: everything under `/listening/` (genres included) shows
   `logo_tagline = "MUSIC BRAIN"` under the wordmark, in the header and on OG
   cards (decided 2026-11-29). It's set in both section `_index.md` files and
   also in the artist and weekly adaptors, because adaptor pages don't get the
@@ -216,7 +216,8 @@ copies it to `data/spotify/shazam.json` when it exists.
 
 ## Genre pages never drop out
 
-A `/musical-genres/<genre>/` page exists only while some artist page carries
+A genre page (`/listening/genres/<genre>/`; it was `/musical-genres/<genre>/`
+until 2026-12-02, and those URLs 301 to the new ones) exists only while some artist page carries
 that term. Spotify re-tags artists over time, and the garden's `genres.json`
 picks up the new labels (E-40 went from `cali rap`, `west coast rap` to
 `west coast hip hop`, `g-funk`). Before 2026-11-28 that silently deleted the
@@ -246,7 +247,7 @@ The rule: **once a genre page is published, it stays.**
   kept, add a 301 in `static/_redirects` to the closest live genre.
 
 New genres and returning ones change the genre counts below and need OG cards
-(`npm run og:generate -- --only /musical-genres/<slug>/`).
+(`npm run og:generate -- --only /listening/genres/<slug>/`).
 
 ## Genre taxonomy effects
 
@@ -279,7 +280,7 @@ weekly adaptor sets each week's `top_genres` names, all 10. A genre page
 Every new artist or week can add genre terms. That moves the footer and cloud counts
 documented in [theme/ryder-forks.md](../theme/ryder-forks.md) — the caps are
 bounded on purpose so the footer can't grow without limit. Re-derive the cap
-table from `public/musical-genres/index.html` if you retune it.
+table from `public/listening/genres/index.html` if you retune it.
 
 The retired `/projects/content-adaptors/spotify/` adaptor 301s to
 `/listening/artists/` via `static/_redirects`.

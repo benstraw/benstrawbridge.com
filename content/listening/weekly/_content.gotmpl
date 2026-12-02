@@ -7,7 +7,7 @@
     {{/* The week's genres as musical-genres terms, so each genre page lists the
          weeks (and their playlists) it appears in, next to its artists. Set in
          params, the same way the artist adaptor sets them. Genre counts on
-         /musical-genres/ and in the footer include these weeks. */}}
+         /listening/genres/ and in the footer include these weeks. */}}
     {{ $genres := slice }}
     {{ range $week.top_genres }}{{ $genres = $genres | append .name }}{{ end }}
 

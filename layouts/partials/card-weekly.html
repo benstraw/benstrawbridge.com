@@ -126,7 +126,7 @@
     {{- with $topGenres }}
     <div class="flex flex-wrap gap-1.5 mt-1">
       {{- range $i, $g := . }}
-      <a href="{{ relURL (printf "/musical-genres/%s/" ($g.name | urlize)) }}"
+      <a href="{{ relURL (printf "/listening/genres/%s/" ($g.name | urlize)) }}"
          class="relative {{ if ge $i 2 }}weekly-detail {{ end }}text-[12px] bg-white/10 hover:bg-emerald-500/30 text-neutral-300 hover:text-white
                 rounded-full px-2.5 py-0.5 transition-colors">{{ $g.name }}</a>
       {{- end }}

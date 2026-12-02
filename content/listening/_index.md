@@ -12,6 +12,6 @@ logo_tagline = "MUSIC BRAIN"
   sectionTitle = "Benstraw's Music Brain"
 +++
 
-What I'm listening to on Spotify. Play history collected automatically 5× per day by [Obsidian Music Garden](https://github.com/benstraw/obsidian-music-garden), an open source project I maintain. Browse by [artist](/listening/artists/) or by [week](/listening/weekly/), play [a Spotify playlist of each week](/listening/playlists/), or explore the [musical genres](/musical-genres/) taxonomy.
+What I'm listening to on Spotify. Play history collected automatically 5× per day by [Obsidian Music Garden](https://github.com/benstraw/obsidian-music-garden), an open source project I maintain. Browse by [artist](/listening/artists/) or by [week](/listening/weekly/), play [a Spotify playlist of each week](/listening/playlists/), or explore the [musical genres](/listening/genres/) taxonomy.
 
 <!--more-->

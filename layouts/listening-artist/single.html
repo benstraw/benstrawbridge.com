@@ -28,7 +28,7 @@
       {{- if .Params.musicalGenres -}}
       <ul class="not-prose flex flex-wrap gap-2 mb-4">
         {{- range .Params.musicalGenres -}}
-          {{ $link := relURL (print "/musical-genres/" (. | urlize)) }}
+          {{ $link := relURL (print "/listening/genres/" (. | urlize)) }}
           <li>
             <a href="{{ $link }}" class="bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 rounded-full px-3 py-1 text-sm hover:underline">{{ . }}</a>
           </li>

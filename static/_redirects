@@ -6,6 +6,13 @@
 # Rules are evaluated top to bottom, first match wins, so specific rules go
 # above the wildcards that would otherwise swallow them.
 
+# Genre pages moved under /listening/ (2026-12-02, PR #171). Only the URLs
+# moved ([permalinks] in config/_default/hugo.toml); the splat carries every
+# genre and its pagination (/musical-genres/jazz/page/2/). They ranked, so
+# 301s, never Hugo aliases (docs/seo/invariants.md).
+/musical-genres/ /listening/genres/ 301
+/musical-genres/* /listening/genres/:splat 301
+
 # Retired Spotify content adaptor, and the per-artist pages beneath it.
 /projects/content-adaptors/spotify/ /listening/artists/ 301
 /projects/content-adaptors/spotify/* /listening/artists/:splat 301

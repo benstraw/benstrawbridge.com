@@ -9,7 +9,7 @@
 {{ $artists := hugo.Data.spotify.artists }}
 {{/* Append-only: every genre each artist has ever carried on this site, kept
      by scripts/aggregate_spotify.py. Spotify re-tags artists, and a genre that
-     no artist carries any more would lose its /musical-genres/ page and 404.
+     no artist carries any more would lose its /listening/genres/ page and 404.
      So each page's terms are its current genres plus its retired ones.
      See docs/data/spotify-listening.md "Genre pages never drop out". */}}
 {{ $genreHistory := hugo.Data.spotify.genre_history | default dict }}

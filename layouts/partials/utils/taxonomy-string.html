@@ -28,7 +28,7 @@
     {{- $minCount := .minCount | default 1 }}
     {{- $maxTerms := .maxTerms | default 0 | int }}
 
-    {{- /* The heading links to the taxonomy's own root page (/tags/, /musical-genres/)
+    {{- /* The heading links to the taxonomy's own root page (/tags/, /listening/genres/)
            when Hugo generated one. site.GetPage rather than a hand-built URL:
            a site can disable the taxonomy kind in [outputs] or rename its path,
            and a string-concatenated href would then point at a 404. When there
@@ -58,7 +58,7 @@
       </h2>
       <div class="footer-taxonomy-links">
       {{- range $shown }}
-        <a href="{{ printf "%s/%s/" $taxonomy (.Name | urlize) | relURL }}" class="footer-taxonomy-link">{{ .Name }}<sup>{{ .Count }}</sup></a>
+        <a href="{{ .Page.RelPermalink }}" class="footer-taxonomy-link">{{ .Name }}<sup>{{ .Count }}</sup></a>
       {{- end }}
       {{- /* No "see all" link down here: the group heading above is already an
              anchor to the same taxonomy page, chevron and all. */ -}}

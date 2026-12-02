@@ -90,7 +90,7 @@ Before retuning the caps:
   A genre's count is its artists **plus the weeks** it was a top genre in:
   weekly pages carry `musical-genres` terms since 2026-12-01, so each genre
   page can list its weeks and their playlists. Genre counts measured that day
-  from `public/musical-genres/index.html` (575 terms, 95 with 10+ pages).
+  from `public/listening/genres/index.html` (575 terms, 95 with 10+ pages).
   Gaps are counts absent from the data (nothing has exactly 18 artists).
   These counts drift as the weekly Spotify sync adds artists.
 - **Derive this table from built output**, not source. `public/tags/index.html`

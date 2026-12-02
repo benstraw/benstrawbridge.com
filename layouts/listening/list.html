@@ -132,13 +132,13 @@
     <h2 class="text-2xl font-bold mb-4">Top Musical Genres</h2>
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
       {{- range first 8 (sort $genreTotals "plays" "desc") -}}
-      <a href="{{ relURL (printf "/musical-genres/%s/" .slug) }}" class="block p-3 rounded bg-neutral-100 dark:bg-neutral-800 hover:ring-2 hover:ring-emerald-500 transition">
+      <a href="{{ relURL (printf "/listening/genres/%s/" .slug) }}" class="block p-3 rounded bg-neutral-100 dark:bg-neutral-800 hover:ring-2 hover:ring-emerald-500 transition">
         <span class="block font-semibold text-sm text-neutral-900 dark:text-neutral-100">{{ .name }}</span>
         <span class="block text-sm text-neutral-600 dark:text-neutral-300">{{ .plays }} plays · {{ .artist_count }} artists</span>
       </a>
       {{- end -}}
     </div>
-    <p class="mt-4 text-sm"><a href="{{ relURL "/musical-genres/" }}" class="underline">Browse all musical genres →</a></p>
+    <p class="mt-4 text-sm"><a href="{{ relURL "/listening/genres/" }}" class="underline">Browse all musical genres →</a></p>
   </section>
   {{- end -}}
 

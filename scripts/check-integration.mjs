@@ -33,14 +33,14 @@ try {
   assert(![...requests].some(url => /fonts\.(gstatic|googleapis)|\/js\/leaflet/i.test(url)))
 
   for (const genre of ['kayōkyoku', 'musique-concrète']) {
-    await visit('/musical-genres/' + genre + '/')
+    await visit('/listening/genres/' + genre + '/')
     const image = new URL(await page.locator('meta[property="og:image"]').getAttribute('content'), baseURL)
-    assert.equal(decodeURIComponent(image.pathname), '/images/og/generated/musical-genres/' + genre + '.jpg')
+    assert.equal(decodeURIComponent(image.pathname), '/images/og/generated/listening/genres/' + genre + '.jpg')
     const response = await page.request.get(image.pathname)
     assert.equal(response.status(), 200)
     assert.equal((await response.body()).readUInt16BE(), 0xffd8)
   }
-  for (const route of ['/tags/', '/musical-genres/']) {
+  for (const route of ['/tags/', '/listening/genres/']) {
     await visit(route)
     const width = () => page.evaluate(() => document.documentElement.scrollWidth)
     assert.equal(await width(), 320, route)

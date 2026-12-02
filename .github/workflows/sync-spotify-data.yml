@@ -58,7 +58,7 @@ jobs:
           cloudflare-account-id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
       # data/spotify/ includes genre_history.json, which the aggregator appends
-      # to on every run so published /musical-genres/ pages never drop out.
+      # to on every run so published genre pages (/listening/genres/) never drop out.
       - name: Commit and push
         working-directory: website
         run: |
