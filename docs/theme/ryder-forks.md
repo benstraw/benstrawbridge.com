@@ -11,7 +11,7 @@ diff -u themes/ryder/layouts/_default/list.html layouts/_default/list.html
 | Site override | Forked from | Why |
 | --- | --- | --- |
 | `layouts/partials/utils/taxonomy-string.html` | `themes/ryder/layouts/partials/utils/taxonomy-string.html` | Footer: order by count, cap per group |
-| `layouts/partials/taxonomy-cloud.html` | `themes/ryder/layouts/partials/taxonomy-cloud.html` | Cloud: per-taxonomy count floor, A–Z / Most-used toggle, full-width centred layout |
+| `layouts/partials/taxonomy-cloud.html` | `themes/ryder/layouts/partials/taxonomy-cloud.html` | Cloud: per-taxonomy count floor, A–Z / Most-used toggle, full-width centered layout, chips link to each term page's `RelPermalink` (the theme builds `site.BaseURL` links, which point at production from `hugo server` and drop the trailing slash) |
 | `layouts/partials/card-image.html` | `themes/ryder/layouts/partials/card-category-color.html` | Category card with a lead image |
 | `layouts/_default/list.html` | `themes/ryder/layouts/_default/list.html` | Per-page card type in section lists |
 | `layouts/_default/home.html` | `themes/ryder/layouts/_default/home.html` | Link filtering, injected modules, two theme bugs |

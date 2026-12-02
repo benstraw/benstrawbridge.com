@@ -138,7 +138,11 @@
         {{- end }}
       {{- end }}
 
-      <a href="{{ printf "%s%s/%s" site.BaseURL $taxonomy ($name | urlize) }}"
+      {{- /* The term page's own link. It used to be site.BaseURL plus the
+             taxonomy and slug: that pointed at production from `hugo server`
+             and a preview, dropped the trailing slash (a redirect per click),
+             and would miss a permalink change. */ -}}
+      <a href="{{ $taxonomyPage.Page.RelPermalink }}"
          class="tagcloud-item px-2 [order:var(--oc)]" style="--oc: {{ mul $tagCount -1 }}; font-size: min({{ $fontSize }}rem, 10vw);">
          <span class="{{ $classes }} {{ $gradientClass }}">{{ $name }}<sup>{{ $tagCount }}</sup></span></a>
     {{- end }}
