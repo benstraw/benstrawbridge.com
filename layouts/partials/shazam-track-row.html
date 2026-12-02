@@ -8,7 +8,7 @@
     {{- with $img.url -}}
     <img src="{{ . }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="Cover of {{ $t.album }}" loading="lazy" decoding="async" class="w-full h-full object-cover">
     {{- else -}}
-    <div class="w-full h-full flex items-center justify-center"><i class="fab fa-spotify text-xl text-emerald-600 dark:text-emerald-400" aria-hidden="true"></i></div>
+    <div class="w-full h-full flex items-center justify-center"><i class="fas fa-headphones text-xl text-[#4f4a3f] dark:text-[#b9c6bf]" aria-hidden="true"></i></div>
     {{- end -}}
   </div>
   <div class="flex-1 min-w-0">
