@@ -1,0 +1,50 @@
+/* Post header (2026-12-02). Ryder's single.html draws the title in a big
+   card: white 36px text on the gradient band, generous padding, and a white
+   panel with the date. Ben wanted posts to match the list pages instead
+   (layouts/partials/content-header.html): a compact band, rounded on top
+   only, with the title at 24px in the band's own text color (violet-950,
+   neutral-100 in dark), and a 36px icon. The date sits on the page just
+   below the band, with no panel. Only the look changes; the theme's markup
+   and the reading-panel grid (reading-panel.css) are untouched. */
+
+.article-header-shell {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+:root.dark .article-header-shell {
+  background: transparent;
+}
+
+.article-header-band {
+  padding: 0.75rem;                 /* p-3, like content-header's h1 */
+  border-radius: 0.5rem 0.5rem 0 0; /* rounded-t-lg */
+}
+
+.article-header-title-row {
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.article-header-icon {
+  margin-top: 0;
+  font-size: 2.25rem;               /* text-4xl */
+  color: inherit;
+}
+
+.article-header-title {
+  font-size: 1.5rem;                /* text-2xl, the base h1 */
+  line-height: 2rem;
+  letter-spacing: -0.025em;
+  color: inherit;
+}
+
+.article-header-body,
+:root.dark .article-header-body {
+  border: 0;
+  background: transparent;
+  padding: 0.5rem 0.75rem 0;
+}

@@ -66,6 +66,13 @@ Where the sheet is, all in `reading-panel.css`, no template forked:
 | List pages, `/consulting/`, genre pages | The intro `.prose` block after the header, when it has content; cards and the tag cloud stay on the page | `header:not(.article-header) + .prose:not(:empty)` |
 | Artist pages | The content block after the header, widened to the full row | same, plus `.grid > header + .prose` |
 
+**Post header** (since 2026-12-02): `assets/css/extended/post-header.css`
+restyles Ryder's `.article-header` on posts and other regular pages to match
+the list pages' `content-header.html`: a compact `p-3` band rounded on top,
+a 24px title and 36px icon in the band's own text color (violet-950, or
+neutral-100 in dark), and the date right under the band with no white panel.
+Only CSS; the theme's markup stays.
+
 If Ryder changes `single.html`'s grid or the list header markup, check these
 still match. The page color applies site-wide.
 
