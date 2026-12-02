@@ -136,8 +136,11 @@
         {{- with $playlistURL }}
         {{/* relative lifts it above the title's stretched link. */}}
         <a href="{{ . }}" aria-label="Listen to the {{ $page.Params.week }} playlist on Spotify"
-           class="relative z-10 ml-auto inline-flex items-center gap-1.5 px-3 py-1.5
-                  bg-emerald-500 hover:bg-emerald-400 text-neutral-950 font-bold transition-colors">
+           class="relative z-10 ml-auto inline-flex items-center gap-1.5 rounded-full pl-2.5 pr-3.5 py-1.5
+                  bg-gradient-to-b from-emerald-400 to-emerald-600 text-neutral-950 font-bold
+                  shadow-[0_1px_0_rgba(255,255,255,0.35)_inset,0_2px_6px_rgba(6,78,59,0.35)]
+                  hover:-translate-y-px hover:shadow-[0_1px_0_rgba(255,255,255,0.35)_inset,0_4px_10px_rgba(6,78,59,0.4)]
+                  active:translate-y-0 transition">
           <i class="fab fa-spotify" aria-hidden="true"></i> Listen
         </a>
         {{- end }}
