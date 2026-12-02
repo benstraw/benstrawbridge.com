@@ -13,15 +13,27 @@
         <span class="bg-neutral-100 dark:bg-neutral-800 rounded-full px-3 py-1">
           <strong>{{ .Params.total_plays | int }}</strong> plays
         </span>
-        {{- with .Params.first_seen -}}
+        {{- /* Added and Last heard link to the week page whose date range holds
+               the day (ISO dates compare as strings). No covering week, no link. */ -}}
+        {{- $weeks := (site.GetPage "/listening/weekly").RegularPages -}}
+        {{- range slice (slice "Added" .Params.first_seen) (slice "Last heard" .Params.last_seen) -}}
+          {{- $label := index . 0 -}}
+          {{- $day := index . 1 -}}
+          {{- with $day -}}
+            {{- $week := false -}}
+            {{- range $weeks -}}
+              {{- if and (ge $day .Params.date_start) (le $day .Params.date_end) -}}{{- $week = . -}}{{- end -}}
+            {{- end -}}
+            {{- if $week -}}
+        <a href="{{ $week.RelPermalink }}" class="bg-neutral-100 dark:bg-neutral-800 hover:bg-emerald-100 dark:hover:bg-emerald-900 rounded-full px-3 py-1 no-underline" title="Week of {{ $week.Params.date_start }}">
+          {{ $label }} <strong>{{ $day }}</strong>
+        </a>
+            {{- else -}}
         <span class="bg-neutral-100 dark:bg-neutral-800 rounded-full px-3 py-1">
-          Added <strong>{{ . }}</strong>
+          {{ $label }} <strong>{{ $day }}</strong>
         </span>
-        {{- end -}}
-        {{- with .Params.last_seen -}}
-        <span class="bg-neutral-100 dark:bg-neutral-800 rounded-full px-3 py-1">
-          Last heard <strong>{{ . }}</strong>
-        </span>
+            {{- end -}}
+          {{- end -}}
         {{- end -}}
       </div>
 
