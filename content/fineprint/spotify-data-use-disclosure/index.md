@@ -21,7 +21,7 @@ showTOC = true
 
 ## What the Spotify data is used for
 
-The [listening pages](/listening/) are built by [Obsidian Music Garden](https://github.com/benstraw/obsidian-music-garden), an open source tool I wrote. It reads my own Spotify account through the Spotify API:
+The [listening pages](/listening/) are built by [Obsidian Music Garden](https://github.com/benstraw/obsidian-music-garden), an open source tool I maintain. It reads my own Spotify account through the Spotify API:
 
 - **Recently played tracks**, collected five times a day, become the artist and weekly pages.
 - **Weekly playlists:** after each week ends, it creates a public playlist on my Spotify account with every song I played that week, most played first. They're listed on [Weekly Playlists](/listening/playlists/).
