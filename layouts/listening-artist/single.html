@@ -14,7 +14,7 @@
         </span>
         {{- with .Params.first_seen -}}
         <span class="bg-neutral-100 dark:bg-neutral-800 rounded-full px-3 py-1">
-          First heard <strong>{{ . }}</strong>
+          Added <strong>{{ . }}</strong>
         </span>
         {{- end -}}
         {{- with .Params.last_seen -}}
@@ -45,26 +45,26 @@
       {{- end -}}
 
 
-      <h2>Spotify</h2>
+      <div class="mt-4">
       {{- partial "cta-button.html" (dict
         "button_type" "spotify"
         "button_label" .Title
         "button_href" .Params.spotifyUrl)
       -}}
+      </div>
 
       {{- with .Params.topTracks -}}
       <h2>Top Tracks</h2>
-      <ol class="not-prose space-y-1">
-        {{- range . -}}
-        <li class="flex items-start justify-between gap-4 text-sm py-1 border-b border-neutral-100 dark:border-neutral-800">
-          <div>
-            <a href="{{ .spotify_url }}" target="_blank" rel="noopener" class="hover:underline">{{ .name }}</a>
-            {{- with .album -}}<span class="block text-sm text-neutral-600 dark:text-neutral-300">{{ . }}</span>{{- end -}}
-          </div>
-          <span class="shrink-0 text-neutral-600 dark:text-neutral-300">{{ .plays }}×</span>
-        </li>
-        {{- end -}}
-      </ol>
+      {{- partial "inline/artist-tracks.html" (first 10 .) -}}
+      {{- with after 10 . }}
+      {{/* Native <details>, no Alpine: every track link is in the HTML. */}}
+      <details class="not-prose group mt-2">
+        <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden py-2 text-sm font-semibold text-emerald-800 dark:text-emerald-400 hover:underline">
+          <span class="group-open:hidden">Show {{ len . }} more track{{ if ne (len .) 1 }}s{{ end }}</span><span class="hidden group-open:inline">Show fewer</span>
+        </summary>
+        {{- partial "inline/artist-tracks.html" . -}}
+      </details>
+      {{- end }}
       {{- end -}}
 
     </div>
@@ -94,3 +94,17 @@
   </nav>
 </div>
 {{ end }}
+
+{{- define "partials/inline/artist-tracks.html" -}}
+<ol class="not-prose space-y-1">
+  {{- range . -}}
+  <li class="flex items-start justify-between gap-4 text-sm py-1 border-b border-neutral-100 dark:border-neutral-800">
+    <div>
+      <a href="{{ .spotify_url }}" target="_blank" rel="noopener" class="hover:underline">{{ .name }}</a>
+      {{- with .album -}}<span class="block text-sm text-neutral-600 dark:text-neutral-300">{{ . }}</span>{{- end -}}
+    </div>
+    <span class="shrink-0 text-neutral-600 dark:text-neutral-300">{{ .plays }}×</span>
+  </li>
+  {{- end -}}
+</ol>
+{{- end -}}
