@@ -259,9 +259,11 @@ artist's photo on the right fading into the panel, a faint week number behind,
 white stat numbers, `bg-white/10` genre chips, and a notched "Listen" button
 when the week has a playlist. It is dark in both themes. The listening landing
 page, the weekly list and the home module all use it. Weeks stack on phones
-and sit two across from the medium breakpoint. Each cell is a size container:
-the two featured weeks also show their top three artists and more genres once
-the card itself is 28rem wide.
+and sit two across from the medium breakpoint. The two featured weeks (and the
+home module's card) always show their top three artists with play bars and a
+third genre; compact cards don't. Each cell is a size container, and a
+featured card gets roomier padding and a bigger title once it is 28rem wide.
+The latest card on `/listening/playlists/` shows the same top-three list.
 
 The weekly detail page renders every artist link in the initial HTML. Portraits
 in the collapsed list get a source on first expansion. Both disclosures expose

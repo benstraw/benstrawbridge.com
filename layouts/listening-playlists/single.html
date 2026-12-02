@@ -68,6 +68,29 @@
           · <a href="{{ $latest.weekURL }}" class="underline hover:text-emerald-400 transition-colors">see the week</a>
         </p>
 
+        {{- /* The week's top 3 artists with play bars, as on the featured weekly
+               cards (card-weekly.html). */ -}}
+        {{- with first 3 ($w.top_artists | default slice) }}
+        {{- $max := (index . 0).plays | default 1 }}
+        <ol class="mt-5 space-y-2.5 max-w-sm">
+          {{- range . }}
+          {{- $pct := 0 -}}
+          {{- if gt $max 0 -}}{{- $pct = div (mul .plays 100) $max -}}{{- end }}
+          <li class="flex items-center gap-3 text-sm">
+            <span class="flex-1 min-w-0 break-words">
+              {{- with .slug }}<a href="{{ relURL (printf "/listening/artists/%s/" .) }}" class="text-neutral-100 hover:text-emerald-400 transition-colors">{{ end }}
+              {{- .name -}}
+              {{- with .slug }}</a>{{ end -}}
+            </span>
+            <span class="relative block w-20 sm:w-28 h-[3px] shrink-0 bg-white/10">
+              <span class="absolute inset-y-0 left-0 bg-emerald-400" style="width: {{ $pct }}%"></span>
+            </span>
+            <span class="w-10 shrink-0 text-right tabular-nums text-neutral-300">{{ .plays }}×</span>
+          </li>
+          {{- end }}
+        </ol>
+        {{- end }}
+
         <a href="{{ $p.url }}"
            class="wk-notch-md mt-6 flex items-center justify-center gap-2 w-full px-5 py-4
                   bg-emerald-500 hover:bg-emerald-400 text-neutral-950 text-lg font-bold transition-colors">
