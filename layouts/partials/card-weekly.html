@@ -52,13 +52,18 @@
        ones (the first two in a grid, the home module) also show the top three
        artists once the cell is 28rem wide. See assets/css/extended/weekly.css. */ -}}
 <div class="weekly-cell{{ if $featured }} weekly-feature{{ end }}">
-<article class="weekly-card wk-notch-md group relative flex flex-col h-full overflow-hidden bg-neutral-900 text-neutral-300">
+{{- /* Compact cards are a shade lighter, with less shade over the photo,
+       so a grid of them doesn't read as a wall of black. Featured cards keep
+       the hero's neutral-900. */ -}}
+{{- $panel := cond $featured "bg-neutral-900" "bg-neutral-800" -}}
+{{- $shade := cond $featured "from-neutral-900 via-neutral-900/60 to-neutral-900/10" "from-neutral-800 via-neutral-800/25 to-transparent" }}
+<article class="weekly-card wk-notch-md group relative flex flex-col h-full overflow-hidden {{ $panel }} text-neutral-300">
 
   {{- with $img.url }}
   <div class="weekly-cover absolute right-0 top-0 bottom-0 w-1/2 pointer-events-none select-none">
     <img src="{{ . }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="" loading="lazy" decoding="async"
-         class="w-full h-full object-cover object-top opacity-90 group-hover:opacity-100 transition-opacity">
-    <div class="absolute inset-0 bg-gradient-to-r from-neutral-900 via-neutral-900/60 to-neutral-900/10"></div>
+         class="w-full h-full object-cover object-top">
+    <div class="absolute inset-0 bg-gradient-to-r {{ $shade }}"></div>
   </div>
   {{- else }}
   <div class="absolute right-6 top-6 pointer-events-none select-none text-white/10" aria-hidden="true">

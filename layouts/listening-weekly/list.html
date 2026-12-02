@@ -1,11 +1,15 @@
 {{ define "main" }}
 <div class="p-2 max-w-screen-lg mx-auto">
-  <header class="prose lg:prose-xl dark:prose-invert">
-    <h1>{{ .Title }}</h1>
-    {{ .Content }}
-  </header>
+  {{- /* The site's standard page header, the same as /listening/ and the
+         genre pages, instead of a bare prose h1. */ -}}
+  {{- partial "content-header.html" . -}}
+  {{- with .Content }}
+  <div class="mt-4 prose max-w-none lg:prose-lg dark:prose-invert">{{ . }}</div>
+  {{- end }}
   {{ $paginator := .Paginate (.Pages.ByDate.Reverse) }}
+  <div class="mt-8">
   {{ partial "weekly-grid.html" (dict "weeks" $paginator.Pages "featureLatest" (eq $paginator.PageNumber 1)) }}
+  </div>
   {{ template "_internal/pagination.html" . }}
 </div>
 {{ end }}
