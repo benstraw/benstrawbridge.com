@@ -67,6 +67,20 @@
       {{- end }}
       {{- end -}}
 
+      {{- /* Every week this artist was played in, and so every weekly playlist
+             they're in. From the weekly data, not a taxonomy: see
+             partials/spotify-artist-weeks.html. */ -}}
+      {{- $slug := path.Base .Path -}}
+      {{- with index (partialCached "spotify-artist-weeks.html" .Site) $slug }}
+      {{- $rows := slice -}}
+      {{- range $w := sort . "key" "desc" -}}
+        {{- with site.GetPage (printf "/listening/weekly/%s" $w.key) -}}
+          {{- $rows = $rows | append (dict "page" . "plays" $w.plays) -}}
+        {{- end -}}
+      {{- end }}
+      {{- partial "listening-week-rows.html" (dict "rows" $rows "heading" (printf "Weeks with %s" $.Title) "id" "artist-weeks") }}
+      {{- end }}
+
     </div>
 
     <aside class="max-w-max md:col-span-2 relative"></aside>

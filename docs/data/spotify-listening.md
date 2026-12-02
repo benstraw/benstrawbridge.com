@@ -234,8 +234,17 @@ weekly adaptor sets each week's `top_genres` names, all 10. A genre page
   No genre descriptions exist yet, here or in obsidian-music-garden.
 - **Weeks with <genre>**, on page 1 only: dark notched rows, newest first,
   showing the week, the genre's plays that week and a Listen button when the
-  week has a playlist. Six show; the rest are in a native `<details>`.
+  week has a playlist. Six show; the rest are in a native `<details>`. The
+  rows are `layouts/partials/listening-week-rows.html`, shared with artist
+  pages.
 - **Artists**, paginated as before. Weeks are left out of the paginated set.
+- Artist pages get the same **Weeks with <artist>** rows (since 2026-12-01),
+  with the artist's plays that week. No taxonomy: each week's `top_artists`
+  lists every artist played that week, with its page slug, so
+  `layouts/partials/spotify-artist-weeks.html` (called with `partialCached`)
+  builds one slug → weeks map per build. An artist in a week's list is in
+  that week's playlist. Artists only heard before the weekly data starts
+  (February 2026) have no section.
 - The Amazon "CD's and Vinyl" affiliate callout was removed on 2026-12-01: it
   never earned anything.
 

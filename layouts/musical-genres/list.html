@@ -42,22 +42,19 @@
     {{- end }}
   </div>
 
-  {{- if and $weeks (eq $paginator.PageNumber 1) }}
-  {{- $playlists := dict -}}
-  {{- with hugo.Data.spotify -}}{{- with .playlists -}}{{- $playlists = .weeks | default dict -}}{{- end -}}{{- end }}
-  <section aria-labelledby="genre-weeks" class="mt-8 mx-2">
-    <h2 id="genre-weeks" class="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-neutral-600 dark:text-neutral-300">Weeks with {{ .Title }}</h2>
-    {{- $ctx := dict "termSlug" $termSlug "term" $name "playlists" $playlists }}
-    {{- partial "inline/genre-weeks.html" (merge $ctx (dict "weeks" (first 6 $weeks))) }}
-    {{- with after 6 $weeks }}
-    <details class="group mt-2">
-      <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden text-sm font-semibold text-emerald-800 dark:text-emerald-400 hover:underline">
-        <span class="group-open:hidden">Show {{ len . }} more week{{ if ne (len .) 1 }}s{{ end }}</span><span class="hidden group-open:inline">Show fewer</span>
-      </summary>
-      {{- partial "inline/genre-weeks.html" (merge $ctx (dict "weeks" .)) }}
-    </details>
-    {{- end }}
-  </section>
+  {{- if eq $paginator.PageNumber 1 }}
+  {{- $rows := slice -}}
+  {{- range $weeks -}}
+    {{- $plays := 0 -}}
+    {{- $wk := . -}}
+    {{- with index hugo.Data.spotify.weekly ($wk.Params.yearDataKey | string) -}}{{- with index . ($wk.Params.weekDataKey | string) -}}
+      {{- range .top_genres -}}{{- if eq (urlize .name) $termSlug -}}{{- $plays = .plays -}}{{- end -}}{{- end -}}
+    {{- end -}}{{- end -}}
+    {{- $rows = $rows | append (dict "page" $wk "plays" $plays) -}}
+  {{- end }}
+  <div class="mx-2">
+  {{- partial "listening-week-rows.html" (dict "rows" $rows "heading" (printf "Weeks with %s" .Title) "id" "genre-weeks" "playsLabel" (printf "%s plays" $name)) }}
+  </div>
   {{- end }}
 
   {{- with $artists }}
@@ -83,37 +80,4 @@
   </div>
   {{- end -}}
 </div>
-{{- end -}}
-
-{{- define "partials/inline/genre-weeks.html" -}}
-{{- $termSlug := .termSlug -}}
-{{- $term := .term -}}
-{{- $playlists := .playlists }}
-<ul class="mt-2 grid grid-cols-1 md:grid-cols-2 gap-2">
-  {{- range .weeks }}
-  {{- $key := .Params.weekDataKey | string -}}
-  {{- $plays := 0 -}}
-  {{- with index hugo.Data.spotify.weekly (.Params.yearDataKey | string) -}}{{- with index . $key -}}
-    {{- range .top_genres -}}{{- if eq (urlize .name) $termSlug -}}{{- $plays = .plays -}}{{- end -}}{{- end -}}
-  {{- end -}}{{- end -}}
-  {{- $url := "" -}}
-  {{- with index $playlists $key -}}{{- $url = .url | default "" -}}{{- end }}
-  <li class="wk-notch-md group/row relative flex items-center gap-3 px-4 py-3 bg-neutral-900 hover:bg-neutral-800 transition-colors">
-    <div class="flex-1 min-w-0">
-      <a href="{{ .RelPermalink }}" class="block font-bold text-white leading-snug group-hover/row:text-emerald-300 transition-colors before:absolute before:inset-0 before:content-['']">{{ .Title }}</a>
-      <p class="mt-0.5 text-[13px] tabular-nums text-neutral-300">
-        <span class="text-emerald-400 font-bold tracking-[0.12em]">{{ .Params.week }}</span>
-        {{- with $plays }} · <span class="font-bold text-white">{{ . }}</span> {{ $term }} play{{ if ne . 1 }}s{{ end }}{{ end }}
-      </p>
-    </div>
-    {{- with $url }}
-    <a href="{{ . }}" aria-label="Listen to the {{ $key }} playlist on Spotify"
-       class="wk-notch-sm relative z-10 shrink-0 inline-flex items-center gap-2 px-3.5 py-2
-              bg-emerald-500 hover:bg-emerald-400 text-neutral-950 text-sm font-bold transition-colors">
-      <i class="fab fa-spotify" aria-hidden="true"></i> Listen
-    </a>
-    {{- end }}
-  </li>
-  {{- end }}
-</ul>
 {{- end -}}

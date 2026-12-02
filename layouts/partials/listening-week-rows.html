@@ -1,0 +1,60 @@
+{{- /* "Weeks with X" on genre and artist pages: one dark notched row per
+       week, newest first, with X's plays that week and a Listen button for
+       the week's playlist when data/spotify/playlists.json has one. Six rows
+       show; the rest are in a native <details>, so every link is in the HTML.
+
+       Context (dict):
+         rows        slice of (dict "page" <weekly page> "plays" <int>), newest first
+         heading     the section heading text
+         id          the heading's id
+         playsLabel  what the count is, e.g. "jazz plays"; "plays" if omitted */ -}}
+{{- $rows := .rows -}}
+{{- $label := .playsLabel | default "plays" -}}
+{{- $playlists := dict -}}
+{{- with hugo.Data.spotify -}}{{- with .playlists -}}{{- $playlists = .weeks | default dict -}}{{- end -}}{{- end -}}
+{{- $ctx := dict "playlists" $playlists "label" $label -}}
+{{- with $rows }}
+<section aria-labelledby="{{ $.id }}" class="not-prose mt-8">
+  <h2 id="{{ $.id }}" class="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-neutral-600 dark:text-neutral-300">{{ $.heading }}</h2>
+  {{- partial "inline/listening-week-rows-list.html" (merge $ctx (dict "rows" (first 6 .))) }}
+  {{- with after 6 . }}
+  <details class="group mt-2">
+    <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden text-sm font-semibold text-emerald-800 dark:text-emerald-400 hover:underline">
+      <span class="group-open:hidden">Show {{ len . }} more week{{ if ne (len .) 1 }}s{{ end }}</span><span class="hidden group-open:inline">Show fewer</span>
+    </summary>
+    {{- partial "inline/listening-week-rows-list.html" (merge $ctx (dict "rows" .)) }}
+  </details>
+  {{- end }}
+</section>
+{{- end -}}
+
+{{- define "partials/inline/listening-week-rows-list.html" -}}
+{{- $playlists := .playlists -}}
+{{- $label := .label }}
+<ul class="mt-2 grid grid-cols-1 md:grid-cols-2 gap-2">
+  {{- range .rows }}
+  {{- $plays := .plays | default 0 -}}
+  {{- with .page }}
+  {{- $key := .Params.weekDataKey | string -}}
+  {{- $url := "" -}}
+  {{- with index $playlists $key -}}{{- $url = .url | default "" -}}{{- end }}
+  <li class="wk-notch-md group/row relative flex items-center gap-3 px-4 py-3 bg-neutral-900 hover:bg-neutral-800 transition-colors">
+    <div class="flex-1 min-w-0">
+      <a href="{{ .RelPermalink }}" class="block font-bold text-white leading-snug group-hover/row:text-emerald-300 transition-colors before:absolute before:inset-0 before:content-['']">{{ .Title }}</a>
+      <p class="mt-0.5 text-[13px] tabular-nums text-neutral-300">
+        <span class="text-emerald-400 font-bold tracking-[0.12em]">{{ .Params.week }}</span>
+        {{- with $plays }} · <span class="font-bold text-white">{{ . }}</span> {{ if eq . 1 }}{{ strings.TrimSuffix "s" $label }}{{ else }}{{ $label }}{{ end }}{{ end }}
+      </p>
+    </div>
+    {{- with $url }}
+    <a href="{{ . }}" aria-label="Listen to the {{ $key }} playlist on Spotify"
+       class="wk-notch-sm relative z-10 shrink-0 inline-flex items-center gap-2 px-3.5 py-2
+              bg-emerald-500 hover:bg-emerald-400 text-neutral-950 text-sm font-bold transition-colors">
+      <i class="fab fa-spotify" aria-hidden="true"></i> Listen
+    </a>
+    {{- end }}
+  </li>
+  {{- end }}
+  {{- end }}
+</ul>
+{{- end -}}

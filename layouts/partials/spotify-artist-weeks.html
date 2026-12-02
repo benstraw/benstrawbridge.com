@@ -1,0 +1,18 @@
+{{- /* Artist page slug → the weeks that artist was played in (unsorted; sort by "key"):
+       a slice of (dict "key" "2026-W48" "year" "2026" "plays" 107). Built from
+       each week's top_artists in data/spotify/weekly/, which lists every
+       artist played that week, so it also says which weekly playlists the
+       artist is in. Call with partialCached: it walks every week once per build. */ -}}
+{{- $s := newScratch -}}
+{{- $s.Set "m" dict -}}
+{{- range $year, $weeks := hugo.Data.spotify.weekly -}}
+  {{- range $key, $week := $weeks -}}
+    {{- range $a := $week.top_artists -}}
+      {{- with $a.slug -}}
+        {{- $list := index ($s.Get "m") . | default slice -}}
+        {{- $s.SetInMap "m" . ($list | append (dict "key" $key "year" $year "plays" $a.plays)) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $s.Get "m" -}}
