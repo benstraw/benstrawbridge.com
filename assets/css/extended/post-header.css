@@ -3,9 +3,10 @@
    panel with the date. Ben wanted posts to match the list pages instead
    (layouts/partials/content-header.html): a compact band, rounded on top
    only, with the title at 24px in the band's own text color (violet-950,
-   neutral-100 in dark), and a 36px icon. The date sits on the page just
-   below the band, with no panel. Only the look changes; the theme's markup
-   and the reading-panel grid (reading-panel.css) are untouched. */
+   neutral-100 in dark), and a 36px icon. The date sits inside the band,
+   under the title (chosen over the top of the white sheet). Only the look
+   changes; the theme's markup and the reading-panel grid
+   (reading-panel.css) are untouched. */
 
 .article-header-shell {
   border: 0;
@@ -42,9 +43,57 @@
   color: inherit;
 }
 
+/* The date. The theme puts it in .article-header-body, a sibling after the
+   band, and the band's gradient comes from site config classes that CSS
+   can't copy. So the shell becomes a one-column grid: the band spans both
+   rows and the date row is laid over the band's bottom padding. The band
+   is left with its normal padding when a page shows no date. */
+.article-header-shell:has(> .article-header-body) {
+  display: grid;
+}
+
+.article-header-shell:has(> .article-header-body) > .article-header-band {
+  grid-area: 1 / 1 / 3 / 2;
+  padding-bottom: 2.25rem;          /* room for the date row */
+}
+
 .article-header-body,
 :root.dark .article-header-body {
+  grid-area: 2 / 1 / 3 / 2;
+  align-self: end;
+  position: relative;               /* above the band */
   border: 0;
   background: transparent;
-  padding: 0.5rem 0.75rem 0;
+  /* Lined up with the title: band padding + icon + gap. */
+  padding: 0 0.75rem 0.75rem calc(0.75rem + 2.25rem + 0.5rem);
 }
+
+/* No icon: line up with the band's own padding. */
+.article-header-shell:not(:has(.article-header-icon)) > .article-header-body {
+  padding-left: 0.75rem;
+}
+
+.article-header-body .article-header-meta-item,
+.article-header-body .article-header-meta-icon,
+.article-header-body .article-header-meta-label {
+  color: inherit;
+}
+
+.article-header-body .article-header-meta {
+  gap: 0.25rem 1rem;
+  opacity: 0.85;
+}
+
+.article-header-body .article-header-meta-item {
+  gap: 0.4rem;
+}
+
+.article-header-body .article-header-meta-value {
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+/* The body sits outside the band, so it doesn't inherit the band's text
+   color: copy it (violet-950, neutral-100 in dark). */
+.article-header-body { color: #2e1065; }
+:root.dark .article-header-body { color: #f5f5f5; }

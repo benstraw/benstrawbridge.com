@@ -70,8 +70,10 @@ Where the sheet is, all in `reading-panel.css`, no template forked:
 restyles Ryder's `.article-header` on posts and other regular pages to match
 the list pages' `content-header.html`: a compact `p-3` band rounded on top,
 a 24px title and 36px icon in the band's own text color (violet-950, or
-neutral-100 in dark), and the date right under the band with no white panel.
-Only CSS; the theme's markup stays.
+neutral-100 in dark), and the date inside the band under the title, with no
+white panel. The theme renders the date in `.article-header-body` after the
+band, so the shell becomes a grid and the band spans the date's row. Only
+CSS; the theme's markup stays.
 
 If Ryder changes `single.html`'s grid or the list header markup, check these
 still match. The page color applies site-wide.
