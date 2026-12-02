@@ -1,0 +1,33 @@
+/* Main nav: the menu button until 1024px (2026-12-02). With Listening added
+   the main nav has six items. Between 768 and about 900px the theme's md+
+   horizontal row leaves the "Ben Strawbridge" wordmark too little room, and
+   it wraps onto two lines. So the phone menu (button and dropdown) stays
+   through the md range; lg and up get the theme's row.
+
+   Ryder's header.html hides the button with md:hidden and shows #nav-menu
+   with md:inline/md:relative; main.css makes .main-menu-ul a md:flex row.
+   This undoes those three for 768-1023px only. Alpine still toggles
+   #nav-menu's hidden/block classes. compact-header.css handles the compact
+   header (always a dropdown), so it's left out here. */
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  header:not(.compact-header) button[aria-controls="nav-menu"],
+  header:not(.compact-header) button[aria-label="Toggle Menu"] {
+    display: block;
+  }
+
+  header:not(.compact-header) #nav-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 0.25rem;
+  }
+  header:not(.compact-header) #nav-menu.hidden { display: none; }
+  header:not(.compact-header) #nav-menu.block { display: block; }
+
+  header:not(.compact-header) .main-menu-nav .main-menu-ul {
+    display: block;
+    box-shadow: 0 10px 25px -5px rgb(0 0 0 / .25);
+  }
+  header:not(.compact-header) .main-menu-nav .main-menu-ul > li { border-bottom-width: 1px; }
+  header:not(.compact-header) .main-menu-nav .main-menu-ul > li:last-child { border-bottom-width: 0; }
+}

@@ -6,6 +6,11 @@ hideAsideBar = true
 # The tagline under the wordmark, in the header and on OG cards. Set here
 # for this page and in the cascade for everything under it.
 logo_tagline = "MUSIC BRAIN"
+# In the main nav since 2026-12-02 (PR #171), after Trails and before Posts.
+[menu.main]
+  weight = 6
+  identifier = "listening"
+  name = "Listening"
 [cascade]
   logo_tagline = "MUSIC BRAIN"
   homeFeatureIcon = "fa-solid fa-headphones"

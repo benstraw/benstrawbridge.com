@@ -197,3 +197,14 @@ Ryder v0.5.3 supplies named share links, larger pagination targets, a header
 artwork partial and optional on-demand Leaflet. The site supplies the header
 picture and shares its image selection with the section OG cards. The trail
 list calls the same content header as other site lists.
+
+## Header menu breakpoint: `assets/css/extended/main-nav.css`
+
+Not a partial fork; a CSS override of the theme header's breakpoint. Since
+2026-12-02 the main nav has six items (Listening added). With six, the theme's
+md+ horizontal row squeezes the wordmark onto two lines between 768 and about
+900px. So the menu button and dropdown stay until 1024px, and lg and up get
+the theme's row. The rule undoes `md:hidden` on the button and `md:inline` on
+`#nav-menu` in `themes/ryder/layouts/partials/header.html`, and `md:flex` on
+`.main-menu-ul` in the theme's `main.css`. Recheck those three on a Ryder bump.
+If the menu shrinks back to five items, delete the file.
