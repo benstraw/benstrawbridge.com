@@ -5,3 +5,31 @@
 .compact-header .main-menu-nav .main-menu-ul > li:last-child { border-bottom-width: 0; }
 /* The dropdown sits over page content, so lift it off the page. */
 .compact-header .main-menu-nav .main-menu-ul { box-shadow: 0 10px 25px -5px rgb(0 0 0 / .25); }
+
+/* The dark bar on the compact listening pages: header-compact.html is its
+   top, listening-compact-hero.html its bottom. Together they make one
+   notched shape like the weekly hero (.wk-notch-lg in weekly.css): the top
+   right corner is cut on the header, the bottom left on the hero. The
+   header's dark fill is a clipped ::before layer, not a clip-path on the
+   block itself, because the menu dropdown inside it has to overflow. */
+.compact-bar-top {
+  position: relative;
+  isolation: isolate;
+}
+/* The ::before layer makes the bar its own stacking context, so lift the
+   whole header above the page, or the open menu draws under the hero. */
+.compact-header {
+  position: relative;
+  z-index: 40;
+}
+.compact-bar-top::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #171717;              /* neutral-900 */
+  clip-path: polygon(0 0, calc(100% - 28px) 0, 100% 28px, 100% 100%, 0 100%);
+}
+.compact-bar-bottom {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 28px 100%, 0 calc(100% - 28px));
+}

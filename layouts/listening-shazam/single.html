@@ -26,27 +26,13 @@
 {{- end -}}
 {{- with $buf -}}{{- $groups = $groups | append (dict "day" $cur "tracks" .) -}}{{- end -}}
 
-<div class="px-2 pt-6 pb-12 mx-auto max-w-xl">
+<div class="px-2 pb-12 mx-auto max-w-xl">
 
-  <a href="{{ relURL "/listening/" }}" class="inline-flex items-center gap-1.5 mb-4 text-sm font-semibold text-neutral-700 dark:text-neutral-300 hover:text-emerald-700 dark:hover:text-emerald-400">
-    <span aria-hidden="true">←</span> Listening
-  </a>
-
-  <header class="text-center">
-    <h1 class="text-3xl font-bold tracking-[-0.01em]">{{ .Title }}</h1>
-    <div class="mt-2 text-neutral-600 dark:text-neutral-300">{{ .Content }}</div>
-    {{- with $tracks }}
-    <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-300"><span class="font-bold tabular-nums">{{ len . }}</span> songs so far.</p>
-    {{- end }}
-    <div class="mt-5 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
-      {{- with $playlistURL }}
-      <a href="{{ . }}" class="wk-notch-md inline-flex items-center justify-center gap-2 px-5 py-3 bg-emerald-500 hover:bg-emerald-400 text-neutral-950 font-bold transition-colors">
-        <i class="fab fa-spotify text-lg" aria-hidden="true"></i> Play the playlist on Spotify
-      </a>
-      {{- end }}
-      <a href="{{ relURL "/listening/playlists/" }}" class="text-sm underline hover:text-emerald-700 dark:hover:text-emerald-400">Weekly playlists</a>
-    </div>
-  </header>
+  {{- $action := dict -}}
+  {{- with $playlistURL -}}
+    {{- $action = dict "label" "Play the playlist on Spotify" "url" . "icon" "fab fa-spotify" -}}
+  {{- end -}}
+  {{- partial "listening-compact-hero.html" (dict "page" . "action" $action) }}
 
   {{- with $groups }}
   <div class="mt-10 space-y-6">

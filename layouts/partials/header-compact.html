@@ -4,7 +4,10 @@
        header<headerType>.html.
 
        Just the wordmark and the menu toggle, at the same max-w-xl width and
-       px-2 gutter as the page column, with no header artwork. The toggle shows
+       px-2 gutter as the page column, with no header artwork. It is the top
+       of a dark bar (since 2026-12-02): neutral-900 with an emerald rule
+       under the wordmark row, continued with no gap by the page's
+       listening-compact-hero.html, which carries the title and the notch. The toggle shows
        at every width and the menu opens as a dropdown: the theme's horizontal
        md+ menu doesn't fit in this column. assets/css/extended/compact-header.css
        keeps the list vertical at md+.
@@ -13,7 +16,8 @@
        (themes/ryder/layouts/partials/header.html); keep them in step on a
        Ryder bump. */ -}}
 <header class="compact-header w-full">
-  <div class="mx-auto flex max-w-xl items-start gap-2 px-2 pt-4">
+  <div class="mx-auto max-w-xl px-2 pt-4">
+  <div class="compact-bar-top flex items-start gap-2 px-4 pt-4 pb-4">
     <div class="mr-auto min-w-0">
       {{- partial "logo.html" . -}}
     </div>
@@ -22,7 +26,7 @@
           type="button"
           aria-label="Toggle Menu"
           aria-controls="nav-menu"
-          class="relative z-50 cursor-pointer p-3 text-ryder-brand-700 bg-neutral-200 rounded-full"
+          class="relative z-50 cursor-pointer p-3 text-ryder-brand-700 bg-neutral-200 hover:bg-white rounded-full"
           @click="openMenu = ! openMenu">
           <div x-bind:class="openMenu ? 'hidden' : 'visible'" class="flex flex-col text-xs"><i class="size-8 text-2xl fas fa-bars"></i></div>
           <div x-bind:class="openMenu ? 'visible' : 'hidden'" class="flex flex-col text-xs"><i class="size-8 text-2xl fas fa-xmark"></i></div>
@@ -32,5 +36,7 @@
         {{- partial "menu.html" (dict "menuID" "main" "page" . "navClass" "main-menu-nav") -}}
       </div>
     </div>
+  </div>
+  <div class="h-0.5 bg-emerald-500/70" aria-hidden="true"></div>
   </div>
 </header>

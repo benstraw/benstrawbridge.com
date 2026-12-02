@@ -31,16 +31,9 @@
 {{- end -}}
 {{- $rows = sort $rows "id" "desc" -}}
 
-<div class="px-2 pt-6 pb-12 mx-auto max-w-xl">
+<div class="px-2 pb-12 mx-auto max-w-xl">
 
-  <a href="{{ relURL "/listening/" }}" class="inline-flex items-center gap-1.5 mb-4 text-sm font-semibold text-neutral-700 dark:text-neutral-300 hover:text-emerald-700 dark:hover:text-emerald-400">
-    <span aria-hidden="true">←</span> Listening
-  </a>
-
-  <header class="text-center">
-    <h1 class="text-3xl font-bold tracking-[-0.01em]">{{ .Title }}</h1>
-    <div class="mt-2 text-neutral-600 dark:text-neutral-300">{{ .Content }}</div>
-  </header>
+  {{- partial "listening-compact-hero.html" (dict "page" .) }}
 
   {{- with $rows -}}
   {{- $latest := index . 0 -}}
@@ -50,7 +43,7 @@
 
   {{/* ─── LATEST ─── */}}
   <section aria-labelledby="pl-latest" class="mt-8">
-    <h2 id="pl-latest" class="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-neutral-600 dark:text-neutral-300">Latest playlist</h2>
+    <h2 id="pl-latest" class="mb-3 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.18em] text-neutral-600 dark:text-neutral-300">Latest playlist<span class="h-px flex-1 bg-neutral-300 dark:bg-neutral-700" aria-hidden="true"></span></h2>
 
     <div class="wk-notch-lg relative overflow-hidden bg-neutral-900">
       {{- with $img.url -}}
@@ -118,7 +111,7 @@
        /listening/weekly/, where every card has its own Listen button. ─── */}}
   {{- with first 3 (after 1 .) }}
   <section aria-labelledby="pl-past" class="mt-10">
-    <h2 id="pl-past" class="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-neutral-600 dark:text-neutral-300">Past playlists</h2>
+    <h2 id="pl-past" class="mb-3 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.18em] text-neutral-600 dark:text-neutral-300">Past playlists<span class="h-px flex-1 bg-neutral-300 dark:bg-neutral-700" aria-hidden="true"></span></h2>
     <ul class="space-y-3">
       {{- range . }}
       {{- $w := .week }}

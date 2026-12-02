@@ -112,6 +112,17 @@ As of 2026-10-04: 940 artists, 7,354 total plays, weekly shards 2026-W07 →
   width; `assets/css/extended/compact-header.css` undoes the theme's md+
   horizontal row. The toggle copies Ryder's `header.html` markup, so check it
   on a Ryder bump.
+- **The dark bar** (since 2026-12-02). The compact header and the page's
+  title make one dark `neutral-900` block, notched like the weekly hero:
+  `header-compact.html` is the top (wordmark, menu, an emerald rule) and
+  `layouts/partials/listening-compact-hero.html` the bottom (a "← Listening"
+  pill, the `<h1>`, the intro and, on Shazam, the "Play the playlist on
+  Spotify" button). The corner cuts and the stacking fix are the
+  `compact-bar-*` rules in `compact-header.css`: the header's fill is a
+  clipped `::before`, because a clip-path on the block would cut off the
+  menu dropdown. Kept short on purpose; a kicker, stat chips and extra links
+  were tried and were too bulky. Section labels below it ("Latest playlist")
+  have a thin rule to their right.
 - The hub, `/listening/` (`layouts/listening/list.html`), shows short lists,
   each with a link to the full one: the 4 newest weeks (the first 2
   featured), the top 8 recent artists, the top 8 genres and the 6 newest

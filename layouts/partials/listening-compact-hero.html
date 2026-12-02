@@ -1,0 +1,29 @@
+{{- /* The lower part of the dark bar on the compact listening pages
+       (/listening/playlists/, /listening/shazam/). header-compact.html draws
+       the top (wordmark, menu, emerald rule); this continues it with no gap:
+       a back pill to /listening/, the page's <h1>, its intro and an optional
+       button. Kept short on purpose: a kicker, stat chips and extra links
+       were tried and read as too bulky. Together they are one notched shape like the
+       weekly hero: top right cut on the header, bottom left cut here
+       (compact-bar-* in assets/css/extended/compact-header.css).
+
+       Params:
+         page     the page
+         action   optional dict: label, url, icon (FA classes, optional);
+                  drawn as the notched emerald button */ -}}
+{{- $p := .page -}}
+<header class="compact-bar-bottom bg-neutral-900 px-4 pt-4 pb-5 text-white">
+  <a href="{{ relURL "/listening/" }}"
+     class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-sm font-semibold text-neutral-200 hover:bg-emerald-500 hover:text-neutral-950 transition-colors">
+    <span aria-hidden="true">←</span> Listening
+  </a>
+  <h1 class="mt-4 text-3xl font-bold tracking-[-0.01em] text-white">{{ $p.Title }}</h1>
+  {{- with $p.Content }}
+  <div class="mt-2 text-neutral-300">{{ . }}</div>
+  {{- end }}
+  {{- with .action }}
+  <a href="{{ .url }}" class="wk-notch-md mt-4 inline-flex items-center justify-center gap-2 px-5 py-3 bg-emerald-500 hover:bg-emerald-400 text-neutral-950 font-bold transition-colors">
+    {{- with .icon }}<i class="{{ . }} text-lg" aria-hidden="true"></i> {{ end }}{{ .label }}
+  </a>
+  {{- end }}
+</header>
