@@ -5,7 +5,7 @@
        docs/data/spotify-listening.md. */ -}}
 {{- $sz := dict -}}
 {{- with hugo.Data.spotify -}}{{- with .shazam -}}{{- $sz = . -}}{{- end -}}{{- end -}}
-{{- $tracks := $sz.tracks | default slice -}}
+{{- $tracks := partialCached "shazam-tracks.html" . -}}
 {{- $playlistURL := "" -}}
 {{- with $sz.playlist -}}{{- $playlistURL = .url | default "" -}}{{- end -}}
 {{- $slugs := partialCached "spotify-artist-id-slugs.html" . -}}

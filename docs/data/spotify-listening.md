@@ -184,6 +184,15 @@ copies it to `data/spotify/shazam.json` when it exists.
   `<time datetime>`. Each row links to the track on Spotify; the header links
   to the Shazam playlist and to `/listening/playlists/`. With no data it shows
   an empty state.
+- **Back-to-back repeats are dropped** (since 2026-12-02). The same track id
+  added twice in a row is a double tap or a Shazam glitch, seconds apart, not
+  a second Shazam. `layouts/partials/shazam-tracks.html` keeps the newest copy
+  and every list reads from it: the hub section, `/listening/shazam/`, the
+  weekly "Shazamed this week" section (through `shazam-week-tracks.html`) and
+  the playlists page's "+N new" counts. Those counts are recomputed from the
+  deduped list, so they can be lower than the garden's `shazam_added`, which
+  is only the fallback when `shazam.json` is missing. A song Shazamed again
+  later, after other songs, stays. The Spotify playlist itself is unchanged.
 - Rows come from `layouts/partials/shazam-track-row.html`. An artist links to
   `/listening/artists/<slug>/` only when its Spotify id is in `artists.json`
   (`spotify-artist-id-slugs.html`, called with `partialCached`); otherwise the

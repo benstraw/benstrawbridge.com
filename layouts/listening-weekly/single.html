@@ -206,18 +206,10 @@
   </div>
 
   {{- /* Shazamed this week: tracks from data/spotify/shazam.json (optional)
-         whose added_at date falls inside this week. Both are UTC, so a
-         plain string compare on YYYY-MM-DD matches the weekly
-         shazam_added count. Hidden when nothing was added. */ -}}
-  {{- $weekShazam := slice -}}
-  {{- with hugo.Data.spotify -}}{{- with .shazam -}}
-    {{- range .tracks -}}
-      {{- $day := substr (.added_at | default "") 0 10 -}}
-      {{- if and (ge $day $weekData.date_start) (le $day $weekData.date_end) -}}
-        {{- $weekShazam = $weekShazam | append . -}}
-      {{- end -}}
-    {{- end -}}
-  {{- end -}}{{- end -}}
+         added during this week (UTC), back-to-back repeats removed.
+         Hidden when nothing was added. */ -}}
+  {{- $ctx := dict "start" $weekData.date_start "end" $weekData.date_end -}}
+  {{- $weekShazam := partialCached "shazam-week-tracks.html" $ctx $ctx.start -}}
   {{- with $weekShazam }}
   {{- $slugs := partialCached "spotify-artist-id-slugs.html" $ }}
   <section class="mt-8" aria-labelledby="week-shazam">

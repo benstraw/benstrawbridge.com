@@ -16,7 +16,15 @@
         {{- /* Adaptor pages are built at lowercase paths (2026-w48); link the page itself. */ -}}
         {{- $weekURL := printf "/listening/weekly/%s/" (lower $weekId) -}}
         {{- with site.GetPage (printf "/listening/weekly/%s" $weekId) -}}{{- $weekURL = .RelPermalink -}}{{- end -}}
-        {{- $rows = $rows | append (dict "id" $weekId "week" $week "playlist" . "weekURL" $weekURL) -}}
+        {{- /* New Shazam songs that week: counted from shazam.json with
+               back-to-back repeats removed, so a double tap isn't counted
+               twice. The garden's shazam_added is the fallback without it. */ -}}
+        {{- $added := .shazam_added | default 0 -}}
+        {{- if partialCached "shazam-tracks.html" $ -}}
+          {{- $ctx := dict "start" $week.date_start "end" $week.date_end -}}
+          {{- $added = len (partialCached "shazam-week-tracks.html" $ctx $ctx.start) -}}
+        {{- end -}}
+        {{- $rows = $rows | append (dict "id" $weekId "week" $week "playlist" . "weekURL" $weekURL "shazamAdded" $added) -}}
       {{- end -}}
     {{- end -}}
   {{- end -}}
@@ -97,9 +105,9 @@
           <i class="fab fa-spotify text-xl" aria-hidden="true"></i> Listen on Spotify
         </a>
 
-        {{- if gt ($p.shazam_added | default 0) 0 }}
+        {{- if gt $latest.shazamAdded 0 }}
         <p class="mt-4 text-sm">
-          <a href="{{ relURL "/listening/shazam/" }}" class="text-emerald-400 hover:text-emerald-300 hover:underline">+{{ $p.shazam_added }} new on my Shazam list →</a>
+          <a href="{{ relURL "/listening/shazam/" }}" class="text-emerald-400 hover:text-emerald-300 hover:underline">+{{ $latest.shazamAdded }} new on my Shazam list →</a>
         </p>
         {{- end }}
       </div>
@@ -125,9 +133,9 @@
               · <span class="font-bold text-white">{{ $p.tracks }}</span> tracks
               · <a href="{{ .weekURL }}" class="relative underline hover:text-emerald-400">see the week</a>
             </p>
-            {{- if gt ($p.shazam_added | default 0) 0 }}
+            {{- if gt .shazamAdded 0 }}
             <p class="mt-1 text-[13px]">
-              <a href="{{ relURL "/listening/shazam/" }}" class="relative text-emerald-400 hover:underline">+{{ $p.shazam_added }} new on my Shazam list →</a>
+              <a href="{{ relURL "/listening/shazam/" }}" class="relative text-emerald-400 hover:underline">+{{ .shazamAdded }} new on my Shazam list →</a>
             </p>
             {{- end }}
           </div>

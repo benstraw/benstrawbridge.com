@@ -144,8 +144,7 @@
 
   {{- /* Recently Shazamed: data/spotify/shazam.json (optional, newest first).
          The section is hidden when the file is missing or has no tracks. */ -}}
-  {{- $shazamTracks := slice -}}
-  {{- with hugo.Data.spotify -}}{{- with .shazam -}}{{- $shazamTracks = .tracks | default slice -}}{{- end -}}{{- end -}}
+  {{- $shazamTracks := partialCached "shazam-tracks.html" . -}}
   {{- with $shazamTracks -}}
   {{- $slugs := partialCached "spotify-artist-id-slugs.html" $ -}}
   <section class="mt-8">

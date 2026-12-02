@@ -1,0 +1,16 @@
+{{- /* Tracks from data/spotify/shazam.json, newest added first, with
+       back-to-back repeats removed: the same track id added twice in a row
+       is a double tap or an app glitch, not a second Shazam. The newest copy
+       is kept. A track that comes back later, after something else, stays.
+       Returns an empty slice when the file is missing. Call with
+       partialCached; every Shazam list on the site uses it. */ -}}
+{{- $out := slice -}}
+{{- $prev := "" -}}
+{{- with hugo.Data.spotify -}}{{- with .shazam -}}
+  {{- range .tracks | default slice -}}
+    {{- $id := .id | default "" -}}
+    {{- if or (not $id) (ne $id $prev) -}}{{- $out = $out | append . -}}{{- end -}}
+    {{- $prev = $id -}}
+  {{- end -}}
+{{- end -}}{{- end -}}
+{{- return $out -}}
