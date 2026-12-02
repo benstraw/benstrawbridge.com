@@ -141,8 +141,13 @@ skipped.
 - `/listening/playlists/` (`layouts/listening-playlists/single.html`) joins
   `hugo.Data.spotify.weekly` with `playlists.weeks` by week key. Weeks with no
   playlist `url` are left out. The newest gets the large notched card with a
-  "Listen on Spotify" button; the rest are cream/green rows linking to Spotify
-  and to their `/listening/weekly/` page. The "+N new on my Shazam list"
+  "Listen on Spotify" button. The next 3 (`$recentCount`) are cream/green rows
+  linking to Spotify and to their `/listening/weekly/` page. Everything older
+  is an **Archive** of native `<details>` blocks, one per month the week starts
+  in, newest open, with one compact line per week. No Alpine, so every playlist
+  link is in the HTML whether a month is open or not. With the garden's 42
+  weeks (W07–W48, measured 2026-12-01) that cut the page from about 4,900px to
+  2,200px tall at desktop width. The "+N new on my Shazam list"
   line appears only when `shazam_added > 0` and links to
   [`/listening/shazam/`](#shazam).
 - Each weekly page's hero shows a "Listen on Spotify" button when that week
