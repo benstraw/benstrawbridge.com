@@ -1,5 +1,5 @@
 // The card Worker: a static-assets-only Worker serving the generated OG cards
-// for /listening/ and /musical-genres/ from .og-remote/ (not in git). Only the
+// for /listening/ (genres included) from .og-remote/ (not in git). Only the
 // site build and the card workflows fetch from it; visitors never do.
 // Deploy with `npm run og:remote:deploy`, never a bare `wrangler deploy`: the
 // script refuses a deploy that would delete live cards. See

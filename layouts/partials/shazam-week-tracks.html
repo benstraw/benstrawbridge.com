@@ -1,0 +1,11 @@
+{{- /* The deduped Shazam tracks added during one week. Context: dict with
+       "start" and "end" (YYYY-MM-DD, the week's date_start and date_end).
+       added_at and the ISO weeks are both UTC, so comparing the date part as
+       a string is exact. Call as
+       partialCached "shazam-week-tracks.html" $ctx $ctx.start */ -}}
+{{- $out := slice -}}
+{{- range partialCached "shazam-tracks.html" . -}}
+  {{- $day := substr (.added_at | default "") 0 10 -}}
+  {{- if and $day (ge $day $.start) (le $day $.end) -}}{{- $out = $out | append . -}}{{- end -}}
+{{- end -}}
+{{- return $out -}}

@@ -23,7 +23,7 @@
 */ -}}
 
 {{- /* Default to "tags"; on a taxonomy listing use that taxonomy. Same rule as
-       the theme, so /tags/ and /musical-genres/ both land here. */ -}}
+       the theme, so /tags/ and /listening/genres/ both land here. */ -}}
 {{- $taxonomy := "tags" }}
 {{- $isTaxonomyPage := eq .Page.Kind "taxonomy" }}
 {{- if $isTaxonomyPage }}
@@ -62,8 +62,9 @@
        for a tag cloud: at 1024px the chips wrap into a narrow left-aligned
        block with a river of dead space to its right. The cloud breaks out of
        that column — `left-1/2` plus `-translate-x-1/2` against a parent that is
-       itself centred in the viewport re-centres the child on the viewport — and
-       takes min(viewport, 80rem). The 1.5rem subtracted from 100vw is scrollbar
+       itself centered in the viewport re-centers the child on the viewport — and
+       takes the full viewport width, like the artist cloud on
+       /listening/artists/ (it was capped at 80rem until 2026-12-02). The 1.5rem subtracted from 100vw is scrollbar
        clearance; without it a classic (non-overlay) scrollbar turns the
        breakout into horizontal overflow.
 
@@ -76,10 +77,10 @@
        $isTaxonomyPage — so the in-post cloud keeps the theme's narrow,
        left-aligned layout. */ -}}
 {{- if $isTaxonomyPage }}
-<div x-data="taxonomyCloudSort" class="relative left-1/2 -translate-x-1/2 w-[min(100vw-1.5rem,80rem)]">
+<div x-data="taxonomyCloudSort" class="relative left-1/2 -translate-x-1/2 w-[calc(100vw-1.5rem)] px-2">
   <div x-cloak class="mb-4 flex items-center justify-center gap-2 text-sm">
     <span class="opacity-75">Sort by</span>
-    {{- $sortButton := "rounded-full border-2 border-ryder-accent-500 px-3 py-1 font-semibold no-underline focus:outline-none focus:ring-2 focus:ring-ryder-accent-300 aria-pressed:bg-ryder-accent-500 aria-pressed:border-ryder-accent-600 aria-pressed:text-white" }}
+    {{- $sortButton := "rounded-full border-2 border-ryder-accent-500 px-3 py-1 font-semibold no-underline focus:outline-none focus:ring-2 focus:ring-ryder-accent-300 aria-pressed:bg-ryder-accent-700 aria-pressed:border-ryder-accent-700 aria-pressed:text-white" }}
     <button type="button" @click="sortAlpha" :aria-pressed="isAlpha" aria-pressed="true"
             class="{{ $sortButton }}">A&ndash;Z</button>
     <button type="button" @click="sortCount" :aria-pressed="isCount" aria-pressed="false"
@@ -122,7 +123,10 @@
       {{- if (site.Params.colors | default dict).legacyAccents }}
         {{- $chipAccent = "border-yellow-500 hover:bg-yellow-500 hover:border-yellow-600 focus:ring-yellow-300" }}
       {{- end }}
-      {{- $classes := printf "py-2 px-4 rounded-full border-2 %s focus:outline-none focus:ring-2 no-underline inline-block text-center break-words " $chipAccent }}
+      {{- /* my-1: in the A–Z view the chips are inline-blocks in wrapped lines,
+             and a big chip's line box is only as tall as its text, so chips
+             on neighboring lines touched. The margin keeps a gap between them. */ -}}
+      {{- $classes := printf "my-1 py-2 px-4 rounded-full border-2 %s focus:outline-none focus:ring-2 no-underline inline-block text-center break-words " $chipAccent }}
 
       {{- with site.Param "twClasses.headerBackgroundFrameOuter" }}
         {{- $gradientClass = . }}
@@ -138,9 +142,24 @@
         {{- end }}
       {{- end }}
 
-      <a href="{{ printf "%s%s/%s" site.BaseURL $taxonomy ($name | urlize) }}"
-         class="tagcloud-item px-2 [order:var(--oc)]" style="--oc: {{ mul $tagCount -1 }}; font-size: min({{ $fontSize }}rem, 10vw);">
-         <span class="{{ $classes }} {{ $gradientClass }}">{{ $name }}<sup>{{ $tagCount }}</sup></span></a>
+      {{- /* The term page's own link. It used to be site.BaseURL plus the
+             taxonomy and slug: that pointed at production from `hugo server`
+             and a preview, dropped the trailing slash (a redirect per click),
+             and would miss a permalink change. */ -}}
+      {{- /* Genre chips are colored like the artist pills on /listening/artists/
+             (layouts/listening-artist/list.html): a hue from a hash of the
+             name, the same pastel style for every hue. The color carries no
+             meaning; it just tells neighbors apart. Other taxonomies keep the
+             theme's gradient chip. */ -}}
+      {{- $style := printf "--oc: %d; font-size: min(%vrem, 10vw);" (mul $tagCount -1) $fontSize }}
+      {{- $chip := printf "%s %s" $classes $gradientClass }}
+      {{- if eq $taxonomy "musical-genres" }}
+        {{- $style = printf "%s --h: %d;" $style (mod (hash.FNV32a $name) 360) }}
+        {{- $chip = "my-1 py-2 px-4 rounded-full no-underline inline-block text-center break-words ring-emerald-500 hover:ring-2 focus:outline-none focus-visible:ring-2 bg-[hsl(var(--h)_60%_90%)] text-[hsl(var(--h)_50%_22%)] dark:bg-[hsl(var(--h)_30%_22%)] dark:text-[hsl(var(--h)_70%_82%)]" }}
+      {{- end }}
+      <a href="{{ $taxonomyPage.Page.RelPermalink }}"
+         class="tagcloud-item px-2 [order:var(--oc)]" style="{{ $style | safeCSS }}">
+         <span class="{{ $chip }}">{{ $name }}<sup>{{ $tagCount }}</sup></span></a>
     {{- end }}
   {{- end }}
 {{- end }}

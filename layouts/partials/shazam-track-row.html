@@ -1,0 +1,37 @@
+{{- /* One track from data/spotify/shazam.json as a row linking to Spotify.
+       Params: track, slugs (from spotify-artist-id-slugs.html), showDate. */ -}}
+{{- $t := .track -}}
+{{- $slugs := .slugs | default dict -}}
+{{- $img := partial "spotify-image.html" (dict "images" $t.images "width" 64) -}}
+<li class="group relative flex items-center gap-3 py-2.5">
+  <div class="w-12 h-12 shrink-0 overflow-hidden bg-[#e6e0d1] dark:bg-[#2c3a35]">
+    {{- with $img.url -}}
+    <img src="{{ . }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="Cover of {{ $t.album }}" loading="lazy" decoding="async" class="w-full h-full object-cover">
+    {{- else -}}
+    <div class="w-full h-full flex items-center justify-center"><i class="fas fa-headphones text-xl text-[#4f4a3f] dark:text-[#b9c6bf]" aria-hidden="true"></i></div>
+    {{- end -}}
+  </div>
+  <div class="flex-1 min-w-0">
+    {{- if $t.url }}
+    <a href="{{ $t.url }}" class="block truncate py-0.5 font-semibold leading-snug text-[#14201c] dark:text-[#f0ece1] group-hover:text-emerald-700 dark:group-hover:text-emerald-400 before:absolute before:inset-0 before:content-['']"><span class="sr-only">Play on Spotify: </span>{{ $t.name }}</a>
+    {{- else }}
+    <span class="block truncate font-semibold leading-snug text-[#14201c] dark:text-[#f0ece1]">{{ $t.name }}</span>
+    {{- end }}
+    <p class="truncate leading-6 text-[13px] text-[#4f4a3f] dark:text-[#b9c6bf]">
+      {{- range $i, $a := $t.artists -}}
+        {{- if $i }}, {{ end -}}
+        {{- with index $slugs ($a.id | default "") -}}
+        <a href="{{ relURL (printf "/listening/artists/%s/" .) }}" class="relative py-1 underline decoration-emerald-600/60 dark:decoration-emerald-400/60 underline-offset-2 hover:text-emerald-700 dark:hover:text-emerald-400">{{ $a.name }}</a>
+        {{- else -}}
+        {{ $a.name }}
+        {{- end -}}
+      {{- end -}}
+      {{- with $t.album }} · <span class="italic">{{ . }}</span>{{ end -}}
+    </p>
+  </div>
+  {{- if .showDate }}
+  {{- with $t.added_at }}
+  <time datetime="{{ . }}" class="shrink-0 text-[13px] tabular-nums text-[#4f4a3f] dark:text-[#b9c6bf]">{{ ((time.AsTime .).UTC).Format "Jan 2" }}</time>
+  {{- end }}
+  {{- end }}
+</li>

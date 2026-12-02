@@ -2,9 +2,10 @@
 <div class="p-2 max-w-screen-lg mx-auto">
   <div class="grid grid-cols-1 md:grid-cols-12 gap-x-4">
 
-    <header class="w-full md:col-span-12 prose lg:prose-xl max-w-screen-lg dark:prose-invert">
-      <h1><i class="fab fa-spotify text-5xl text-emerald-500 align-middle pr-2"></i>{{ .Title }}</h1>
-    </header>
+    {{- /* The shared list header (gradient band, headphones icon from the
+           /listening/ cascade), like every other listening page. Spanned
+           across the grid in reading-panel.css. */}}
+    {{- partial "content-header.html" . }}
 
     <div class="p-4 md:col-span-10 prose max-w-max lg:prose-lg dark:prose-invert">
 
@@ -12,22 +13,34 @@
         <span class="bg-neutral-100 dark:bg-neutral-800 rounded-full px-3 py-1">
           <strong>{{ .Params.total_plays | int }}</strong> plays
         </span>
-        {{- with .Params.first_seen -}}
+        {{- /* Added and Last heard link to the week page whose date range holds
+               the day (ISO dates compare as strings). No covering week, no link. */ -}}
+        {{- $weeks := (site.GetPage "/listening/weekly").RegularPages -}}
+        {{- range slice (slice "Added" .Params.first_seen) (slice "Last heard" .Params.last_seen) -}}
+          {{- $label := index . 0 -}}
+          {{- $day := index . 1 -}}
+          {{- with $day -}}
+            {{- $week := false -}}
+            {{- range $weeks -}}
+              {{- if and (ge $day .Params.date_start) (le $day .Params.date_end) -}}{{- $week = . -}}{{- end -}}
+            {{- end -}}
+            {{- if $week -}}
+        <a href="{{ $week.RelPermalink }}" class="bg-neutral-100 dark:bg-neutral-800 hover:bg-emerald-100 dark:hover:bg-emerald-900 rounded-full px-3 py-1 no-underline" title="Week of {{ $week.Params.date_start }}">
+          {{ $label }} <strong>{{ $day }}</strong>
+        </a>
+            {{- else -}}
         <span class="bg-neutral-100 dark:bg-neutral-800 rounded-full px-3 py-1">
-          First heard <strong>{{ . }}</strong>
+          {{ $label }} <strong>{{ $day }}</strong>
         </span>
-        {{- end -}}
-        {{- with .Params.last_seen -}}
-        <span class="bg-neutral-100 dark:bg-neutral-800 rounded-full px-3 py-1">
-          Last heard <strong>{{ . }}</strong>
-        </span>
+            {{- end -}}
+          {{- end -}}
         {{- end -}}
       </div>
 
       {{- if .Params.musicalGenres -}}
       <ul class="not-prose flex flex-wrap gap-2 mb-4">
         {{- range .Params.musicalGenres -}}
-          {{ $link := relURL (print "/musical-genres/" (. | urlize)) }}
+          {{ $link := relURL (print "/listening/genres/" (. | urlize)) }}
           <li>
             <a href="{{ $link }}" class="bg-indigo-100 dark:bg-indigo-900 text-indigo-800 dark:text-indigo-200 rounded-full px-3 py-1 text-sm hover:underline">{{ . }}</a>
           </li>
@@ -39,33 +52,47 @@
         {{- $chosen := partial "spotify-image.html" (dict "images" . "width" 640) -}}
         {{- with $chosen.url -}}
         <figure class="not-prose">
-          <img src="{{ . }}" width="{{ $chosen.width }}" height="{{ $chosen.height }}" alt="{{ $.Title }}" class="rounded">
+          <img src="{{ . }}" width="{{ $chosen.width }}" height="{{ $chosen.height }}" alt="{{ $.Title }}" fetchpriority="high" class="rounded">
         </figure>
         {{- end -}}
       {{- end -}}
 
 
-      <h2>Spotify</h2>
+      <div class="mt-4">
       {{- partial "cta-button.html" (dict
         "button_type" "spotify"
         "button_label" .Title
         "button_href" .Params.spotifyUrl)
       -}}
+      </div>
 
       {{- with .Params.topTracks -}}
       <h2>Top Tracks</h2>
-      <ol class="not-prose space-y-1">
-        {{- range . -}}
-        <li class="flex items-start justify-between gap-4 text-sm py-1 border-b border-neutral-100 dark:border-neutral-800">
-          <div>
-            <a href="{{ .spotify_url }}" target="_blank" rel="noopener" class="hover:underline">{{ .name }}</a>
-            {{- with .album -}}<span class="block text-sm text-neutral-600 dark:text-neutral-300">{{ . }}</span>{{- end -}}
-          </div>
-          <span class="shrink-0 text-neutral-600 dark:text-neutral-300">{{ .plays }}×</span>
-        </li>
-        {{- end -}}
-      </ol>
+      {{- partial "inline/artist-tracks.html" (first 10 .) -}}
+      {{- with after 10 . }}
+      {{/* Native <details>, no Alpine: every track link is in the HTML. */}}
+      <details class="not-prose group mt-2">
+        <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden py-2 text-sm font-semibold text-emerald-800 dark:text-emerald-400 hover:underline">
+          <span class="group-open:hidden">Show {{ len . }} more track{{ if ne (len .) 1 }}s{{ end }}</span><span class="hidden group-open:inline">Show fewer</span>
+        </summary>
+        {{- partial "inline/artist-tracks.html" . -}}
+      </details>
+      {{- end }}
       {{- end -}}
+
+      {{- /* Every week this artist was played in, and so every weekly playlist
+             they're in. From the weekly data, not a taxonomy: see
+             partials/spotify-artist-weeks.html. */ -}}
+      {{- $slug := path.Base .Path -}}
+      {{- with index (partialCached "spotify-artist-weeks.html" .Site) $slug }}
+      {{- $rows := slice -}}
+      {{- range $w := sort . "key" "desc" -}}
+        {{- with site.GetPage (printf "/listening/weekly/%s" $w.key) -}}
+          {{- $rows = $rows | append (dict "page" . "plays" $w.plays) -}}
+        {{- end -}}
+      {{- end }}
+      {{- partial "listening-week-rows.html" (dict "rows" $rows "heading" (printf "Weeks with %s" $.Title) "id" "artist-weeks") }}
+      {{- end }}
 
     </div>
 
@@ -94,3 +121,17 @@
   </nav>
 </div>
 {{ end }}
+
+{{- define "partials/inline/artist-tracks.html" -}}
+<ol class="not-prose space-y-1">
+  {{- range . -}}
+  <li class="flex items-start justify-between gap-4 text-sm py-1 border-b border-neutral-100 dark:border-neutral-800">
+    <div>
+      <a href="{{ .spotify_url }}" target="_blank" rel="noopener" class="hover:underline">{{ .name }}</a>
+      {{- with .album -}}<span class="block text-sm text-neutral-600 dark:text-neutral-300">{{ . }}</span>{{- end -}}
+    </div>
+    <span class="shrink-0 text-neutral-600 dark:text-neutral-300">{{ .plays }}×</span>
+  </li>
+  {{- end -}}
+</ol>
+{{- end -}}

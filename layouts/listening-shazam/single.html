@@ -1,0 +1,64 @@
+{{ define "main" }}
+{{- /* Every track on Ben's Shazam playlist, newest added first, grouped by the
+       UTC date it was added (the same clock as the ISO weeks). Data:
+       data/spotify/shazam.json from obsidian-music-garden, optional. See
+       docs/data/spotify-listening.md. */ -}}
+{{- $sz := dict -}}
+{{- with hugo.Data.spotify -}}{{- with .shazam -}}{{- $sz = . -}}{{- end -}}{{- end -}}
+{{- $tracks := partialCached "shazam-tracks.html" . -}}
+{{- $playlistURL := "" -}}
+{{- with $sz.playlist -}}{{- $playlistURL = .url | default "" -}}{{- end -}}
+{{- $slugs := partialCached "spotify-artist-id-slugs.html" . -}}
+
+{{- /* Group consecutive tracks by day. The file is already newest first. */ -}}
+{{- $groups := slice -}}
+{{- $cur := "" -}}
+{{- $buf := slice -}}
+{{- range $tracks -}}
+  {{- $day := "" -}}
+  {{- with .added_at -}}{{- $day = ((time.AsTime .).UTC).Format "2006-01-02" -}}{{- end -}}
+  {{- if and $buf (ne $day $cur) -}}
+    {{- $groups = $groups | append (dict "day" $cur "tracks" $buf) -}}
+    {{- $buf = slice -}}
+  {{- end -}}
+  {{- $cur = $day -}}
+  {{- $buf = $buf | append . -}}
+{{- end -}}
+{{- with $buf -}}{{- $groups = $groups | append (dict "day" $cur "tracks" .) -}}{{- end -}}
+
+<div class="px-2 pb-12 mx-auto max-w-xl">
+
+  {{- $action := dict -}}
+  {{- with $playlistURL -}}
+    {{- $action = dict "label" "Play the playlist on Spotify" "url" . "icon" "fab fa-spotify" -}}
+  {{- end -}}
+  {{- partial "listening-compact-hero.html" (dict "page" . "action" $action "link" (dict "label" "Weekly playlists" "url" (relURL "/listening/playlists/"))) }}
+
+  {{- with $groups }}
+  <div class="mt-10 space-y-6">
+    {{- range . }}
+    <section class="wk-notch-md bg-[#f5f1e8] dark:bg-[#1b2723] px-5 pt-4 pb-2">
+      <h2 class="text-sm font-bold uppercase tracking-[0.18em] text-emerald-800 dark:text-emerald-400">
+        {{- with .day }}<time datetime="{{ . }}">{{ (time.AsTime .).Format "Jan 2, 2006" }}</time>{{ else }}Date unknown{{ end -}}
+      </h2>
+      <ol class="mt-1 divide-y divide-[#e2dbc9] dark:divide-[#2c3a35]">
+        {{- range .tracks }}
+        {{- partial "shazam-track-row.html" (dict "track" . "slugs" $slugs "showDate" false) }}
+        {{- end }}
+      </ol>
+    </section>
+    {{- end }}
+  </div>
+  {{- else }}
+  <p class="wk-notch-md mt-8 px-5 py-6 text-center bg-[#f5f1e8] dark:bg-[#1b2723] text-[#4f4a3f] dark:text-[#b9c6bf]">
+    No Shazam songs here yet. They arrive with the Monday sync.
+  </p>
+  {{- end }}
+
+  <p class="mt-10 text-center text-sm text-neutral-600 dark:text-neutral-300">
+    Made by <a href="https://github.com/benstraw/obsidian-music-garden" class="underline">Obsidian Music Garden</a>.
+    More in <a href="{{ relURL "/listening/" }}" class="underline">Listening</a>.
+  </p>
+
+</div>
+{{ end }}

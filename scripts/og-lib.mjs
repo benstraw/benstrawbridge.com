@@ -8,9 +8,10 @@ export const RENDERER_VERSION = 1;
 
 // Sections whose cards are generated from data rather than authored, change on
 // every Spotify sync, and are served from the card Worker instead of git
-// (docs/seo/og-cards.md#remote-cards). The /musical-genres/ terms report
-// section "listening" (layouts/partials/og-card/card.html), so this one entry
-// covers both /listening/ and /musical-genres/.
+// (docs/seo/og-cards.md#remote-cards). The genre terms (the musical-genres
+// taxonomy, at /listening/genres/ since 2026-12-02) report section
+// "listening" (layouts/partials/og-card/card.html), so this one entry covers
+// every listening and genre card.
 export const REMOTE_SECTIONS = Object.freeze(['listening']);
 
 export function isRemoteSection(section) {
@@ -110,7 +111,7 @@ export function outputRelative(canonical) {
   const normalized = normalizeCanonical(canonical);
   if (normalized === '/') return 'home.jpg';
   // Canonicals are URL paths, so non-ASCII slugs arrive percent-encoded
-  // (/musical-genres/kay%C5%8Dkyoku/). Name the file with the decoded path:
+  // (/listening/genres/kay%C5%8Dkyoku/). Name the file with the decoded path:
   // a request for the encoded URL is decoded before the file lookup, so a file
   // literally named kay%C5%8Dkyoku.jpg is never found (it 404ed until
   // 2026-11-29). get-featured-image.html decodes the same way.

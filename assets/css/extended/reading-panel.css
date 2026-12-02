@@ -59,7 +59,11 @@
 }
 
 /* Artist pages put the content in md:col-span-10; widen it to the full row
-   so the sheet lines up with the header. */
+   so the sheet lines up with the header. The header (content-header.html)
+   spans the row too. */
+.grid > header:not(.article-header) {
+  grid-column: 1 / -1;
+}
 .grid > header:not(.article-header) + .prose {
   grid-column: 1 / -1;
   max-width: none;   /* the template's max-w-max shrank it to its content */

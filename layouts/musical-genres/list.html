@@ -1,32 +1,85 @@
 {{- define "main" -}}
+  {{- /* Home » Listening (» Genres): see partials/utils/genre-crumbs.html.
+         Same markup and spot as the theme's trail (baseof.html). */ -}}
+  <div class="mx-auto max-w-screen-lg px-3 md:px-8 lg:px-12">
+    <nav aria-label="breadcrumb" class="flex items-center justify-between pt-3">
+      <ol class="flex space-x-2 ml-2">
+        <li><a href="{{ site.Home.RelPermalink }}" class="text-md">Home</a></li>
+        {{- range partial "utils/genre-crumbs.html" . }}
+        <li>
+          <i class="text-base fa-solid fa-angles-right" aria-hidden="true"></i>
+          <a href="{{ .page.RelPermalink }}" class="text-md">{{ .name }}</a>
+        </li>
+        {{- end }}
+      </ol>
+    </nav>
+  </div>
 <div class="p-2 max-w-screen-lg mx-auto">
   {{- partial "content-header.html" . -}}
-  <div class="mt-2 prose w-full max-w-max-screen-xl min-w-full lg:prose-lg dark:prose-invert">
+
+  {{- if eq .Kind "term" -}}
+  {{- /* A genre's pages are its artists (content/listening/artists/) and the
+         weeks it was among the top genres (content/listening/weekly/). The
+         weeks are listed on page 1 only; the artists are paginated. */ -}}
+  {{- $artists := where .Pages "Type" "listening-artist" -}}
+  {{- $weeks := (where .Pages "Type" "listening-weekly").ByDate.Reverse -}}
+  {{- $termSlug := urlize .Title -}}
+  {{- /* Hugo title-cases term titles ("Jazz", "Uk Garage"). Mid-sentence, use
+         the genre as Spotify spells it, taken from a page that carries it. */ -}}
+  {{- $name := lower .Title -}}
+  {{- with index .Pages 0 -}}
+    {{- range index .Params "musical-genres" -}}{{- if eq (urlize .) $termSlug -}}{{- $name = . -}}{{- end -}}{{- end -}}
+  {{- end -}}
+  {{- /* Paginate once, before anything reads .Paginator: Hugo fixes the
+         paginated set on first use. Weeks are left out of it. */ -}}
+  {{- /* Artists most played first, across all pages; ties keep Hugo's default
+         (alphabetical) order. Until 2026-12-01 each page of 24 was taken
+         alphabetically and then flipped by an empty lastmod sort. */ -}}
+  {{- $paginator := .Paginate (sort (where .Pages "Type" "ne" "listening-weekly") "Params.total_plays" "desc") -}}
+
+  {{- /* Intro: a written description if one exists, else a sentence built
+         from the most played artists. data/spotify/genre_descriptions.json is
+         optional and doesn't exist yet: { "<genre-slug>": "Text." }. */ -}}
+  {{- $written := "" -}}
+  {{- with hugo.Data.spotify -}}{{- with .genre_descriptions -}}{{- $written = index . $termSlug | default "" -}}{{- end -}}{{- end }}
+  <div class="mt-2 prose w-full max-w-none lg:prose-lg dark:prose-invert">
     {{- .Content -}}
-    {{- if eq .Kind "term" -}}
-    <blockquote>To learn more about {{ .Title }} music, you can search for CD's and Vinyl on Amazon Music. </blockquote>
-    {{- $button_href := (printf "https://www.amazon.com/s?k=%s" .Title) -}}
-    {{- $button_href = add $button_href "&rh=n%3A301668%2Cp_n_availability%3A-1&tag=benstrawbridge-spot-20&linkCode=osi" -}}
-    {{- $cta_opts := (dict 
-      "button_label" (printf "%s CD's and Vinyl" .Title)
-      "button_icon" "fab fa-amazon mr-2"
-      "button_href" $button_href
-      "page" .) }}
-    {{- partial "cta-button.html" $cta_opts }}
-    {{- end -}}
+    {{- if $written }}
+    <p>{{ $written | markdownify }}</p>
+    {{- else }}
+    {{- $top := first 3 (sort $artists "Params.total_plays" "desc") -}}
+    {{- $counts := slice -}}
+    {{- with len $artists -}}{{- $counts = $counts | append (printf "%d artist%s" . (cond (eq . 1) "" "s")) -}}{{- end -}}
+    {{- with len $weeks -}}{{- $counts = $counts | append (printf "%d week%s" . (cond (eq . 1) "" "s")) -}}{{- end }}
+    <p>
+      {{- with $top }}Most played here:
+        {{- range $i, $a := . }}{{ if $i }},{{ end }} <a href="{{ $a.RelPermalink }}">{{ $a.Title }}</a>{{ end }}.
+      {{- end }}
+      {{- with $counts }} {{ delimit . " and " }} of my listening {{ cond (eq (add (len $artists) (len $weeks)) 1) "falls" "fall" }} under {{ $name }}.{{ end -}}
+    </p>
+    {{- end }}
   </div>
-  {{- if eq .Kind "taxonomy" -}}
-  <div class="m-2">
-    {{- partial "taxonomy-cloud.html" . -}}
+
+  {{- if eq $paginator.PageNumber 1 }}
+  {{- $rows := slice -}}
+  {{- range $weeks -}}
+    {{- $plays := 0 -}}
+    {{- $wk := . -}}
+    {{- with index hugo.Data.spotify.weekly ($wk.Params.yearDataKey | string) -}}{{- with index . ($wk.Params.weekDataKey | string) -}}
+      {{- range .top_genres -}}{{- if eq (urlize .name) $termSlug -}}{{- $plays = .plays -}}{{- end -}}{{- end -}}
+    {{- end -}}{{- end -}}
+    {{- $rows = $rows | append (dict "page" $wk "plays" $plays) -}}
+  {{- end }}
+  <div class="mx-2">
+  {{- partial "listening-week-rows.html" (dict "rows" $rows "heading" (printf "Weeks with %s" .Title) "id" "genre-weeks" "playsLabel" (printf "%s plays" $name)) }}
   </div>
-  {{- else }}
+  {{- end }}
+
+  {{- with $artists }}
+  <h2 class="mt-10 mx-2 mb-3 text-sm font-bold uppercase tracking-[0.18em] text-neutral-600 dark:text-neutral-300">Artists</h2>
+  {{- end }}
   <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6 m-2">
-    {{- $myCollection := .Pages -}}
-    {{- if eq .Params.listRecursive true -}}
-      {{- $myCollection = .RegularPagesRecursive -}}
-    {{- end -}}
-    {{- $paginator := .Paginate ($myCollection) -}}
-    {{- range $paginator.Pages.ByLastmod.Reverse -}}
+    {{- range $paginator.Pages -}}
       {{- if eq .Type "listening-artist" -}}
         {{- partial "card-artist.html" . -}}
       {{- else -}}
@@ -35,6 +88,14 @@
     {{- end -}}
   </div>
   {{- template "_internal/pagination.html" . -}}
+
+  {{- else -}}
+  <div class="mt-2 prose w-full max-w-none lg:prose-lg dark:prose-invert">
+    {{- .Content -}}
+  </div>
+  <div class="m-2">
+    {{- partial "taxonomy-cloud.html" . -}}
+  </div>
   {{- end -}}
 </div>
 {{- end -}}

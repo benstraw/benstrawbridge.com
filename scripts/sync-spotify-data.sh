@@ -32,6 +32,22 @@ rsync -av --delete --exclude "${CURRENT_WEEK}.json" \
 echo "Syncing genres.json..."
 cp "${GARDEN_DIR}/data/genres.json" "${SPOTIFY_DATA}/genres.json"
 
+# Sync the weekly playlist index (one public Spotify playlist per finished
+# week, created by the garden). Optional: /listening/playlists/ shows an empty
+# state until the garden has written it.
+if [[ -f "${GARDEN_DIR}/data/playlists.json" ]]; then
+  echo "Syncing playlists.json..."
+  cp "${GARDEN_DIR}/data/playlists.json" "${SPOTIFY_DATA}/playlists.json"
+fi
+
+# Sync Ben's Shazam playlist (tracks newest added first). Optional: the
+# Shazam section on /listening/ and /listening/shazam/ hide or show an empty
+# state without it.
+if [[ -f "${GARDEN_DIR}/data/shazam.json" ]]; then
+  echo "Syncing shazam.json..."
+  cp "${GARDEN_DIR}/data/shazam.json" "${SPOTIFY_DATA}/shazam.json"
+fi
+
 # Preserve June 2024 snapshot on first run
 if [[ -f "${SPOTIFY_DATA}/topArtists_first.json" && ! -f "${SPOTIFY_DATA}/snapshot-2024-06.json" ]]; then
   echo "Creating snapshot-2024-06.json from topArtists_first.json..."

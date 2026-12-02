@@ -12,18 +12,17 @@ tags = ["musical-genres"]
 # The tagline under the wordmark, in the header and on OG cards. Set here
 # for this page and in the cascade for everything under it.
 logo_tagline = "MUSIC BRAIN"
+# The theme's breadcrumbs (visible and BreadcrumbList) would read "Home »
+# Musical Genres": Hugo puts a taxonomy under home whatever its URL. The genre
+# layout and head/schema-extra.html draw Home » Listening » Genres instead
+# (partials/utils/genre-crumbs.html).
+showBreadCrumbs = false
 [cascade]
+  showBreadCrumbs = false
   logo_tagline = "MUSIC BRAIN"
   sectionTitle = "Benstraw's Music Brain"
   homeFeatureIcon = "fa-solid fa-headphones"
   featured_image = "musical-genre_featured.webp"
 +++
-  {{< picture
-    alt="Lights coming up"
-    overlay="images/bs_full_wordmark.png"
-    src="musical-genre_featured.webp"
-    title="Lights coming up on Dead and Company at the Fabulous Forum in 2023"
-  >}}
-
-  {{< font-awesome "fab fa-spotify text-7xl mr-2 text-emerald-500 inline-block align-middle max-w-16 fill-current" >}} Every musical genre in my recent tracks. This page was generated with the Spotify API , please read our [full disclosure on our use of this data]({{< relref "/fineprint/spotify-data-use-disclosure" >}}).
+Every musical genre in my recent tracks, sized by how many artists and weeks carry it. This page was generated with the Spotify API; please read our [full disclosure on our use of this data]({{< relref "/fineprint/spotify-data-use-disclosure" >}}).
 <!--more-->

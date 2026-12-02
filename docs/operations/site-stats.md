@@ -21,7 +21,7 @@ Pages by section (leaf pages, pagers excluded):
 | Section | Pages |
 | --- | --- |
 | `/listening/artists/` | 940 |
-| `/musical-genres/` terms | 516 |
+| `/listening/genres/` terms (was `/musical-genres/`) | 516 |
 | `/tags/` terms | 275 |
 | `/links/` entries | 135 (noindex) |
 | `/projects/` (incl. 12 recipes) | 48 |

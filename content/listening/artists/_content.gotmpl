@@ -1,12 +1,15 @@
-{{/* logo_tagline is set here because pages from a content adaptor don't get
-     the [cascade] in content/listening/_index.md. Keep it in step with that
-     file. It is the tagline under the wordmark, in the header and on OG cards. */}}
+{{/* logo_tagline and homeFeatureIcon are set here because pages from a
+     content adaptor don't get the [cascade] in content/listening/_index.md.
+     Keep them in step with that file. logo_tagline is the tagline under the
+     wordmark, in the header and on OG cards; homeFeatureIcon is the icon in
+     the page header band (content-header.html); sectionTitle is the <title>
+     suffix (since 2026-12-02; it was "Ben Strawbridge"). */}}
 {{/* TODO: artist pages have no "dates" key set, so they sort to the bottom of the home feed.
      Fix: derive date from $artist.last_seen and pass "dates" (dict "date" $date) in $page. */}}
 {{ $artists := hugo.Data.spotify.artists }}
 {{/* Append-only: every genre each artist has ever carried on this site, kept
      by scripts/aggregate_spotify.py. Spotify re-tags artists, and a genre that
-     no artist carries any more would lose its /musical-genres/ page and 404.
+     no artist carries any more would lose its /listening/genres/ page and 404.
      So each page's terms are its current genres plus its retired ones.
      See docs/data/spotify-listening.md "Genre pages never drop out". */}}
 {{ $genreHistory := hugo.Data.spotify.genre_history | default dict }}
@@ -85,6 +88,8 @@
   {{ $params := dict
     "hideAsideBar" true
     "logo_tagline" "MUSIC BRAIN"
+    "homeFeatureIcon" "fa-solid fa-headphones"
+    "sectionTitle" "Benstraw's Music Brain"
     "musicalGenres" $allGenres
     "musical-genres" $allGenres
     "total_plays" $artist.total_plays

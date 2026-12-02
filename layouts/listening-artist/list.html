@@ -27,13 +27,12 @@
 {{ $maxFontM := 1.5 }}
 <div x-data="artistCloud">
   <div class="p-2 max-w-screen-lg mx-auto">
-  <header class="prose lg:prose-xl dark:prose-invert">
-    <h1 class="flex items-center">
-      <i class="fab fa-spotify text-4xl text-emerald-500 mr-3"></i>
-      {{ .Title }}
-    </h1>
+  {{- /* The standard list header and reading-panel sheet, like
+         /listening/ (content-header.html + reading-panel.css). */ -}}
+  {{- partial "content-header.html" . }}
+  <div class="mt-4 prose max-w-none lg:prose-lg dark:prose-invert">
     {{ .Content }}
-  </header>
+  </div>
 
   {{- $btn := "rounded-full border-2 border-emerald-500 px-3 py-1 font-semibold focus:outline-none focus:ring-2 focus:ring-emerald-300 aria-pressed:bg-emerald-500 aria-pressed:text-white" }}
   <div x-cloak class="mt-4 flex flex-wrap items-center justify-center gap-3 text-sm">

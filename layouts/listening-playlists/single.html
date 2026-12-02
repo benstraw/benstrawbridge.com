@@ -1,0 +1,162 @@
+{{ define "main" }}
+{{- /* Weekly Spotify playlists, latest first. Joins the week summaries in
+       data/spotify/weekly/ with data/spotify/playlists.json, which
+       obsidian-music-garden writes and scripts/sync-spotify-data.sh copies.
+       The file is optional: without it, or with no week that has a playlist
+       url, the page shows an empty state. See docs/data/spotify-listening.md. */ -}}
+{{- $pl := dict -}}
+{{- with hugo.Data.spotify -}}{{- with .playlists -}}{{- $pl = . -}}{{- end -}}{{- end -}}
+{{- $plWeeks := $pl.weeks | default dict -}}
+
+{{- $rows := slice -}}
+{{- range $year, $weeks := hugo.Data.spotify.weekly -}}
+  {{- range $weekId, $week := $weeks -}}
+    {{- with index $plWeeks $weekId -}}
+      {{- if .url -}}
+        {{- /* Adaptor pages are built at lowercase paths (2026-w48); link the page itself. */ -}}
+        {{- $weekURL := printf "/listening/weekly/%s/" (lower $weekId) -}}
+        {{- with site.GetPage (printf "/listening/weekly/%s" $weekId) -}}{{- $weekURL = .RelPermalink -}}{{- end -}}
+        {{- /* New Shazam songs that week: counted from shazam.json with
+               back-to-back repeats removed, so a double tap isn't counted
+               twice. The garden's shazam_added is the fallback without it. */ -}}
+        {{- $added := .shazam_added | default 0 -}}
+        {{- if partialCached "shazam-tracks.html" $ -}}
+          {{- $ctx := dict "start" $week.date_start "end" $week.date_end -}}
+          {{- $added = len (partialCached "shazam-week-tracks.html" $ctx $ctx.start) -}}
+        {{- end -}}
+        {{- $rows = $rows | append (dict "id" $weekId "week" $week "playlist" . "weekURL" $weekURL "shazamAdded" $added) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $rows = sort $rows "id" "desc" -}}
+
+<div class="px-2 pb-12 mx-auto max-w-xl">
+
+  {{- partial "listening-compact-hero.html" (dict "page" . "link" (dict "label" "My Shazam list" "url" (relURL "/listening/shazam/"))) }}
+
+  {{- with $rows -}}
+  {{- $latest := index . 0 -}}
+  {{- $w := $latest.week -}}
+  {{- $p := $latest.playlist -}}
+  {{- $img := partial "spotify-image.html" (dict "images" $w.topArtistImages "width" 640) -}}
+
+  {{/* ─── LATEST ─── */}}
+  <section aria-labelledby="pl-latest" class="mt-8">
+    <h2 id="pl-latest" class="mb-3 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.18em] text-neutral-600 dark:text-neutral-300">Latest playlist<span class="h-px flex-1 bg-neutral-300 dark:bg-neutral-700" aria-hidden="true"></span></h2>
+
+    <div class="wk-notch-lg relative overflow-hidden bg-neutral-900">
+      {{- with $img.url -}}
+      <div class="absolute right-0 top-0 bottom-0 w-1/2 pointer-events-none select-none">
+        <img src="{{ . }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="" fetchpriority="high" class="w-full h-full object-cover object-top">
+        <div class="absolute inset-0 bg-gradient-to-r from-neutral-900 via-neutral-900/60 to-neutral-900/10"></div>
+      </div>
+      {{- end -}}
+
+      <div class="absolute right-4 bottom-0 leading-none font-bold text-white select-none pointer-events-none tabular-nums"
+           style="font-size: clamp(72px, 22vw, 132px); opacity: 0.045;" aria-hidden="true">
+        {{- printf "%02d" ($w.week_num | int) -}}
+      </div>
+
+      <div class="relative z-10 px-6 md:px-8 py-7">
+        <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+          <span class="text-emerald-400 text-sm font-bold uppercase tracking-[0.18em]">{{ $w.week }}</span>
+          <span class="text-neutral-300 text-sm">{{ (time.AsTime $w.date_start).Format "Jan 2" }} – {{ (time.AsTime $w.date_end).Format "Jan 2" }}</span>
+        </div>
+        <p class="mt-2 text-white text-2xl md:text-3xl font-bold leading-snug">{{ $w.title }}</p>
+        <p class="mt-1 text-neutral-300 text-sm">
+          <span class="font-bold text-white tabular-nums">{{ $p.tracks }}</span> tracks
+          · <a href="{{ $latest.weekURL }}" class="underline hover:text-emerald-400 transition-colors">see the week</a>
+        </p>
+
+        {{- /* The week's top 3 artists with play bars, as on the featured weekly
+               cards (card-weekly.html). */ -}}
+        {{- with first 3 ($w.top_artists | default slice) }}
+        {{- $max := (index . 0).plays | default 1 }}
+        <ol class="mt-5 space-y-2.5 max-w-sm">
+          {{- range . }}
+          {{- $pct := 0 -}}
+          {{- if gt $max 0 -}}{{- $pct = div (mul .plays 100) $max -}}{{- end }}
+          <li class="flex items-center gap-3 text-sm">
+            <span class="flex-1 min-w-0 break-words">
+              {{- with .slug }}<a href="{{ relURL (printf "/listening/artists/%s/" .) }}" class="text-neutral-100 hover:text-emerald-400 transition-colors">{{ end }}
+              {{- .name -}}
+              {{- with .slug }}</a>{{ end -}}
+            </span>
+            <span class="relative block w-20 sm:w-28 h-[3px] shrink-0 bg-white/10">
+              <span class="absolute inset-y-0 left-0 bg-emerald-400" style="width: {{ $pct }}%"></span>
+            </span>
+            <span class="w-10 shrink-0 text-right tabular-nums text-neutral-300">{{ .plays }}×</span>
+          </li>
+          {{- end }}
+        </ol>
+        {{- end }}
+
+        <a href="{{ $p.url }}"
+           class="wk-notch-md mt-6 flex items-center justify-center gap-2 w-full px-5 py-4
+                  bg-emerald-500 hover:bg-emerald-400 text-neutral-950 text-lg font-bold transition-colors">
+          <i class="fab fa-spotify text-xl" aria-hidden="true"></i> Listen on Spotify
+        </a>
+
+        {{- if gt $latest.shazamAdded 0 }}
+        <p class="mt-4 text-sm">
+          <a href="{{ relURL "/listening/shazam/" }}" class="text-emerald-400 hover:text-emerald-300 hover:underline">+{{ $latest.shazamAdded }} new on my Shazam list →</a>
+        </p>
+        {{- end }}
+      </div>
+    </div>
+  </section>
+
+  {{/* ─── PAST: the 3 weeks after the latest. Everything older is on
+       /listening/weekly/, where every card has its own Listen button. ─── */}}
+  {{- with first 3 (after 1 .) }}
+  <section aria-labelledby="pl-past" class="mt-10">
+    <h2 id="pl-past" class="mb-3 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.18em] text-neutral-600 dark:text-neutral-300">Past playlists<span class="h-px flex-1 bg-neutral-300 dark:bg-neutral-700" aria-hidden="true"></span></h2>
+    <ul class="space-y-3">
+      {{- range . }}
+      {{- $w := .week }}
+      {{- $p := .playlist }}
+      <li class="wk-notch-md group relative px-5 py-4 bg-neutral-900 hover:bg-neutral-800 transition-colors">
+        <div class="flex items-center gap-3">
+          <div class="flex-1 min-w-0">
+            <a href="{{ $p.url }}"
+               class="block font-bold text-white leading-snug group-hover:text-emerald-300 transition-colors before:absolute before:inset-0 before:content-['']"><span class="sr-only">Play on Spotify: </span>{{ $w.title }}</a>
+            <p class="mt-0.5 text-[13px] tabular-nums text-neutral-300">
+              <span class="text-emerald-400 font-bold tracking-[0.12em]">{{ $w.week }}</span>
+              · <span class="font-bold text-white">{{ $p.tracks }}</span> tracks
+              · <a href="{{ .weekURL }}" class="relative underline hover:text-emerald-400">see the week</a>
+            </p>
+            {{- if gt .shazamAdded 0 }}
+            <p class="mt-1 text-[13px]">
+              <a href="{{ relURL "/listening/shazam/" }}" class="relative text-emerald-400 hover:underline">+{{ .shazamAdded }} new on my Shazam list →</a>
+            </p>
+            {{- end }}
+          </div>
+          <span class="shrink-0 text-emerald-400 text-lg group-hover:translate-x-0.5 transition-transform" aria-hidden="true">→</span>
+        </div>
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+
+  <a href="{{ relURL "/listening/weekly/" }}"
+     class="wk-notch-md mt-8 flex items-center justify-center gap-2 w-full px-5 py-5
+            bg-neutral-900 hover:bg-neutral-800 text-white text-lg font-bold transition-colors">
+    See every past week <span class="text-emerald-400" aria-hidden="true">→</span>
+  </a>
+
+  {{- else -}}
+  <p class="wk-notch-md mt-8 px-5 py-6 text-center bg-[#f5f1e8] dark:bg-[#1b2723] text-[#4f4a3f] dark:text-[#b9c6bf]">
+    No playlists yet. The first one arrives with the Monday sync after a week ends.
+    Meanwhile, browse <a href="{{ relURL "/listening/weekly/" }}" class="underline">every week of listening</a>.
+  </p>
+  {{- end -}}
+
+  <p class="mt-10 text-center text-sm text-neutral-600 dark:text-neutral-300">
+    Made by <a href="https://github.com/benstraw/obsidian-music-garden" class="underline">Obsidian Music Garden</a>.
+    More in <a href="{{ relURL "/listening/" }}" class="underline">Listening</a>.
+  </p>
+
+</div>
+{{ end }}

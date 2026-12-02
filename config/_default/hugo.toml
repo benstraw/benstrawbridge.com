@@ -109,8 +109,9 @@ logo_firstWord = 'Ben'
   # links and stays reachable. A taxonomy absent from this table, or set to 1,
   # gets the theme's behaviour: every term.
   #
-  # 2 removes the 243 one-artist genres — 47% of the 512 — which are Spotify's
-  # hyper-specific tail and were crowding out the genres that carry weight.
+  # 2 removes the one-page genres — 250 of the 575 on 2026-12-01 — which are
+  # Spotify's hyper-specific tail and were crowding out the genres that carry
+  # weight. A page is an artist or a week (see the footer note below).
   # /tags/ is deliberately not listed: its cloud still shows everything.
   [params.taxonomyCloud.minCount]
     "musical-genres" = 2
@@ -136,10 +137,12 @@ logo_firstWord = 'Ben'
   [[params.footer.taxonomies]]
     name = "musical-genres"
     title = "Musical Genres"
-    # 34 = every genre with 16+ artists. Clean caps nearby: 39 (15+), 33 (17+),
-    # 29 (19+) — see the table in docs/theme/ryder-forks.md.
+    # A genre's count is its artists plus the weeks it was a top genre in
+    # (weekly pages carry musical-genres terms since 2026-12-01).
+    # 32 = every genre with 24+ pages. Clean caps nearby: 38 (23+), 30 (25+),
+    # 28 (28+) — see the table in docs/theme/ryder-forks.md.
     minCount = 10
-    maxTerms = 34
+    maxTerms = 32
   # Meta descriptions for taxonomy TERM pages (Ryder v0.5.0+). Keyed by the
   # taxonomy's SINGULAR name, as declared in [taxonomies]. Without these, every
   # term page falls through to params.description above — 819 pages sharing one
@@ -183,6 +186,16 @@ logo_firstWord = 'Ben'
   musical-genre = 'musical-genres'
   tag = 'tags'
   category = 'categories'
+# The genre taxonomy lives inside the listening section's URLs (since
+# 2026-12-02; it was /musical-genres/). Only the URLs moved: the taxonomy,
+# its content/musical-genres/ folder, its layouts and every
+# .Section == "musical-genres" check are unchanged. The old URLs 301 here
+# from static/_redirects.
+[permalinks]
+  [permalinks.taxonomy]
+    musical-genres = '/listening/genres/'
+  [permalinks.term]
+    musical-genres = '/listening/genres/:slug/'
 [menu]
 [[menu.recipes]]
     name = 'Why?'

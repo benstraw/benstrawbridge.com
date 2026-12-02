@@ -22,12 +22,18 @@ not templates — several are decided by fallback chains.
   meta tag. `/tags/` itself keeps the site description by design.
 - **Generated pages set their own descriptions.** The artist adaptor
   (`content/listening/artists/_content.gotmpl`) sets one explicitly because the
-  page body read "1 plays" on artists heard once.
+  page body read "1 plays" on artists heard once. The weekly adaptor does too
+  (since 2026-12-02): "Benstraw's Music Brain, <dates>:" then plays,
+  artists, the top artist and up to three genres, within 160 characters. Its body alone was a 40-character "190 plays
+  · Top artist: X".
 - **`params.titleShort` ("Ben Strawbridge") is the `<title>` suffix.** Precedence:
   per-page `sectionTitle` → `titleShort` → `site.Title` (34 chars, truncated
   nearly every SERP title). Only `listening` and `musical-genres` ("Benstraw's
   Music Brain") and `trails` ("benstrawbridge.com") set a different
-  `sectionTitle`. One equal to `titleShort` is redundant.
+  `sectionTitle`. One equal to `titleShort` is redundant. Pages from content
+  adapters (artists, weeks) don't get a section cascade, so their adapters
+  set it themselves (since 2026-12-02; until then they ended in
+  "| Ben Strawbridge").
 - **One `<h1>` per page, and it's the page title, never the wordmark.** Ryder
   v0.5.0 made the wordmark a `<span>`; `showHomeTitle = true` renders the home
   title as `<h1>` (unset it and the home page has no heading). Measured: 2,158
@@ -55,7 +61,11 @@ not templates — several are decided by fallback chains.
   articles; a section `[[cascade]]` did not reach adapter pages on Hugo 0.167.
   Measured 2026-11-29: 1,093 `WebPage`, 881 `CollectionPage`, 69 `BlogPosting`.
   Per-page extras (trail `TouristTrip`, etc.) are in
-  `layouts/partials/head/schema-extra.html`. Validate with Google's Rich
+  `layouts/partials/head/schema-extra.html`. That file also emits the
+  BreadcrumbList for pages that hide the visible trail (`showBreadCrumbs =
+  false`, which drops the theme's) but set `schemaBreadcrumbs = true`: the
+  playlists and Shazam pages, whose compact header has a "← Listening" link
+  instead. Validate with Google's Rich
   Results test after changing it.
 - **`/llms.txt`** is a home output format (`LLMSTxt`). Keep it in
   `[outputs] home` — outputs aren't inherited from the theme.
@@ -70,7 +80,10 @@ not templates — several are decided by fallback chains.
   used to paginate 24 per page (pages 1–40). Rules in `static/_redirects` send
   `page/1/` to `/listening/artists/` and every other `page/:n/` to
   `/listening/a-z/`. Don't remove them when "cleaning up" the redirects file.
-- **`/musical-genres/<genre>/` pages never drop out once published.** Spotify
+- **Genre pages never move or drop out once published.** They live at
+  `/listening/genres/<genre>/` (the `musical-genres` taxonomy, remapped by
+  `[permalinks]` in `hugo.toml` on 2026-12-02); `/musical-genres/*` 301s
+  there via `static/_redirects`. Keep those rules for good. Spotify
   re-tags artists (E-40 went from "west coast rap" to "west coast hip hop"),
   which used to delete the old genre's term page and turn ranked URLs into 404s
   (`/musical-genres/west-coast-rap/` had 142 impressions in 180 days when it

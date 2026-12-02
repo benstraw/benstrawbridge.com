@@ -1,0 +1,38 @@
+{{- /* The lower part of the dark bar on the compact listening pages
+       (/listening/playlists/, /listening/shazam/). header-compact.html draws
+       the top (wordmark, menu, emerald rule); this continues it with no gap:
+       a back pill to /listening/, the page's <h1>, its intro and an optional
+       button. Kept short on purpose: a kicker, stat chips and extra links
+       were tried and read as too bulky. Together they are one notched shape like the
+       weekly hero: top right cut on the header, bottom left cut here
+       (compact-bar-* in assets/css/extended/compact-header.css).
+
+       Params:
+         page     the page
+         action   optional dict: label, url, icon (FA classes, optional);
+                  drawn as the notched emerald button
+         link     optional dict: label, url; a quiet text link beside it,
+                  used for the playlists <-> Shazam cross-link */ -}}
+{{- $p := .page -}}
+<header class="compact-bar-bottom bg-neutral-900 px-4 pt-4 pb-5 text-white">
+  <a href="{{ relURL "/listening/" }}"
+     class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1.5 text-sm font-semibold text-neutral-200 hover:bg-emerald-500 hover:text-neutral-950 transition-colors">
+    <span aria-hidden="true">←</span> Listening
+  </a>
+  <h1 class="mt-4 text-3xl font-bold tracking-[-0.01em] text-white">{{ $p.Title }}</h1>
+  {{- with $p.Content }}
+  <div class="mt-2 text-neutral-300">{{ . }}</div>
+  {{- end }}
+  {{- if or .action .link }}
+  <div class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3">
+    {{- with .action }}
+    <a href="{{ .url }}" class="wk-notch-md inline-flex items-center justify-center gap-2 px-5 py-3 bg-emerald-500 hover:bg-emerald-400 text-neutral-950 font-bold transition-colors">
+      {{- with .icon }}<i class="{{ . }} text-lg" aria-hidden="true"></i> {{ end }}{{ .label }}
+    </a>
+    {{- end }}
+    {{- with .link }}
+    <a href="{{ .url }}" class="py-1 text-sm font-semibold text-neutral-200 underline decoration-emerald-400/60 underline-offset-4 hover:text-emerald-300">{{ .label }} <span aria-hidden="true">→</span></a>
+    {{- end }}
+  </div>
+  {{- end }}
+</header>

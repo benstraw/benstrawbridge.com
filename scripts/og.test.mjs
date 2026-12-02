@@ -24,8 +24,8 @@ test('canonical paths and outputs are deterministic', () => {
   assert.equal(normalizeCanonical('https://example.com/posts/example/'), '/posts/example/');
   assert.equal(outputRelative('/'), 'home.jpg');
   assert.equal(outputRelative('/posts/example/'), 'posts/example.jpg');
-  assert.equal(outputRelative('/musical-genres/kay%C5%8Dkyoku/'), 'musical-genres/kayōkyoku.jpg');
-  assert.equal(outputRelative('/musical-genres/musique-concr%C3%A8te/'), 'musical-genres/musique-concrète.jpg');
+  assert.equal(outputRelative('/listening/genres/kay%C5%8Dkyoku/'), 'listening/genres/kayōkyoku.jpg');
+  assert.equal(outputRelative('/listening/genres/musique-concr%C3%A8te/'), 'listening/genres/musique-concrète.jpg');
 });
 
 test('layout selection follows image shape', () => {
@@ -38,7 +38,7 @@ test('layout selection follows image shape', () => {
 test('eligibility includes authored and generated music while honoring exclusions', () => {
   assert.equal(isEligibleCard({ filePath: 'posts/a/index.md', canonical: '/posts/a/' }), true);
   assert.equal(isEligibleCard({ type: 'listening-weekly', canonical: '/listening/weekly/2026-w01/' }), true);
-  assert.equal(isEligibleCard({ kind: 'term', section: 'musical-genres', canonical: '/musical-genres/rock/' }), true);
+  assert.equal(isEligibleCard({ kind: 'term', section: 'musical-genres', canonical: '/listening/genres/rock/' }), true);
   assert.equal(isEligibleCard({ filePath: 'posts/test/a.md', canonical: '/posts/test/a/' }), false);
   assert.equal(isEligibleCard({ filePath: 'posts/a.md', canonical: '/posts/a/', ogGenerate: false }), false);
   assert.equal(isEligibleCard({ filePath: 'posts/a.md', canonical: '/posts/a/', ogImage: 'custom.jpg' }), false);
@@ -102,7 +102,7 @@ test('local runs skip remote sections and --remote runs only remote sections', (
   assert.equal(remote.remote, true);
   assert.equal(remote.force, true);
   const artist = { canonical: '/listening/artists/e-40/', section: 'listening' };
-  const genre = { canonical: '/musical-genres/west-coast-rap/', section: 'listening' };
+  const genre = { canonical: '/listening/genres/west-coast-rap/', section: 'listening' };
   const post = { canonical: '/posts/a/', section: 'posts' };
   assert.equal(matchesFilters(artist, local), false);
   assert.equal(matchesFilters(genre, local), false);

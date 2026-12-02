@@ -1,8 +1,12 @@
 {{- $page := . -}}
 {{- $featured := false -}}
+{{- $level := 3 -}}
 {{- if reflect.IsMap . -}}
   {{- $page = .page -}}
   {{- $featured = .featured | default false -}}
+  {{- /* The card title's heading level: 3 under a section h2 (the hub, the
+         home module), 2 straight under the page h1 (/listening/weekly/). */ -}}
+  {{- $level = .headingLevel | default 3 -}}
 {{- end -}}
 {{- with $page -}}
 
@@ -24,6 +28,13 @@
 {{- $maxPlays := 1 -}}
 {{- with $topArtists -}}{{- $maxPlays = (index . 0).plays | default 1 -}}{{- end -}}
 
+{{- /* This week's Spotify playlist, if obsidian-music-garden made one
+       (data/spotify/playlists.json, optional). */ -}}
+{{- $playlistURL := "" -}}
+{{- with hugo.Data.spotify -}}{{- with .playlists -}}{{- with .weeks -}}
+  {{- with index . ($page.Params.weekDataKey | string) -}}{{- $playlistURL = .url | default "" -}}{{- end -}}
+{{- end -}}{{- end -}}{{- end -}}
+
 {{- $topArtistName := .Params.topArtistName -}}
 {{- $topArtistSlug := "" -}}
 {{- with $weekData.top_artists -}}{{- $topArtistSlug = (index . 0).slug -}}{{- end -}}
@@ -36,97 +47,116 @@
   {{- end -}}
 {{- end -}}
 
+{{- $weekNum := "" -}}
+{{- with $weekData.week_num -}}{{- $weekNum = printf "%02d" (. | int) -}}{{- end -}}
+
+{{- /* Styled after the weekly page's hero (listening-weekly/single.html): a
+       notched dark panel, the top artist on the right fading into it, and a
+       faint week number behind. Compact cards show the essentials; featured
+       ones (the first two in a grid, the home module) also show the top three
+       artists once the cell is 28rem wide. See assets/css/extended/weekly.css. */ -}}
 <div class="weekly-cell{{ if $featured }} weekly-feature{{ end }}">
-<article class="weekly-card group relative flex flex-col h-full
-                bg-[#f5f1e8] dark:bg-[#1b2723]
-                border border-[#dcd5c4] dark:border-[#2c3a35]
-                hover:border-emerald-600 dark:hover:border-emerald-400 transition-colors">
+{{- /* Compact cards are a shade lighter, with less shade over the photo,
+       so a grid of them doesn't read as a wall of black. Featured cards keep
+       the hero's neutral-900. */ -}}
+{{- $panel := cond $featured "bg-neutral-900" "bg-neutral-800" -}}
+{{- $shade := cond $featured "from-neutral-900 via-neutral-900/60 to-neutral-900/10" "from-neutral-800 via-neutral-800/25 to-transparent" }}
+<article class="weekly-card wk-notch-md group relative flex flex-col h-full overflow-hidden {{ $panel }} text-neutral-300">
 
-  {{/* ─── Image panel: full-width band when stacked, left 38% in the sleeve ─── */}}
-  <div class="w-full h-[148px] shrink-0 overflow-hidden bg-[#e6e0d1] dark:bg-[#2c3a35] weekly-cover">
-    {{- with $img.url -}}
-    <img src="{{ . }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="{{ $topArtistName }}" loading="lazy" decoding="async"
+  {{- with $img.url }}
+  <div class="weekly-cover absolute right-0 top-0 bottom-0 w-1/2 pointer-events-none select-none">
+    <img src="{{ . }}" width="{{ $img.width }}" height="{{ $img.height }}" alt="" loading="lazy" decoding="async"
          class="w-full h-full object-cover object-top">
-    {{- else -}}
-    <div class="w-full h-full flex items-center justify-center">
-      <i class="fab fa-spotify text-4xl text-emerald-600 dark:text-emerald-400"></i>
-    </div>
-    {{- end -}}
+    <div class="absolute inset-0 bg-gradient-to-r {{ $shade }}"></div>
   </div>
+  {{- else }}
+  <div class="absolute right-6 top-6 pointer-events-none select-none text-white/10" aria-hidden="true">
+    <i class="fas fa-headphones text-6xl"></i>
+  </div>
+  {{- end }}
 
-  <div class="flex-1 min-w-0 flex flex-col gap-1.5 p-4 weekly-copy">
+  {{- with $weekNum }}
+  <div class="weekly-num absolute right-3 bottom-0 leading-none font-bold text-white tabular-nums select-none pointer-events-none" aria-hidden="true">{{ . }}</div>
+  {{- end }}
+
+  <div class="weekly-copy relative z-10 flex-1 min-w-0 flex flex-col gap-2 p-5">
 
     {{/* ─── Week code + date range ─── */}}
-    <div class="flex items-center gap-2 min-w-0">
-      <i class="fab fa-spotify text-emerald-600 dark:text-emerald-400 text-sm shrink-0 weekly-detail"></i>
-      <span class="text-[13px] font-bold uppercase tracking-[0.18em] text-emerald-800 dark:text-emerald-400">{{ .Params.week }}</span>
-      {{- with $dates -}}
-      <span class="text-[13px] text-[#5f594c] dark:text-[#b9c6bf] truncate weekly-detail">{{ . }}</span>
-      {{- end -}}
+    <div class="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+      <span class="text-[13px] font-bold uppercase tracking-[0.18em] text-emerald-400">{{ .Params.week }}</span>
+      {{- with $dates }}
+      <span class="text-[13px] text-neutral-300">{{ . }}</span>
+      {{- end }}
     </div>
 
-    <h3 class="text-[15px] font-bold tracking-[-0.01em] text-[#14201c] dark:text-[#f0ece1] leading-snug weekly-title">
-      <a href="{{ .RelPermalink }}" class="before:absolute before:inset-0 before:content-['']">{{ .Title }}</a>
-    </h3>
+    <h{{ $level }} class="weekly-title text-lg font-bold leading-snug text-white">
+      <a href="{{ .RelPermalink }}" class="before:absolute before:inset-0 before:content-[''] group-hover:text-emerald-300 transition-colors">{{ .Title }}</a>
+    </h{{ $level }}>
 
-    {{/* ─── Stacked: date · top artist ─── */}}
-    <p class="text-[13px] text-[#5f594c] dark:text-[#b9c6bf] break-words weekly-summary">
-      {{- with $dates }}{{ . }}{{ end -}}
-      {{- with $topArtistName }}{{ with $dates }} · {{ end }}<span class="font-semibold text-[#4a5c54] dark:text-[#b9c6bf]">{{ . }}</span>{{ end -}}
-    </p>
-
-    {{/* ─── Sleeve: top artist + top 3 artist bars ─── */}}
-    {{- with $topArtistName -}}
-    <p class="text-[13px] text-[#4f4a3f] dark:text-[#b9c6bf] weekly-detail">
-      Top artist
+    {{- with $topArtistName }}
+    <p class="weekly-summary text-[13px] text-neutral-300">
+      Top artist:
       {{- with $topArtistSlug }}
       <a href="{{ relURL (printf "/listening/artists/%s/" .) }}"
-         class="relative font-bold text-[#14201c] dark:text-[#f0ece1] hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">{{ $topArtistName }}</a>
+         class="relative font-semibold text-neutral-100 hover:text-emerald-400 transition-colors">{{ $topArtistName }}</a>
       {{- else }}
-      <span class="font-bold text-[#14201c] dark:text-[#f0ece1]">{{ . }}</span>
+      <span class="font-semibold text-neutral-100">{{ . }}</span>
       {{- end }}
     </p>
-    {{- end -}}
+    {{- end }}
 
-    {{- with $topArtists -}}
-    <ol class="space-y-2 mt-0.5 weekly-detail">
-      {{- range . -}}
+    {{/* ─── Featured only: the top 3 artists with play bars ─── */}}
+    {{- with $topArtists }}
+    <ol class="weekly-detail space-y-2 mt-1 max-w-xs">
+      {{- range . }}
       {{- $pct := 0 -}}
-      {{- if gt $maxPlays 0 -}}{{- $pct = div (mul .plays 100) $maxPlays -}}{{- end -}}
+      {{- if gt $maxPlays 0 -}}{{- $pct = div (mul .plays 100) $maxPlays -}}{{- end }}
       <li class="flex items-center gap-3 text-[12px]">
-        <span class="flex-1 min-w-0 break-words text-[#4a5c54] dark:text-[#b9c6bf]">{{ .name }}</span>
-        <span class="relative block w-24 h-[3px] shrink-0 bg-[#e2dbc9] dark:bg-[#2c3a35]">
-          <span class="absolute inset-y-0 left-0 bg-emerald-600 dark:bg-emerald-400" style="width: {{ $pct }}%"></span>
+        <span class="flex-1 min-w-0 break-words text-neutral-300">{{ .name }}</span>
+        <span class="relative block w-20 h-[3px] shrink-0 bg-white/10">
+          <span class="absolute inset-y-0 left-0 bg-emerald-400" style="width: {{ $pct }}%"></span>
         </span>
-        <span class="w-8 shrink-0 text-right tabular-nums text-[#4f4a3f] dark:text-[#b9c6bf]">{{ .plays }}×</span>
+        <span class="w-8 shrink-0 text-right tabular-nums text-neutral-300">{{ .plays }}×</span>
       </li>
-      {{- end -}}
+      {{- end }}
     </ol>
-    {{- end -}}
+    {{- end }}
 
-    {{/* ─── Pinned bottom: genre chips + stats rail ─── */}}
-    <div class="mt-auto">
-      {{- with $topGenres -}}
-      <div class="flex flex-wrap gap-1.5">
-        {{- range $i, $g := . -}}
-        <a href="{{ relURL (printf "/musical-genres/%s/" ($g.name | urlize)) }}"
-           class="relative {{ if ge $i 2 }}weekly-detail {{ end }}text-[12px] text-[#4a5c54] dark:text-[#b9c6bf]
-                  border border-[#d3cbb8] dark:border-[#2c3a35] rounded-full px-2.5 py-0.5
-                  hover:border-emerald-600 dark:hover:border-emerald-400 transition-colors">{{ $g.name }}</a>
-        {{- end -}}
-      </div>
-      {{- end -}}
+    {{/* ─── Genre chips ─── */}}
+    {{- with $topGenres }}
+    <div class="flex flex-wrap gap-1.5 mt-1">
+      {{- range $i, $g := . }}
+      <a href="{{ relURL (printf "/listening/genres/%s/" ($g.name | urlize)) }}"
+         class="relative {{ if ge $i 2 }}weekly-detail {{ end }}text-[12px] bg-white/10 hover:bg-emerald-500/30 text-neutral-300 hover:text-white
+                rounded-full px-2.5 py-0.5 transition-colors">{{ $g.name }}</a>
+      {{- end }}
+    </div>
+    {{- end }}
 
-      <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mt-3 pt-3 border-t border-[#e2dbc9] dark:border-[#2c3a35]
-                  text-[13px] tabular-nums text-[#4f4a3f] dark:text-[#b9c6bf]">
-        <span><span class="font-bold text-[#14201c] dark:text-[#f0ece1]">{{ .Params.total_plays }}</span> plays</span>
-        <span aria-hidden="true">·</span>
-        <span><span class="font-bold text-[#14201c] dark:text-[#f0ece1]">{{ .Params.unique_artists }}</span> artists</span>
-        {{- if gt $trackCount 0 -}}
-        <span aria-hidden="true">·</span>
-        <span><span class="font-bold text-[#14201c] dark:text-[#f0ece1]">{{ $trackCount }}</span> tracks</span>
-        {{- end -}}
+    {{/* ─── Pinned bottom: stats + Listen ─── */}}
+    <div class="mt-auto pt-4 border-t border-white/10 flex flex-wrap items-end gap-x-5 gap-y-3">
+      <div>
+        <div class="text-white text-2xl font-bold tabular-nums leading-none">{{ .Params.total_plays }}</div>
+        <div class="text-neutral-300 text-[11px] uppercase tracking-widest mt-1">plays</div>
       </div>
+      <div>
+        <div class="text-white text-2xl font-bold tabular-nums leading-none">{{ .Params.unique_artists }}</div>
+        <div class="text-neutral-300 text-[11px] uppercase tracking-widest mt-1">artists</div>
+      </div>
+      {{- if gt $trackCount 0 }}
+      <div>
+        <div class="text-white text-2xl font-bold tabular-nums leading-none">{{ $trackCount }}</div>
+        <div class="text-neutral-300 text-[11px] uppercase tracking-widest mt-1">tracks</div>
+      </div>
+      {{- end }}
+      {{- with $playlistURL }}
+      {{/* relative z-10 lifts it above the title's stretched link. */}}
+      <a href="{{ . }}" aria-label="Listen to the {{ $page.Params.week }} playlist on Spotify"
+         class="wk-notch-sm relative z-10 ml-auto inline-flex items-center gap-2 px-4 py-2
+                bg-emerald-500 hover:bg-emerald-400 text-neutral-950 font-bold transition-colors">
+        <i class="fab fa-spotify" aria-hidden="true"></i> Listen
+      </a>
+      {{- end }}
     </div>
 
   </div>

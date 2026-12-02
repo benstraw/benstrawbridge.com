@@ -7,7 +7,7 @@ page**. Cards live in two places:
 | Cards | Where | How many (2026-11-29) |
 | --- | --- | --- |
 | Authored pages: posts, projects, trails, recipes, section and taxonomy pages | Committed under `assets/images/og/generated/`, tracked in `manifest.json` there | 74 files, 6.8 MB |
-| `/listening/` and `/musical-genres/` (section `listening`) | Not in git. Served by the **card Worker** and downloaded by every site build ([below](#remote-cards)) | 1,673 files, 129 MB |
+| `/listening/`, genres included (section `listening`) | Not in git. Served by the **card Worker** and downloaded by every site build ([below](#remote-cards)) | 1,673 files, 129 MB |
 
 Both publish at the same URL, `/images/og/generated/<path>.jpg`.
 
@@ -86,7 +86,7 @@ weekly sync / og-cards.yml (GitHub Actions)
 
 - **Which sections:** `REMOTE_SECTIONS` in `scripts/og-lib.mjs`, currently
   `listening`. Genre terms report section `listening`
-  (`layouts/partials/og-card/card.html`), so it covers `/musical-genres/` too.
+  (`layouts/partials/og-card/card.html`), so it covers the genre pages at `/listening/genres/` too.
 - **The Worker:** `og-worker/wrangler.jsonc`, name `benstrawbridge-og`, serves
   `.og-remote/` (gitignored) with no script, on the Workers Free plan.
   `og-worker/_headers` adds `X-Robots-Tag: noindex` to every path. Only builds
