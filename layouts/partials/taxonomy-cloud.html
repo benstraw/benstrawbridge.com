@@ -123,7 +123,10 @@
       {{- if (site.Params.colors | default dict).legacyAccents }}
         {{- $chipAccent = "border-yellow-500 hover:bg-yellow-500 hover:border-yellow-600 focus:ring-yellow-300" }}
       {{- end }}
-      {{- $classes := printf "py-2 px-4 rounded-full border-2 %s focus:outline-none focus:ring-2 no-underline inline-block text-center break-words " $chipAccent }}
+      {{- /* my-1: in the A–Z view the chips are inline-blocks in wrapped lines,
+             and a big chip's line box is only as tall as its text, so chips
+             on neighboring lines touched. The margin keeps a gap between them. */ -}}
+      {{- $classes := printf "my-1 py-2 px-4 rounded-full border-2 %s focus:outline-none focus:ring-2 no-underline inline-block text-center break-words " $chipAccent }}
 
       {{- with site.Param "twClasses.headerBackgroundFrameOuter" }}
         {{- $gradientClass = . }}
@@ -152,7 +155,7 @@
       {{- $chip := printf "%s %s" $classes $gradientClass }}
       {{- if eq $taxonomy "musical-genres" }}
         {{- $style = printf "%s --h: %d;" $style (mod (hash.FNV32a $name) 360) }}
-        {{- $chip = "py-2 px-4 rounded-full no-underline inline-block text-center break-words ring-emerald-500 hover:ring-2 focus:outline-none focus-visible:ring-2 bg-[hsl(var(--h)_60%_90%)] text-[hsl(var(--h)_50%_22%)] dark:bg-[hsl(var(--h)_30%_22%)] dark:text-[hsl(var(--h)_70%_82%)]" }}
+        {{- $chip = "my-1 py-2 px-4 rounded-full no-underline inline-block text-center break-words ring-emerald-500 hover:ring-2 focus:outline-none focus-visible:ring-2 bg-[hsl(var(--h)_60%_90%)] text-[hsl(var(--h)_50%_22%)] dark:bg-[hsl(var(--h)_30%_22%)] dark:text-[hsl(var(--h)_70%_82%)]" }}
       {{- end }}
       <a href="{{ $taxonomyPage.Page.RelPermalink }}"
          class="tagcloud-item px-2 [order:var(--oc)]" style="{{ $style | safeCSS }}">
