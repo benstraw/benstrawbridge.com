@@ -1,16 +1,18 @@
+/* Notched corners for the listening section's dark panels and buttons: the
+   weekly hero, weekly cards, and the playlists and Shazam pages. */
+.wk-notch-lg { clip-path: polygon(0 0, calc(100% - 28px) 0, 100% 28px, 100% 100%, 28px 100%, 0 calc(100% - 28px)); }
+.wk-notch-md { clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px)); }
+.wk-notch-sm { clip-path: polygon(0 0, calc(100% - 8px)  0, 100% 8px,  100% 100%, 8px  100%, 0 calc(100% - 8px));  }
+
+/* Weekly cards (layouts/partials/card-weekly.html). Each cell is a size
+   container, so a card lays out by its own width, not the viewport's. */
 .weekly-cell { container-type: inline-size; min-width: 0; }
-.weekly-cell:not(.weekly-feature) .weekly-cover {
-  height: auto;
-  aspect-ratio: 2.2;
-}
-.weekly-cell:not(.weekly-feature) .weekly-cover img { object-position: center 35%; }
+.weekly-num { font-size: 88px; opacity: 0.05; }
 .weekly-detail { display: none; }
 @container (min-width: 28rem) {
-  .weekly-feature .weekly-card { flex-direction: row; }
-  .weekly-feature .weekly-cover { position: relative; width: 38%; height: auto; }
-  .weekly-feature .weekly-cover img { position: absolute; inset: 0; }
-  .weekly-feature .weekly-copy { padding: 1.25rem; gap: .625rem; }
-  .weekly-feature .weekly-title { font-size: 1.375rem; }
-  .weekly-feature .weekly-summary { display: none; }
+  .weekly-feature .weekly-copy { padding: 1.75rem; gap: .625rem; }
+  .weekly-feature .weekly-title { font-size: 1.5rem; }
+  .weekly-feature .weekly-cover { width: 45%; }
+  .weekly-feature .weekly-num { font-size: 128px; }
   .weekly-feature .weekly-detail { display: revert; }
 }

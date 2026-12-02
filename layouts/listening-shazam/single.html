@@ -26,11 +26,11 @@
 {{- end -}}
 {{- with $buf -}}{{- $groups = $groups | append (dict "day" $cur "tracks" .) -}}{{- end -}}
 
-<style>
-  .wk-notch-md { clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px)); }
-</style>
-
 <div class="px-2 pt-6 pb-12 mx-auto max-w-xl">
+
+  <a href="{{ relURL "/listening/" }}" class="inline-flex items-center gap-1.5 mb-4 text-sm font-semibold text-neutral-700 dark:text-neutral-300 hover:text-emerald-700 dark:hover:text-emerald-400">
+    <span aria-hidden="true">←</span> Listening
+  </a>
 
   <header class="text-center">
     <h1 class="text-3xl font-bold tracking-[-0.01em]">{{ .Title }}</h1>
