@@ -43,10 +43,11 @@
 
 <div class="p-2 pb-12 mx-auto max-w-screen-lg">
 
-  {{ partial "weeknav.html" (dict "prev" $prev "next" $next) }}
+  {{/* The week pager is at the bottom only (since 2026-12-02); the
+         breadcrumb above covers the way back up. */}}
 
   {{/* ─── HERO ─── */}}
-  <div class="wk-notch-lg mt-5 relative overflow-hidden bg-neutral-900 min-h-[200px]">
+  <div class="wk-notch-lg mt-3 relative overflow-hidden bg-neutral-900 min-h-[200px]">
 
     {{- with $heroImg.url -}}
     <div class="absolute right-0 top-0 bottom-0 w-1/2 md:w-5/12 pointer-events-none select-none">
