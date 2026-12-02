@@ -130,8 +130,9 @@ count) and `order: var(--oc)`, inert while the parent is a block; only
 On a taxonomy listing the cloud also **breaks out of the page column**. The
 list templates wrap their main column in `max-w-screen-lg` (1024px), which suits
 prose and starves a tag cloud: the chips wrapped into a narrow left-aligned
-block with dead space beside it. The cloud now takes
-`min(100vw - 1.5rem, 80rem)` — wider than the 1008px header image — via
+block with dead space beside it. The cloud now takes the full
+`100vw - 1.5rem` (with a small side gutter), like the artist cloud on
+`/listening/artists/`; it was capped at 80rem until 2026-12-02. It gets there via
 `left-1/2` + `-translate-x-1/2` against a parent that is itself centred in the
 viewport, and its chips are centred (`text-center` for the A–Z block layout,
 `justify-center` for the count-mode flex row). The 1.5rem off `100vw` is
