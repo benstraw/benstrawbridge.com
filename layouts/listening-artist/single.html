@@ -2,9 +2,10 @@
 <div class="p-2 max-w-screen-lg mx-auto">
   <div class="grid grid-cols-1 md:grid-cols-12 gap-x-4">
 
-    <header class="w-full md:col-span-12 prose lg:prose-xl max-w-screen-lg dark:prose-invert">
-      <h1><i class="fa-solid fa-headphones text-5xl text-emerald-500 align-middle pr-2"></i>{{ .Title }}</h1>
-    </header>
+    {{- /* The shared list header (gradient band, headphones icon from the
+           /listening/ cascade), like every other listening page. Spanned
+           across the grid in reading-panel.css. */}}
+    {{- partial "content-header.html" . }}
 
     <div class="p-4 md:col-span-10 prose max-w-max lg:prose-lg dark:prose-invert">
 

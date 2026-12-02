@@ -10,13 +10,12 @@
   {{ if not (in $letters $l) }}{{ $letters = $letters | append $l }}{{ end }}
 {{ end }}
 <div class="p-2 max-w-screen-lg mx-auto">
-  <header class="prose lg:prose-xl dark:prose-invert">
-    <h1 class="flex items-center">
-      <i class="fa-solid fa-headphones text-4xl text-emerald-500 mr-3"></i>
-      {{ .Title }}
-    </h1>
+  {{- /* The standard list header and reading-panel sheet, like
+         /listening/ (content-header.html + reading-panel.css). */ -}}
+  {{- partial "content-header.html" . }}
+  <div class="mt-4 prose max-w-none lg:prose-lg dark:prose-invert">
     {{ .Content }}
-  </header>
+  </div>
   <nav class="mt-4 flex flex-wrap gap-2 text-sm font-semibold" aria-label="Jump to letter">
     {{ range $letters }}<a href="#letter-{{ if eq . "#" }}other{{ else }}{{ lower . }}{{ end }}" class="rounded-full border-2 border-emerald-500 px-3 py-1 no-underline">{{ . }}</a>{{ end }}
   </nav>
