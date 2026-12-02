@@ -33,7 +33,7 @@
 
 <div class="px-2 pb-12 mx-auto max-w-xl">
 
-  {{- partial "listening-compact-hero.html" (dict "page" .) }}
+  {{- partial "listening-compact-hero.html" (dict "page" . "link" (dict "label" "My Shazam list" "url" (relURL "/listening/shazam/"))) }}
 
   {{- with $rows -}}
   {{- $latest := index . 0 -}}

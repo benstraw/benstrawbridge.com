@@ -32,7 +32,7 @@
   {{- with $playlistURL -}}
     {{- $action = dict "label" "Play the playlist on Spotify" "url" . "icon" "fab fa-spotify" -}}
   {{- end -}}
-  {{- partial "listening-compact-hero.html" (dict "page" . "action" $action) }}
+  {{- partial "listening-compact-hero.html" (dict "page" . "action" $action "link" (dict "label" "Weekly playlists" "url" (relURL "/listening/playlists/"))) }}
 
   {{- with $groups }}
   <div class="mt-10 space-y-6">
