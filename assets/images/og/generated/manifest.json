@@ -79,6 +79,12 @@
       "layout": "full",
       "section": "posts"
     },
+    "/posts/a-street-market-after-dark/": {
+      "output": "posts/a-street-market-after-dark.jpg",
+      "fingerprint": "1217f80c3291533a52f06f1c706ca5b48d1f6b487909c490e87735690712a720",
+      "layout": "split",
+      "section": "posts"
+    },
     "/posts/a-theme-meets-a-stranger/": {
       "output": "posts/a-theme-meets-a-stranger.jpg",
       "fingerprint": "2f6039a32fd4daa1148cf6a10bf8aa4ed48fcc8da5aebd709042354c473ae47b",
