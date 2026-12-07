@@ -381,9 +381,9 @@
     "id": "0nJUwPwC9Ti4vvuJ0q3MfT",
     "name": "John Prine",
     "spotify_url": "https://open.spotify.com/artist/0nJUwPwC9Ti4vvuJ0q3MfT",
-    "total_plays": 60,
+    "total_plays": 70,
     "first_seen": "2026-02-13",
-    "last_seen": "2026-11-11",
+    "last_seen": "2026-12-02",
     "genres": [
       "americana",
       "folk",
@@ -412,18 +412,30 @@
         "name": "In Spite of Ourselves",
         "album": "In Spite Of Ourselves",
         "spotify_url": "https://open.spotify.com/track/2K2eLVi9HJ84T1dkifkQ9O",
-        "plays": 9
+        "plays": 11
       },
       {
         "name": "Spanish Pipedream",
         "album": "John Prine",
         "spotify_url": "https://open.spotify.com/track/7zrxGPR1UVK2iSK793vLPl",
-        "plays": 6
+        "plays": 7
       },
       {
         "name": "I Know One",
         "album": "In Spite Of Ourselves",
         "spotify_url": "https://open.spotify.com/track/20z4r2Jhk3yOCTGuRSRMTE",
+        "plays": 5
+      },
+      {
+        "name": "Fish and Whistle",
+        "album": "Bruised Orange",
+        "spotify_url": "https://open.spotify.com/track/4qA8M5hJn45rtFyWH5Ixar",
+        "plays": 5
+      },
+      {
+        "name": "Angel from Montgomery",
+        "album": "John Prine",
+        "spotify_url": "https://open.spotify.com/track/2qWKpYIleSvBT6aUMXoia5",
         "plays": 5
       },
       {
@@ -433,15 +445,9 @@
         "plays": 5
       },
       {
-        "name": "Fish and Whistle",
-        "album": "Bruised Orange",
-        "spotify_url": "https://open.spotify.com/track/4qA8M5hJn45rtFyWH5Ixar",
-        "plays": 4
-      },
-      {
-        "name": "Angel from Montgomery",
+        "name": "Paradise",
         "album": "John Prine",
-        "spotify_url": "https://open.spotify.com/track/2qWKpYIleSvBT6aUMXoia5",
+        "spotify_url": "https://open.spotify.com/track/47QsP5uPZp3he5UrVsK8bs",
         "plays": 4
       },
       {
@@ -451,9 +457,15 @@
         "plays": 3
       },
       {
-        "name": "Paradise",
-        "album": "John Prine",
-        "spotify_url": "https://open.spotify.com/track/47QsP5uPZp3he5UrVsK8bs",
+        "name": "How Lucky",
+        "album": "Pink Cadillac",
+        "spotify_url": "https://open.spotify.com/track/3CxtTy4XoZunbtHsET1Mxq",
+        "plays": 3
+      },
+      {
+        "name": "That's the Way That the World Goes 'Round",
+        "album": "Bruised Orange",
+        "spotify_url": "https://open.spotify.com/track/6IcU0P6Ec5CM9qVqV1U2JH",
         "plays": 3
       },
       {
@@ -469,15 +481,9 @@
         "plays": 2
       },
       {
-        "name": "How Lucky",
-        "album": "Pink Cadillac",
-        "spotify_url": "https://open.spotify.com/track/3CxtTy4XoZunbtHsET1Mxq",
-        "plays": 2
-      },
-      {
-        "name": "That's the Way That the World Goes 'Round",
-        "album": "Bruised Orange",
-        "spotify_url": "https://open.spotify.com/track/6IcU0P6Ec5CM9qVqV1U2JH",
+        "name": "Hello in There",
+        "album": "John Prine",
+        "spotify_url": "https://open.spotify.com/track/7IijX5DkLaf3G4qF6xDLYa",
         "plays": 2
       },
       {
@@ -523,12 +529,6 @@
         "plays": 1
       },
       {
-        "name": "Hello in There",
-        "album": "John Prine",
-        "spotify_url": "https://open.spotify.com/track/7IijX5DkLaf3G4qF6xDLYa",
-        "plays": 1
-      },
-      {
         "name": "Sam Stone",
         "album": "John Prine",
         "spotify_url": "https://open.spotify.com/track/4BIej0swGWja46j5B7l4s1",
@@ -556,6 +556,12 @@
         "name": "Please Don't Bury Me",
         "album": "Sweet Revenge",
         "spotify_url": "https://open.spotify.com/track/3cvI332shUFYnGHcDdNqie",
+        "plays": 1
+      },
+      {
+        "name": "Clay Pigeons",
+        "album": "Fair and Square",
+        "spotify_url": "https://open.spotify.com/track/3vtY9ccU3jnDwBA7BcXt9S",
         "plays": 1
       },
       {
@@ -8048,9 +8054,9 @@
     "id": "34EP7KEpOjXcM2TCat1ISk",
     "name": "Wu-Tang Clan",
     "spotify_url": "https://open.spotify.com/artist/34EP7KEpOjXcM2TCat1ISk",
-    "total_plays": 56,
+    "total_plays": 57,
     "first_seen": "2026-02-26",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-02",
     "genres": [
       "old school hip hop",
       "east coast hip hop",
@@ -8080,7 +8086,7 @@
         "name": "Sound The Horns",
         "album": "Chamber Music",
         "spotify_url": "https://open.spotify.com/track/234QpD9ilHoJjnhCVd2fOW",
-        "plays": 5
+        "plays": 6
       },
       {
         "name": "Protect Ya Neck",
@@ -12582,9 +12588,9 @@
     "id": "40ZNYROS4zLfyyBSs2PGe2",
     "name": "Zach Bryan",
     "spotify_url": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2",
-    "total_plays": 4,
+    "total_plays": 5,
     "first_seen": "2026-03-05",
-    "last_seen": "2026-08-13",
+    "last_seen": "2026-12-05",
     "genres": [
       "country",
       "red dirt"
@@ -12623,6 +12629,12 @@
         "name": "Country Roads (with Charles Wesley Godwin, Jonathan Peyton & Abigail Peyton) - Live",
         "album": "All My Homies Hate Ticketmaster (Live from Red Rocks)",
         "spotify_url": "https://open.spotify.com/track/4mwEHjFmDLchZ9uKVhSu7U",
+        "plays": 1
+      },
+      {
+        "name": "This World's A Giant",
+        "album": "This World's A Giant",
+        "spotify_url": "https://open.spotify.com/track/4CD5aJNhq5fGYu3QaHJrm8",
         "plays": 1
       }
     ]
@@ -14028,9 +14040,9 @@
     "id": "7nW46aJfNHxK9Y3M5Dhadk",
     "name": "Jack Van Cleaf",
     "spotify_url": "https://open.spotify.com/artist/7nW46aJfNHxK9Y3M5Dhadk",
-    "total_plays": 34,
+    "total_plays": 52,
     "first_seen": "2026-03-04",
-    "last_seen": "2026-08-15",
+    "last_seen": "2026-12-05",
     "genres": [],
     "images": [
       {
@@ -14054,13 +14066,13 @@
         "name": "Green",
         "album": "JVC",
         "spotify_url": "https://open.spotify.com/track/1y0irYFXbGGPmAUjK8bFNA",
-        "plays": 7
+        "plays": 9
       },
       {
         "name": "Using You",
         "album": "JVC",
         "spotify_url": "https://open.spotify.com/track/2bWlEirBgnK78PY6ITEcZG",
-        "plays": 5
+        "plays": 6
       },
       {
         "name": "Santa Anas",
@@ -14075,15 +14087,39 @@
         "plays": 2
       },
       {
-        "name": "Easter Sunday",
-        "album": "JVC (Deluxe Edition)",
-        "spotify_url": "https://open.spotify.com/track/6yWrzwHSzwT5CACH6SWCBu",
-        "plays": 1
-      },
-      {
         "name": "Rattlesnake (feat. Zach Bryan)",
         "album": "JVC",
         "spotify_url": "https://open.spotify.com/track/26NtL6qvVuRqFrpimqxSwx",
+        "plays": 2
+      },
+      {
+        "name": "Smoker",
+        "album": "JVC",
+        "spotify_url": "https://open.spotify.com/track/1VshXQJLBCge1YWpbwJlig",
+        "plays": 2
+      },
+      {
+        "name": "Shouldn't Have Gone to L.A",
+        "album": "JVC",
+        "spotify_url": "https://open.spotify.com/track/3FJjWPlybGBYdFjukkMPqG",
+        "plays": 2
+      },
+      {
+        "name": "Off to the Races",
+        "album": "JVC",
+        "spotify_url": "https://open.spotify.com/track/4sD0Us8VjpnheHxeNaJbvb",
+        "plays": 2
+      },
+      {
+        "name": "Still",
+        "album": "JVC",
+        "spotify_url": "https://open.spotify.com/track/5lYpqwVhZciou2BDp8CeyK",
+        "plays": 2
+      },
+      {
+        "name": "Easter Sunday",
+        "album": "JVC (Deluxe Edition)",
+        "spotify_url": "https://open.spotify.com/track/6yWrzwHSzwT5CACH6SWCBu",
         "plays": 1
       },
       {
@@ -14147,33 +14183,69 @@
         "plays": 1
       },
       {
-        "name": "Smoker",
-        "album": "JVC",
-        "spotify_url": "https://open.spotify.com/track/1VshXQJLBCge1YWpbwJlig",
-        "plays": 1
-      },
-      {
-        "name": "Shouldn't Have Gone to L.A",
-        "album": "JVC",
-        "spotify_url": "https://open.spotify.com/track/3FJjWPlybGBYdFjukkMPqG",
-        "plays": 1
-      },
-      {
         "name": "Margot",
         "album": "Fruit from the Trees",
         "spotify_url": "https://open.spotify.com/track/1BWE2oUl6aIkxxOT1m1IVm",
         "plays": 1
       },
       {
-        "name": "Off to the Races",
-        "album": "JVC",
-        "spotify_url": "https://open.spotify.com/track/4sD0Us8VjpnheHxeNaJbvb",
-        "plays": 1
-      },
-      {
         "name": "Gem State",
         "album": "John IV",
         "spotify_url": "https://open.spotify.com/track/4IXAsxuPFAFJ1BUDivNNQH",
+        "plays": 1
+      },
+      {
+        "name": "When You Were Young (Track Star Presents)",
+        "album": "JVC (Deluxe Edition)",
+        "spotify_url": "https://open.spotify.com/track/3NF702hVTm3gaKTCK4Nx7H",
+        "plays": 1
+      },
+      {
+        "name": "Teenage Vampire (feat. Gatlin)",
+        "album": "JVC",
+        "spotify_url": "https://open.spotify.com/track/0TqDB0EVQnNwN8yoG1gieo",
+        "plays": 1
+      },
+      {
+        "name": "Hikikomori",
+        "album": "JVC",
+        "spotify_url": "https://open.spotify.com/track/2MnwEZniGPiDXSeMQYqvJM",
+        "plays": 1
+      },
+      {
+        "name": "Go Home, Danny",
+        "album": "JVC",
+        "spotify_url": "https://open.spotify.com/track/73vneYM4mkJf4IeQbw10fd",
+        "plays": 1
+      },
+      {
+        "name": "Couch Potato",
+        "album": "JVC",
+        "spotify_url": "https://open.spotify.com/track/7MmHkDVmA1KSqLxVqfyG09",
+        "plays": 1
+      },
+      {
+        "name": "Thinkin' About It",
+        "album": "JVC",
+        "spotify_url": "https://open.spotify.com/track/51hrkyO7i4NVrYaaannviP",
+        "plays": 1
+      },
+      {
+        "name": "Life",
+        "album": "JVC",
+        "spotify_url": "https://open.spotify.com/track/3nu6zEvqaKz3HLbmnvb3MW",
+        "plays": 1
+      },
+      {
+        "name": "Green",
+        "album": "Green",
+        "spotify_url": "https://open.spotify.com/track/06ARUxCcyd8mRQDD2x9rcX",
+        "plays": 1
+      },
+      {
+        "name": "Piñata",
+        "album": "JVC",
+        "spotify_url": "https://open.spotify.com/track/5pf59IztRndZj2UoBcCnfc",
         "plays": 1
       }
     ]
@@ -20280,9 +20352,9 @@
     "id": "4DSDa4HvAWqvb3dMHUOAfd",
     "name": "Stephen Wilson Jr.",
     "spotify_url": "https://open.spotify.com/artist/4DSDa4HvAWqvb3dMHUOAfd",
-    "total_plays": 221,
+    "total_plays": 291,
     "first_seen": "2026-03-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-05",
     "genres": [],
     "images": [
       {
@@ -20306,60 +20378,84 @@
         "name": "Cuckoo",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/28YtdreXdwCSYDWUadCfOu",
-        "plays": 13
+        "plays": 16
       },
       {
         "name": "patches",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/6SARKgR2JIcVu7XcM1JIOT",
-        "plays": 11
+        "plays": 14
       },
       {
         "name": "the devil",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/6Dj9AtyawJc4YS3xjFnv5b",
-        "plays": 10
+        "plays": 13
       },
       {
         "name": "I'm A Song - Live at The Print Shop",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/6YrkatdanWuKHmF4mBxX2i",
-        "plays": 10
+        "plays": 13
       },
       {
         "name": "billy",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/0DV8bAff6bqe6ur3XFpDsw",
-        "plays": 10
-      },
-      {
-        "name": "Stand By Me - Live at The Print Shop",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/72RX8sK4OKFnUX2MBDOdBD",
-        "plays": 9
+        "plays": 13
       },
       {
         "name": "Father's Søn",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/6BqroNusompVGz4QVjj2SZ",
-        "plays": 9
+        "plays": 12
+      },
+      {
+        "name": "Stand By Me - Live at The Print Shop",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/72RX8sK4OKFnUX2MBDOdBD",
+        "plays": 11
       },
       {
         "name": "Year to Be Young 1994",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/4zHap579Bjo01DMtsat8GH",
-        "plays": 7
+        "plays": 10
       },
       {
         "name": "American Gothic",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/4zf6vFQIjMrzMcjLtWQeyS",
-        "plays": 7
+        "plays": 10
+      },
+      {
+        "name": "Werewolf",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/3edwO3E4ZsyEekW7UNC3ep",
+        "plays": 9
+      },
+      {
+        "name": "Mighty Beast",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/1SeluntXpvf0hnBFZwg5PL",
+        "plays": 8
       },
       {
         "name": "Calico Creek - Acoustic",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/06WgZrTGIET3rMzZ1dwubT",
+        "plays": 7
+      },
+      {
+        "name": "Grief is Only Love",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/6ALqNuQS6RaJzcjDvU21g0",
+        "plays": 7
+      },
+      {
+        "name": "twisted",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/54GdeYvLfm8YbOoUg1yK1v",
         "plays": 7
       },
       {
@@ -20369,21 +20465,81 @@
         "plays": 6
       },
       {
-        "name": "Werewolf",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/3edwO3E4ZsyEekW7UNC3ep",
-        "plays": 6
-      },
-      {
         "name": "Cørnerman",
         "album": "Cørnerman",
         "spotify_url": "https://open.spotify.com/track/0TuXbHxORpTdkD1b1r6FL2",
         "plays": 6
       },
       {
-        "name": "Mighty Beast",
+        "name": "Calico Creek",
         "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/1SeluntXpvf0hnBFZwg5PL",
+        "spotify_url": "https://open.spotify.com/track/1DllWwmc6AnAlr9xwBkr6I",
+        "plays": 6
+      },
+      {
+        "name": "Hang in There",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/3koXqjCSU8ZwINcg85SMZ1",
+        "plays": 6
+      },
+      {
+        "name": "Henry",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/0ts1PE4tc7cuGYY4SClqbg",
+        "plays": 6
+      },
+      {
+        "name": "the devil - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/17xfTAoQe7NKbn7qBJUuDg",
+        "plays": 5
+      },
+      {
+        "name": "Father’s Søn - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/3ZMIozrnoYr0wrHpBpM9aX",
+        "plays": 5
+      },
+      {
+        "name": "Holler from the Holler",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/4mO7kNrNYmfUtRpf4nDRgc",
+        "plays": 5
+      },
+      {
+        "name": "You",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/6i4Gs9CbFgjOPImQlIv0MM",
+        "plays": 5
+      },
+      {
+        "name": "kid",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/5sadIkuuHmGdTnROpL9ty1",
+        "plays": 5
+      },
+      {
+        "name": "All the Wars from Now On",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/5EAeVny7aOppdfoMXKeg4J",
+        "plays": 5
+      },
+      {
+        "name": "For What It's Worth",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/533gZ5b0Vtk2eMuWRbZW4K",
+        "plays": 5
+      },
+      {
+        "name": "Not Letting Go",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/2TvHu1tEmY6jjoZrIG37aA",
+        "plays": 5
+      },
+      {
+        "name": "Hometown",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/1WabVMzsAD4QwQOXs4X4dy",
         "plays": 5
       },
       {
@@ -20399,141 +20555,57 @@
         "plays": 4
       },
       {
-        "name": "the devil - Acoustic",
+        "name": "All the Wars from Now On - Acoustic",
         "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/17xfTAoQe7NKbn7qBJUuDg",
+        "spotify_url": "https://open.spotify.com/track/0Lx58OyE9iuXDuOAIhKhK7",
         "plays": 4
       },
       {
-        "name": "Calico Creek",
+        "name": "American Gothic - Acoustic",
         "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/1DllWwmc6AnAlr9xwBkr6I",
+        "spotify_url": "https://open.spotify.com/track/2XtBdWipIu1on89Jp7IeOi",
         "plays": 4
       },
       {
-        "name": "Father’s Søn - Acoustic",
+        "name": "kid - Acoustic",
         "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/3ZMIozrnoYr0wrHpBpM9aX",
+        "spotify_url": "https://open.spotify.com/track/4NObeuyXL5cYG7EpZIdy4O",
         "plays": 4
       },
       {
-        "name": "Hang in There",
+        "name": "patches - Acoustic",
         "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/3koXqjCSU8ZwINcg85SMZ1",
+        "spotify_url": "https://open.spotify.com/track/0FobYSG0mEYwGYXSjP7v7Z",
         "plays": 4
       },
       {
-        "name": "Grief is Only Love",
+        "name": "Grief is Only Love - Acoustic",
         "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/6ALqNuQS6RaJzcjDvU21g0",
+        "spotify_url": "https://open.spotify.com/track/3hLvzro9hdVzLwjgjmQ8Sf",
         "plays": 4
       },
       {
-        "name": "twisted",
+        "name": "Year to Be Young 1994 - Acoustic",
         "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/54GdeYvLfm8YbOoUg1yK1v",
+        "spotify_url": "https://open.spotify.com/track/2jaE7yeDR99RL0JBzjBNLB",
+        "plays": 4
+      },
+      {
+        "name": "Cuckoo - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/6H35XUy74crMKkTNkgrF4G",
+        "plays": 4
+      },
+      {
+        "name": "The Beginning",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/4ayw1sI4lCCfcbaMXDP6eW",
         "plays": 4
       },
       {
         "name": "Hardwired (feat. Miranda Lambert)",
         "album": "Hardwired",
         "spotify_url": "https://open.spotify.com/track/6A297r5nVjE6eXGI6h00SL",
-        "plays": 3
-      },
-      {
-        "name": "Holler from the Holler",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/4mO7kNrNYmfUtRpf4nDRgc",
-        "plays": 3
-      },
-      {
-        "name": "All the Wars from Now On - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/0Lx58OyE9iuXDuOAIhKhK7",
-        "plays": 3
-      },
-      {
-        "name": "American Gothic - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/2XtBdWipIu1on89Jp7IeOi",
-        "plays": 3
-      },
-      {
-        "name": "kid - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/4NObeuyXL5cYG7EpZIdy4O",
-        "plays": 3
-      },
-      {
-        "name": "patches - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/0FobYSG0mEYwGYXSjP7v7Z",
-        "plays": 3
-      },
-      {
-        "name": "Grief is Only Love - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/3hLvzro9hdVzLwjgjmQ8Sf",
-        "plays": 3
-      },
-      {
-        "name": "Year to Be Young 1994 - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/2jaE7yeDR99RL0JBzjBNLB",
-        "plays": 3
-      },
-      {
-        "name": "Cuckoo - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/6H35XUy74crMKkTNkgrF4G",
-        "plays": 3
-      },
-      {
-        "name": "The Beginning",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/4ayw1sI4lCCfcbaMXDP6eW",
-        "plays": 3
-      },
-      {
-        "name": "You",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/6i4Gs9CbFgjOPImQlIv0MM",
-        "plays": 3
-      },
-      {
-        "name": "Henry",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/0ts1PE4tc7cuGYY4SClqbg",
-        "plays": 3
-      },
-      {
-        "name": "kid",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/5sadIkuuHmGdTnROpL9ty1",
-        "plays": 3
-      },
-      {
-        "name": "All the Wars from Now On",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/5EAeVny7aOppdfoMXKeg4J",
-        "plays": 3
-      },
-      {
-        "name": "For What It's Worth",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/533gZ5b0Vtk2eMuWRbZW4K",
-        "plays": 3
-      },
-      {
-        "name": "Not Letting Go",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/2TvHu1tEmY6jjoZrIG37aA",
-        "plays": 3
-      },
-      {
-        "name": "Hometown",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/1WabVMzsAD4QwQOXs4X4dy",
         "plays": 3
       },
       {
@@ -20552,6 +20624,12 @@
         "name": "Tonight, Tonight",
         "album": "Blankets",
         "spotify_url": "https://open.spotify.com/track/130TbbLfE1ffUMkvvF1nWJ",
+        "plays": 2
+      },
+      {
+        "name": "yellow brick home",
+        "album": "yellow brick home // Exorcisms on the Weekend",
+        "spotify_url": "https://open.spotify.com/track/0fCuaJ36HxeeuMtHTTiwWq",
         "plays": 2
       },
       {
@@ -20618,12 +20696,6 @@
         "name": "Exorcisms on the Weekend",
         "album": "yellow brick home // Exorcisms on the Weekend",
         "spotify_url": "https://open.spotify.com/track/4wzdEek9izkNvVQF2vU0If",
-        "plays": 1
-      },
-      {
-        "name": "yellow brick home",
-        "album": "yellow brick home // Exorcisms on the Weekend",
-        "spotify_url": "https://open.spotify.com/track/0fCuaJ36HxeeuMtHTTiwWq",
         "plays": 1
       },
       {
@@ -38806,9 +38878,9 @@
     "id": "2ErsJAz6qJ5cqjoVAvfvaC",
     "name": "Charles Wesley Godwin",
     "spotify_url": "https://open.spotify.com/artist/2ErsJAz6qJ5cqjoVAvfvaC",
-    "total_plays": 54,
+    "total_plays": 55,
     "first_seen": "2026-06-23",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-05",
     "genres": [
       "red dirt",
       "country"
@@ -39063,6 +39135,12 @@
         "name": "Better That Way (feat. Luke Combs)",
         "album": "Better That Way",
         "spotify_url": "https://open.spotify.com/track/0x7lC40oyrC7FVTdgQhSPl",
+        "plays": 1
+      },
+      {
+        "name": "Hammer Down (feat. Scott Avett)",
+        "album": "Lonely Mountain Town",
+        "spotify_url": "https://open.spotify.com/track/3oiAU8WJE5ejYIKfvJJLV0",
         "plays": 1
       }
     ]
@@ -47149,9 +47227,9 @@
     "id": "69tiO1fG8VWduDl3ji2qhI",
     "name": "Mt. Joy",
     "spotify_url": "https://open.spotify.com/artist/69tiO1fG8VWduDl3ji2qhI",
-    "total_plays": 1,
+    "total_plays": 2,
     "first_seen": "2026-08-15",
-    "last_seen": "2026-08-15",
+    "last_seen": "2026-12-05",
     "genres": [],
     "images": [
       {
@@ -47176,6 +47254,12 @@
         "album": "Hope We Have Fun",
         "spotify_url": "https://open.spotify.com/track/7ikBmc1tX6g29Tdqs7yCjF",
         "plays": 1
+      },
+      {
+        "name": "Lucy",
+        "album": "Hope We Have Fun",
+        "spotify_url": "https://open.spotify.com/track/19Hvfn28sTtrOVsFOwljiH",
+        "plays": 1
       }
     ]
   },
@@ -47183,9 +47267,9 @@
     "id": "0wyMPXGfOuQzNR54ujR9Ix",
     "name": "Caamp",
     "spotify_url": "https://open.spotify.com/artist/0wyMPXGfOuQzNR54ujR9Ix",
-    "total_plays": 3,
+    "total_plays": 4,
     "first_seen": "2026-08-15",
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-12-05",
     "genres": [
       "indie folk",
       "folk"
@@ -47224,6 +47308,12 @@
         "name": "Feels Like Home",
         "album": "By and By",
         "spotify_url": "https://open.spotify.com/track/4t68aXxSUe58YYg3kGHsoQ",
+        "plays": 1
+      },
+      {
+        "name": "Drive",
+        "album": "Copper Changes Color",
+        "spotify_url": "https://open.spotify.com/track/2dpTd4dXXLzS2HLrspUKij",
         "plays": 1
       }
     ]
@@ -53319,9 +53409,9 @@
     "id": "3Mcii5XWf6E0lrY3Uky4cA",
     "name": "Ice Cube",
     "spotify_url": "https://open.spotify.com/artist/3Mcii5XWf6E0lrY3Uky4cA",
-    "total_plays": 2,
+    "total_plays": 18,
     "first_seen": "2026-10-27",
-    "last_seen": "2026-11-13",
+    "last_seen": "2026-11-30",
     "genres": [
       "old school hip hop",
       "gangster rap",
@@ -53357,6 +53447,102 @@
         "name": "Act My Age",
         "album": "Man Up",
         "spotify_url": "https://open.spotify.com/track/6OiP10cwV3WhgY4YGlSvp7",
+        "plays": 1
+      },
+      {
+        "name": "The Bomb",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/5dNfZxRbOOjVu9sNYQGpHB",
+        "plays": 1
+      },
+      {
+        "name": "It's A Man's World",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/6brZ1iqIVP5a6EsNhHVlHn",
+        "plays": 1
+      },
+      {
+        "name": "Who's The Mack?",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/2OpKJqPII3NWpPnV3cCySO",
+        "plays": 1
+      },
+      {
+        "name": "Rollin' Wit The Lench Mob",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/5yoLjHaSg5Xn5WJEQW6eZX",
+        "plays": 1
+      },
+      {
+        "name": "The Drive-By",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/7cFPLWGJvzJ2qKkWI9FB5c",
+        "plays": 1
+      },
+      {
+        "name": "Get Off My Dick And Tell Yo Bitch To Come Here",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/6wVKhKxNHLRiLlNwLheFBz",
+        "plays": 1
+      },
+      {
+        "name": "I'm Only Out For One Thang",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/53rV8ViOYJ02LtjgEiheIe",
+        "plays": 1
+      },
+      {
+        "name": "A Gangsta's Fairytale",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/2Jlky2E0SqPFbbVGpdi0ta",
+        "plays": 1
+      },
+      {
+        "name": "Endangered Species (Tales From The Darkside)",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/0ce0IMri055V8kqyS5FD0U",
+        "plays": 1
+      },
+      {
+        "name": "Turn Off The Radio",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/3mZAGjw1HkE9iyGQhKOohG",
+        "plays": 1
+      },
+      {
+        "name": "Once Upon A Time In The Projects",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/65V56IbZLtx57pqU6c6gWv",
+        "plays": 1
+      },
+      {
+        "name": "You Can't Fade Me/JD's Gaffilin'",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/1zmiiUy4HZJc9FSYFbDIcT",
+        "plays": 1
+      },
+      {
+        "name": "What They Hittin' Foe?",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/4K3iiMwytWoYxu0L4HnzCb",
+        "plays": 1
+      },
+      {
+        "name": "AmeriKKKa's Most Wanted",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/2mYnMZOESVQeUcbvxR1lYi",
+        "plays": 1
+      },
+      {
+        "name": "The Nigga Ya Love To Hate",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/3Mzqw2mz9YMKjjCEmypYfZ",
+        "plays": 1
+      },
+      {
+        "name": "Better Off Dead",
+        "album": "AmeriKKKa's Most Wanted",
+        "spotify_url": "https://open.spotify.com/track/7I2TMlIgfIJkH9nE7rePc7",
         "plays": 1
       },
       {
@@ -55811,9 +55997,9 @@
     "id": "13ZEDW6vyBF12HYcZRr4EV",
     "name": "Tyler Childers",
     "spotify_url": "https://open.spotify.com/artist/13ZEDW6vyBF12HYcZRr4EV",
-    "total_plays": 3,
+    "total_plays": 4,
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-05",
     "genres": [
       "country",
       "outlaw country",
@@ -55850,6 +56036,12 @@
         "name": "House Fire",
         "album": "Country Squire",
         "spotify_url": "https://open.spotify.com/track/1RJyToUKkGSEfJjavJHSsF",
+        "plays": 1
+      },
+      {
+        "name": "Tomcat and a Dandy",
+        "album": "Snipe Hunter",
+        "spotify_url": "https://open.spotify.com/track/3ft0BQmNJx2hQjwDwZlxEX",
         "plays": 1
       },
       {
@@ -58180,6 +58372,79 @@
         "name": "Music Venues",
         "album": "100 Sound Effects",
         "spotify_url": "https://open.spotify.com/track/1M4UBt9RHOLRKPGHZSh3Zy",
+        "plays": 1
+      }
+    ]
+  },
+  "crowe-boys": {
+    "id": "5k7X7qq43uKpB09FSYS5id",
+    "name": "Crowe Boys",
+    "spotify_url": "https://open.spotify.com/artist/5k7X7qq43uKpB09FSYS5id",
+    "total_plays": 1,
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "genres": [],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb425c867e83ab3e4d339be5af",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174425c867e83ab3e4d339be5af",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178425c867e83ab3e4d339be5af",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Where Did I Go Wrong",
+        "album": "Made To Wander",
+        "spotify_url": "https://open.spotify.com/track/03GbHAIRMv4RAF6yWLyWZg",
+        "plays": 1
+      }
+    ]
+  },
+  "jason-isbell": {
+    "id": "3Q8wgwyVVv0z4UEh1HB0KY",
+    "name": "Jason Isbell",
+    "spotify_url": "https://open.spotify.com/artist/3Q8wgwyVVv0z4UEh1HB0KY",
+    "total_plays": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "genres": [
+      "alt country",
+      "americana",
+      "roots rock",
+      "red dirt"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb9c4def51159843ebc3182b11",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051749c4def51159843ebc3182b11",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1789c4def51159843ebc3182b11",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Ride to Robert's",
+        "album": "Foxes in the Snow",
+        "spotify_url": "https://open.spotify.com/track/3szegj9WoDdLzt1fK1VZ2c",
         "plays": 1
       }
     ]

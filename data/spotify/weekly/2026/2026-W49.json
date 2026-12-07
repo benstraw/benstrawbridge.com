@@ -1,0 +1,836 @@
+{
+  "week": "2026-W49",
+  "title": "Week of Nov 30, 2026",
+  "year": 2026,
+  "week_num": 49,
+  "date_start": "2026-11-30",
+  "date_end": "2026-12-06",
+  "total_plays": 122,
+  "unique_artists": 12,
+  "topArtistName": "Stephen Wilson Jr.",
+  "topArtistImages": [
+    {
+      "url": "https://i.scdn.co/image/ab6761610000e5eb2e25871e208b1befa79b4c44",
+      "height": 640,
+      "width": 640
+    },
+    {
+      "url": "https://i.scdn.co/image/ab676161000051742e25871e208b1befa79b4c44",
+      "height": 320,
+      "width": 320
+    },
+    {
+      "url": "https://i.scdn.co/image/ab6761610000f1782e25871e208b1befa79b4c44",
+      "height": 160,
+      "width": 160
+    }
+  ],
+  "top_genres": [
+    {
+      "name": "old school hip hop",
+      "plays": 17
+    },
+    {
+      "name": "gangster rap",
+      "plays": 17
+    },
+    {
+      "name": "hip hop",
+      "plays": 17
+    },
+    {
+      "name": "west coast hip hop",
+      "plays": 16
+    },
+    {
+      "name": "g-funk",
+      "plays": 16
+    },
+    {
+      "name": "alt country",
+      "plays": 12
+    },
+    {
+      "name": "americana",
+      "plays": 11
+    },
+    {
+      "name": "folk",
+      "plays": 11
+    },
+    {
+      "name": "singer-songwriter",
+      "plays": 10
+    },
+    {
+      "name": "red dirt",
+      "plays": 4
+    }
+  ],
+  "top_artists": [
+    {
+      "slug": "stephen-wilson-jr",
+      "name": "Stephen Wilson Jr.",
+      "plays": 70,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb2e25871e208b1befa79b4c44",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051742e25871e208b1befa79b4c44",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1782e25871e208b1befa79b4c44",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "jack-van-cleaf",
+      "name": "Jack Van Cleaf",
+      "plays": 18,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebbbfa796484d4fdc57cefd2d1",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174bbfa796484d4fdc57cefd2d1",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178bbfa796484d4fdc57cefd2d1",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "ice-cube",
+      "name": "Ice Cube",
+      "plays": 16,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb650e79afafd00492e33d7b8c",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174650e79afafd00492e33d7b8c",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178650e79afafd00492e33d7b8c",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "john-prine",
+      "name": "John Prine",
+      "plays": 10,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebf109851845669becdc5c63f6",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174f109851845669becdc5c63f6",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178f109851845669becdc5c63f6",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "crowe-boys",
+      "name": "Crowe Boys",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb425c867e83ab3e4d339be5af",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174425c867e83ab3e4d339be5af",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178425c867e83ab3e4d339be5af",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "zach-bryan",
+      "name": "Zach Bryan",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebc742fbc057bdbc64834a6cdc",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174c742fbc057bdbc64834a6cdc",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178c742fbc057bdbc64834a6cdc",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "charles-wesley-godwin",
+      "name": "Charles Wesley Godwin",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebbf4f605fc86259ad71b45794",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174bf4f605fc86259ad71b45794",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178bf4f605fc86259ad71b45794",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "caamp",
+      "name": "Caamp",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb1e45e8b0ae27e638a2c139d2",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051741e45e8b0ae27e638a2c139d2",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1781e45e8b0ae27e638a2c139d2",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "tyler-childers",
+      "name": "Tyler Childers",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebf4e08c9a3cea561e8f3332a5",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174f4e08c9a3cea561e8f3332a5",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178f4e08c9a3cea561e8f3332a5",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "mt-joy",
+      "name": "Mt. Joy",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb7c92602e66076f1b0bf5843b",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051747c92602e66076f1b0bf5843b",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1787c92602e66076f1b0bf5843b",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "jason-isbell",
+      "name": "Jason Isbell",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb9c4def51159843ebc3182b11",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051749c4def51159843ebc3182b11",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1789c4def51159843ebc3182b11",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "wu-tang-clan",
+      "name": "Wu-Tang Clan",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebe60866298962b71792b2bf1a",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174e60866298962b71792b2bf1a",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178e60866298962b71792b2bf1a",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    }
+  ],
+  "top_tracks": [
+    {
+      "name": "Henry",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Grief is Only Love",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Father's Søn",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "twisted",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Year to Be Young 1994",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Mighty Beast",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Werewolf",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "American Gothic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "patches",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "billy",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Cuckoo",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "the devil",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "I'm A Song - Live at The Print Shop",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 3
+    },
+    {
+      "name": "Still",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 2
+    },
+    {
+      "name": "Green",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 2
+    },
+    {
+      "name": "You",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "kid",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "All the Wars from Now On",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "For What It's Worth",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Not Letting Go",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Hometown",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Holler from the Holler",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Calico Creek",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Hang in There",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Stand By Me - Live at The Print Shop",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "In Spite of Ourselves",
+      "artist": "John Prine",
+      "artist_slug": "john-prine",
+      "plays": 2
+    },
+    {
+      "name": "Where Did I Go Wrong",
+      "artist": "Crowe Boys",
+      "artist_slug": "crowe-boys",
+      "plays": 1
+    },
+    {
+      "name": "This World's A Giant",
+      "artist": "Zach Bryan",
+      "artist_slug": "zach-bryan",
+      "plays": 1
+    },
+    {
+      "name": "Hammer Down (feat. Scott Avett)",
+      "artist": "Charles Wesley Godwin",
+      "artist_slug": "charles-wesley-godwin",
+      "plays": 1
+    },
+    {
+      "name": "Drive",
+      "artist": "Caamp",
+      "artist_slug": "caamp",
+      "plays": 1
+    },
+    {
+      "name": "Tomcat and a Dandy",
+      "artist": "Tyler Childers",
+      "artist_slug": "tyler-childers",
+      "plays": 1
+    },
+    {
+      "name": "Lucy",
+      "artist": "Mt. Joy",
+      "artist_slug": "mt-joy",
+      "plays": 1
+    },
+    {
+      "name": "Ride to Robert's",
+      "artist": "Jason Isbell",
+      "artist_slug": "jason-isbell",
+      "plays": 1
+    },
+    {
+      "name": "When You Were Young (Track Star Presents)",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 1
+    },
+    {
+      "name": "Teenage Vampire (feat. Gatlin)",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 1
+    },
+    {
+      "name": "Hikikomori",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 1
+    },
+    {
+      "name": "Go Home, Danny",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 1
+    },
+    {
+      "name": "Smoker",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 1
+    },
+    {
+      "name": "Couch Potato",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 1
+    },
+    {
+      "name": "Thinkin' About It",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 1
+    },
+    {
+      "name": "Off to the Races",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 1
+    },
+    {
+      "name": "Life",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 1
+    },
+    {
+      "name": "Shouldn't Have Gone to L.A",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 1
+    },
+    {
+      "name": "Using You",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 1
+    },
+    {
+      "name": "Green",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 1
+    },
+    {
+      "name": "Piñata",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 1
+    },
+    {
+      "name": "Rattlesnake (feat. Zach Bryan)",
+      "artist": "Jack Van Cleaf",
+      "artist_slug": "jack-van-cleaf",
+      "plays": 1
+    },
+    {
+      "name": "yellow brick home",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "the devil - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "All the Wars from Now On - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "American Gothic - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "kid - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "patches - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Grief is Only Love - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Father’s Søn - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Year to Be Young 1994 - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Cuckoo - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "The Beginning",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Sound The Horns",
+      "artist": "Wu-Tang Clan",
+      "artist_slug": "wu-tang-clan",
+      "plays": 1
+    },
+    {
+      "name": "How Lucky",
+      "artist": "John Prine",
+      "artist_slug": "john-prine",
+      "plays": 1
+    },
+    {
+      "name": "Paradise",
+      "artist": "John Prine",
+      "artist_slug": "john-prine",
+      "plays": 1
+    },
+    {
+      "name": "Spanish Pipedream",
+      "artist": "John Prine",
+      "artist_slug": "john-prine",
+      "plays": 1
+    },
+    {
+      "name": "Hello in There",
+      "artist": "John Prine",
+      "artist_slug": "john-prine",
+      "plays": 1
+    },
+    {
+      "name": "Clay Pigeons",
+      "artist": "John Prine",
+      "artist_slug": "john-prine",
+      "plays": 1
+    },
+    {
+      "name": "Fish and Whistle",
+      "artist": "John Prine",
+      "artist_slug": "john-prine",
+      "plays": 1
+    },
+    {
+      "name": "That's the Way That the World Goes 'Round",
+      "artist": "John Prine",
+      "artist_slug": "john-prine",
+      "plays": 1
+    },
+    {
+      "name": "Angel from Montgomery",
+      "artist": "John Prine",
+      "artist_slug": "john-prine",
+      "plays": 1
+    },
+    {
+      "name": "The Bomb",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "It's A Man's World",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "Who's The Mack?",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "Rollin' Wit The Lench Mob",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "The Drive-By",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "Get Off My Dick And Tell Yo Bitch To Come Here",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "I'm Only Out For One Thang",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "A Gangsta's Fairytale",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "Endangered Species (Tales From The Darkside)",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "Turn Off The Radio",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "Once Upon A Time In The Projects",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "You Can't Fade Me/JD's Gaffilin'",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "What They Hittin' Foe?",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "AmeriKKKa's Most Wanted",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "The Nigga Ya Love To Hate",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    },
+    {
+      "name": "Better Off Dead",
+      "artist": "Ice Cube",
+      "artist_slug": "ice-cube",
+      "plays": 1
+    }
+  ]
+}
