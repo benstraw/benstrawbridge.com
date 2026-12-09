@@ -243,7 +243,7 @@ The free parking lot off Lincoln is the largest in PV but fills completely durin
 
 Playa Vista Elementary (LAUSD) sits between the Sports Park and Ballona Discovery Park, so weekday mornings during the school year are busier than they look.
 
-I [field-tested a GPS dog tracker](https://www.chill-dogs.com/gear/aorkuler-gps-dog-tracker-review/) with Rhys around here: he walked off and hid, and I found him using only the handheld.
+I [field-tested a GPS dog tracker](https://www.chill-dogs.com/gear/aorkuler-gps-dog-tracker-review/) with Rhys here at the Sports Park: a friend hid with him, and I tracked them down using only the Aorkuler's handheld controller.
 
 ---
 
