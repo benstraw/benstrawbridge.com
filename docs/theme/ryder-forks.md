@@ -53,7 +53,8 @@ picked by `cardType = "-link"` in the page-targeted cascade in
 `content/links/_index.md`. An entry's own page is noindexed bookmark data, so
 when `link_url` is set the card's link goes straight to that URL in a new tab
 and the card shows an "External Link" pill (the trail card's tour-type pill
-style); `/links/<topic>/` landing pages have no `link_url` and link to
+style) beside an "Added <date>" line — printed by the card itself, since the
+site's `showSummaryMeta = false` hides the theme's date line; `/links/<topic>/` landing pages have no `link_url` and link to
 themselves. Its markup is otherwise the theme card's, so a change
 to `card-category-color.html` on a Ryder bump has to be copied into it.
 

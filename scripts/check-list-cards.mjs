@@ -242,6 +242,7 @@ try {
       assert.match(anchor[0], /target="_blank"/, `${linkPage.title} card link does not open in a new tab in ${file}`);
       assert.match(anchor[0], /rel="noopener noreferrer"/, `${linkPage.title} card link lacks rel="noopener noreferrer" in ${file}`);
       assert.match(block, />External Link\b/, `${linkPage.title} card has no External Link pill in ${file}`);
+      assert.match(block, /Added <time itemprop="datePublished" datetime="\d{4}-\d{2}-\d{2}T/, `${linkPage.title} card has no Added date in ${file}`);
     }
   }
   assert(linkCardCount > 0, 'no /links/ entry was found in any rendered list');
