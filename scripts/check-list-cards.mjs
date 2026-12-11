@@ -232,6 +232,17 @@ try {
       assert.match(block, /data-card-kind="link"/, `${linkPage.title} (${linkPage.file}) did not use the link card in ${file}`);
       const body = block.match(/class="articleBody">([\s\S]*?)<\/div>/);
       assert(body && body[1].replace(/<[^>]*>/g, '').trim(), `${linkPage.title} rendered an empty card body in ${file}`);
+      // The entry's own page is noindexed, so the headline goes straight to
+      // link_url in a new tab, and the card carries the External Link pill.
+      const headline = block.match(/itemprop="headline"[^>]*>([\s\S]*?)<\/h2>/)[1];
+      const anchor = headline.match(/<a\b[^>]*>/);
+      assert(anchor, `${linkPage.title} card headline has no link in ${file}`);
+      const href = anchor[0].match(/href="([^"]*)"/);
+      assert.equal(href && decodeHtmlEntities(href[1]), linkPage.linkUrl, `${linkPage.title} card does not link to its link_url in ${file}`);
+      assert.match(anchor[0], /target="_blank"/, `${linkPage.title} card link does not open in a new tab in ${file}`);
+      assert.match(anchor[0], /rel="noopener noreferrer"/, `${linkPage.title} card link lacks rel="noopener noreferrer" in ${file}`);
+      assert.match(block, />External Link\b/, `${linkPage.title} card has no External Link pill in ${file}`);
+      assert.match(block, /Added <time itemprop="datePublished" datetime="\d{4}-\d{2}-\d{2}T/, `${linkPage.title} card has no Added date in ${file}`);
     }
   }
   assert(linkCardCount > 0, 'no /links/ entry was found in any rendered list');

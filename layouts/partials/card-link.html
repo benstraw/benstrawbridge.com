@@ -9,11 +9,22 @@ as a bare title. This card prints the entry's `description` instead, falling
 back to `.Summary` for the few /links/<topic>/ landing pages that have a body
 but no description.
 
+A link entry's own page is noindexed bookmark data (see the cascade in
+content/links/_index.md), so when the entry has a `link_url` the card goes
+straight to that external URL in a new tab and carries an "External Link" pill,
+styled like the trail card's tour-type pill, with the date it was added
+beside it. /links/<topic>/ landing pages have
+no link_url and keep linking to their own page.
+
 Structure otherwise mirrors themes/ryder/layouts/partials/card-category-color.html
 so the card drops into the same grid. A fix to the shared markup there has to
 land here too — see docs/theme/ryder-forks.md.
 */ -}}
 {{- $m := partial "utils/card-meta.html" . }}
+{{- $external := .Params.link_url }}
+{{- $href := $external | default $m.cardURL }}
+{{- $linkAttrs := "" }}
+{{- if $external }}{{ $linkAttrs = ` target="_blank" rel="noopener noreferrer"` | safeHTMLAttr }}{{ end }}
 {{- /* Flattened like the theme card: .Summary is truncated rendered HTML
        (see ryder#86), and plainify alone leaves Goldmark's entities behind. */ -}}
 {{- $blurb := or .Params.homeFeatureSummary .Description .Summary | plainify | htmlUnescape | strings.TrimSpace }}
@@ -22,13 +33,13 @@ land here too — see docs/theme/ryder-forks.md.
   <div class="article-content relative p-1 rounded-xl {{ $m.headerStyle }}">
     <div class="w-full h-full bg-neutral-100 text-neutral-900 dark:bg-neutral-800 dark:text-neutral-100">
       {{- if $m.showCardLinkOverlay }}
-      <a itemprop="url" aria-label="{{ .Title }}" href="{{ $m.cardURL }}" class="link-overlay"> </a>
+      <a itemprop="url" aria-label="{{ .Title }}" href="{{ $href }}"{{ $linkAttrs }} class="link-overlay"> </a>
       {{- end }}
       <h2 itemprop="headline" class="text-2xl p-3 {{ $m.headerStyle }}">
         {{- if .Params.homeFeatureIcon }}
           <i class="{{ .Params.homeFeatureIcon }} mr-2 text-3xl"></i>
         {{- end }}
-        {{- if not $m.showCardLinkOverlay }}<a itemprop="url" href="{{ $m.cardURL }}" class="relative z-10">{{- end }}
+        {{- if not $m.showCardLinkOverlay }}<a itemprop="url" href="{{ $href }}"{{ $linkAttrs }} class="relative z-10">{{- end }}
         {{- .Title }}
         {{- if not $m.showCardLinkOverlay }}</a>{{- end }}
       </h2>
@@ -39,6 +50,22 @@ land here too — see docs/theme/ryder-forks.md.
           {{ with $m.articleSection }}In <a href="{{ site.BaseURL }}{{ $m.articleLink }}"><span itemprop="articleSection" class="relative z-10 source font-bold capitalize">{{ . }}</span></a>{{ end }}
           <span class="{{ if not $m.showDate }}hidden{{ end }}">On <time itemprop="datePublished" datetime="{{ $m.dateMachine }}">{{ $m.dateHuman }}</time></span>
         </span>
+        {{- end }}
+        {{- /* The date is when the bookmark was added, not when the linked page
+               was published, hence "Added". The site sets showSummaryMeta =
+               false, which hides the theme's date line on every card, so this
+               card prints its own; showDate still turns it off, and
+               card-meta.html already blanks a zero date. */ -}}
+        {{- $showAdded := and $external $m.showDate $m.dateHuman }}
+        {{- if or $external $showAdded }}
+        <div class="flex flex-wrap items-center justify-between gap-2 mt-3 mx-2">
+          {{- if $external }}
+          <span class="inline-block px-2 py-0.5 rounded text-sm font-bold uppercase tracking-wide bg-neutral-200 text-neutral-700 dark:bg-neutral-700 dark:text-neutral-200">External Link <i class="fa-solid fa-arrow-up-right-from-square ml-1" aria-hidden="true"></i></span>
+          {{- end }}
+          {{- if $showAdded }}
+          <span class="text-sm text-neutral-600 dark:text-neutral-300"><i class="fa-regular fa-calendar mr-1" aria-hidden="true"></i>Added <time itemprop="datePublished" datetime="{{ $m.dateMachine }}">{{ $m.dateHuman }}</time></span>
+          {{- end }}
+        </div>
         {{- end }}
         <div itemprop="articleBody" class="articleBody">
           {{- $blurb }}
