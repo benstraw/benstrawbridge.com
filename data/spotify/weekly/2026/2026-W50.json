@@ -1,0 +1,535 @@
+{
+  "week": "2026-W50",
+  "title": "Week of Dec 7, 2026",
+  "year": 2026,
+  "week_num": 50,
+  "date_start": "2026-12-07",
+  "date_end": "2026-12-13",
+  "total_plays": 71,
+  "unique_artists": 6,
+  "topArtistName": "Stephen Wilson Jr.",
+  "topArtistImages": [
+    {
+      "url": "https://i.scdn.co/image/ab6761610000e5eb2e25871e208b1befa79b4c44",
+      "height": 640,
+      "width": 640
+    },
+    {
+      "url": "https://i.scdn.co/image/ab676161000051742e25871e208b1befa79b4c44",
+      "height": 320,
+      "width": 320
+    },
+    {
+      "url": "https://i.scdn.co/image/ab6761610000f1782e25871e208b1befa79b4c44",
+      "height": 160,
+      "width": 160
+    }
+  ],
+  "top_genres": [
+    {
+      "name": "country",
+      "plays": 17
+    },
+    {
+      "name": "noise rock",
+      "plays": 1
+    },
+    {
+      "name": "old school hip hop",
+      "plays": 1
+    },
+    {
+      "name": "east coast hip hop",
+      "plays": 1
+    },
+    {
+      "name": "hip hop",
+      "plays": 1
+    },
+    {
+      "name": "gangster rap",
+      "plays": 1
+    },
+    {
+      "name": "hardcore hip hop",
+      "plays": 1
+    }
+  ],
+  "top_artists": [
+    {
+      "slug": "stephen-wilson-jr",
+      "name": "Stephen Wilson Jr.",
+      "plays": 49,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb2e25871e208b1befa79b4c44",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051742e25871e208b1befa79b4c44",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1782e25871e208b1befa79b4c44",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "waylon-wyatt",
+      "name": "Waylon Wyatt",
+      "plays": 17,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb51e191838dca7d4729b268a2",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000517451e191838dca7d4729b268a2",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f17851e191838dca7d4729b268a2",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "harnam",
+      "name": "Harnam",
+      "plays": 2,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5eb0d0690ba8e1516afad52f24f",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab676161000051740d0690ba8e1516afad52f24f",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f1780d0690ba8e1516afad52f24f",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "butthole-surfers",
+      "name": "Butthole Surfers",
+      "plays": 1,
+      "images": [
+        {
+          "height": 665,
+          "url": "https://i.scdn.co/image/dabd2920676f2ae15862ed8dfcf89a8ddb9d11ee",
+          "width": 1000
+        },
+        {
+          "height": 425,
+          "url": "https://i.scdn.co/image/4136eafc38bb9a7e6db382c5e027380e6a527be1",
+          "width": 639
+        },
+        {
+          "height": 133,
+          "url": "https://i.scdn.co/image/13fb78d8c965a8a3637a659442fead75890e1c07",
+          "width": 200
+        },
+        {
+          "height": 43,
+          "url": "https://i.scdn.co/image/b18f1417a0d867c8af95ec56c810e02176d86500",
+          "width": 64
+        }
+      ]
+    },
+    {
+      "slug": "wu-tang-clan",
+      "name": "Wu-Tang Clan",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebe60866298962b71792b2bf1a",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174e60866298962b71792b2bf1a",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178e60866298962b71792b2bf1a",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "slug": "max-alan",
+      "name": "Max Alan",
+      "plays": 1,
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab6761610000e5ebf968f3313a611956e6f324dd",
+          "height": 640,
+          "width": 640
+        },
+        {
+          "url": "https://i.scdn.co/image/ab67616100005174f968f3313a611956e6f324dd",
+          "height": 320,
+          "width": 320
+        },
+        {
+          "url": "https://i.scdn.co/image/ab6761610000f178f968f3313a611956e6f324dd",
+          "height": 160,
+          "width": 160
+        }
+      ]
+    }
+  ],
+  "top_tracks": [
+    {
+      "name": "Calico Creek",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Hang in There",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Grief is Only Love",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Father's Søn",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "twisted",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Year to Be Young 1994",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Mighty Beast",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Werewolf",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "American Gothic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "patches",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "billy",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Cuckoo",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "the devil",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "I'm A Song - Live at The Print Shop",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Stand By Me - Live at The Print Shop",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 2
+    },
+    {
+      "name": "Pepper",
+      "artist": "Butthole Surfers",
+      "artist_slug": "butthole-surfers",
+      "plays": 1
+    },
+    {
+      "name": "Meditation for Removing Life Blocks - Aad Such",
+      "artist": "Harnam",
+      "artist_slug": "harnam",
+      "plays": 1
+    },
+    {
+      "name": "Meditation for Removing Subconscious Blocks - Gobinday Mukunday",
+      "artist": "Harnam",
+      "artist_slug": "harnam",
+      "plays": 1
+    },
+    {
+      "name": "Calico Creek - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "the devil - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "All the Wars from Now On - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "American Gothic - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "kid - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "patches - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Grief is Only Love - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Father’s Søn - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Year to Be Young 1994 - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Cuckoo - Acoustic",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "The Beginning",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "You",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Henry",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "kid",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "All the Wars from Now On",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "For What It's Worth",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Not Letting Go",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Hometown",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "Holler from the Holler",
+      "artist": "Stephen Wilson Jr.",
+      "artist_slug": "stephen-wilson-jr",
+      "plays": 1
+    },
+    {
+      "name": "C.R.E.A.M. (Cash Rules Everything Around Me)",
+      "artist": "Wu-Tang Clan",
+      "artist_slug": "wu-tang-clan",
+      "plays": 1
+    },
+    {
+      "name": "Living Like You Know You're Gonna Die (feat. Effie Byrd)",
+      "artist": "Max Alan",
+      "artist_slug": "max-alan",
+      "plays": 1
+    },
+    {
+      "name": "Everything Under The Sun - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "Jailbreak - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "Wishful Thinking - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "Call It a Night - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "Leave It Alone - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "Smoke & Embers - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "O.D. - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "Arkansas Diamond - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "Dustpiles - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "The Dress - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "Otherside - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "Dead Man Walkin' - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "Out of Place - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "Box of Bones - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "Copperhead Road - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "In Loving Melody - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    },
+    {
+      "name": "Your Whereabouts - Live from Cain's Ballroom",
+      "artist": "Waylon Wyatt",
+      "artist_slug": "waylon-wyatt",
+      "plays": 1
+    }
+  ]
+}

@@ -347,9 +347,9 @@
     "id": "7anzpNKL4YlUHekGf10IVg",
     "name": "Harnam",
     "spotify_url": "https://open.spotify.com/artist/7anzpNKL4YlUHekGf10IVg",
-    "total_plays": 7,
+    "total_plays": 9,
     "first_seen": "2026-02-13",
-    "last_seen": "2026-03-15",
+    "last_seen": "2026-12-10",
     "genres": [],
     "images": [
       {
@@ -374,6 +374,18 @@
         "album": "Meditations for Transformation: Removing Obstacles",
         "spotify_url": "https://open.spotify.com/track/7KNE4C2C02MRTxsoXDDnIx",
         "plays": 7
+      },
+      {
+        "name": "Meditation for Removing Life Blocks - Aad Such",
+        "album": "Removing Obstacles (Meditations for Transformation)",
+        "spotify_url": "https://open.spotify.com/track/3Mk5GsqayGNo1MQVXYywkE",
+        "plays": 1
+      },
+      {
+        "name": "Meditation for Removing Subconscious Blocks - Gobinday Mukunday",
+        "album": "Removing Obstacles (Meditations for Transformation)",
+        "spotify_url": "https://open.spotify.com/track/5ELac17gKzMm41u3GlDzro",
+        "plays": 1
       }
     ]
   },
@@ -8054,9 +8066,9 @@
     "id": "34EP7KEpOjXcM2TCat1ISk",
     "name": "Wu-Tang Clan",
     "spotify_url": "https://open.spotify.com/artist/34EP7KEpOjXcM2TCat1ISk",
-    "total_plays": 57,
+    "total_plays": 58,
     "first_seen": "2026-02-26",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-09",
     "genres": [
       "old school hip hop",
       "east coast hip hop",
@@ -8089,16 +8101,16 @@
         "plays": 6
       },
       {
+        "name": "C.R.E.A.M. (Cash Rules Everything Around Me)",
+        "album": "Enter The Wu-Tang (36 Chambers) [Expanded Edition]",
+        "spotify_url": "https://open.spotify.com/track/119c93MHjrDLJTApCVGpvx",
+        "plays": 5
+      },
+      {
         "name": "Protect Ya Neck",
         "album": "Enter The Wu-Tang (36 Chambers) [Expanded Edition]",
         "spotify_url": "https://open.spotify.com/track/1Sgj10byiGzPpI2IrXSFEn",
         "plays": 5
-      },
-      {
-        "name": "C.R.E.A.M. (Cash Rules Everything Around Me)",
-        "album": "Enter The Wu-Tang (36 Chambers) [Expanded Edition]",
-        "spotify_url": "https://open.spotify.com/track/119c93MHjrDLJTApCVGpvx",
-        "plays": 4
       },
       {
         "name": "Shame On a Nigga",
@@ -20352,9 +20364,9 @@
     "id": "4DSDa4HvAWqvb3dMHUOAfd",
     "name": "Stephen Wilson Jr.",
     "spotify_url": "https://open.spotify.com/artist/4DSDa4HvAWqvb3dMHUOAfd",
-    "total_plays": 291,
+    "total_plays": 340,
     "first_seen": "2026-03-20",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-09",
     "genres": [],
     "images": [
       {
@@ -20378,84 +20390,102 @@
         "name": "Cuckoo",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/28YtdreXdwCSYDWUadCfOu",
-        "plays": 16
+        "plays": 18
       },
       {
         "name": "patches",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/6SARKgR2JIcVu7XcM1JIOT",
-        "plays": 14
+        "plays": 16
       },
       {
         "name": "the devil",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/6Dj9AtyawJc4YS3xjFnv5b",
-        "plays": 13
+        "plays": 15
       },
       {
         "name": "I'm A Song - Live at The Print Shop",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/6YrkatdanWuKHmF4mBxX2i",
-        "plays": 13
+        "plays": 15
       },
       {
         "name": "billy",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/0DV8bAff6bqe6ur3XFpDsw",
-        "plays": 13
+        "plays": 15
       },
       {
         "name": "Father's Søn",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/6BqroNusompVGz4QVjj2SZ",
-        "plays": 12
+        "plays": 14
       },
       {
         "name": "Stand By Me - Live at The Print Shop",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/72RX8sK4OKFnUX2MBDOdBD",
-        "plays": 11
+        "plays": 13
       },
       {
         "name": "Year to Be Young 1994",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/4zHap579Bjo01DMtsat8GH",
-        "plays": 10
+        "plays": 12
       },
       {
         "name": "American Gothic",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/4zf6vFQIjMrzMcjLtWQeyS",
-        "plays": 10
+        "plays": 12
       },
       {
         "name": "Werewolf",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/3edwO3E4ZsyEekW7UNC3ep",
-        "plays": 9
+        "plays": 11
       },
       {
         "name": "Mighty Beast",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/1SeluntXpvf0hnBFZwg5PL",
-        "plays": 8
-      },
-      {
-        "name": "Calico Creek - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/06WgZrTGIET3rMzZ1dwubT",
-        "plays": 7
+        "plays": 10
       },
       {
         "name": "Grief is Only Love",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/6ALqNuQS6RaJzcjDvU21g0",
-        "plays": 7
+        "plays": 9
       },
       {
         "name": "twisted",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/54GdeYvLfm8YbOoUg1yK1v",
+        "plays": 9
+      },
+      {
+        "name": "Calico Creek - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/06WgZrTGIET3rMzZ1dwubT",
+        "plays": 8
+      },
+      {
+        "name": "Calico Creek",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/1DllWwmc6AnAlr9xwBkr6I",
+        "plays": 8
+      },
+      {
+        "name": "Hang in There",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/3koXqjCSU8ZwINcg85SMZ1",
+        "plays": 8
+      },
+      {
+        "name": "Henry",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/0ts1PE4tc7cuGYY4SClqbg",
         "plays": 7
       },
       {
@@ -20471,75 +20501,105 @@
         "plays": 6
       },
       {
-        "name": "Calico Creek",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/1DllWwmc6AnAlr9xwBkr6I",
-        "plays": 6
-      },
-      {
-        "name": "Hang in There",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/3koXqjCSU8ZwINcg85SMZ1",
-        "plays": 6
-      },
-      {
-        "name": "Henry",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/0ts1PE4tc7cuGYY4SClqbg",
-        "plays": 6
-      },
-      {
         "name": "the devil - Acoustic",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/17xfTAoQe7NKbn7qBJUuDg",
-        "plays": 5
+        "plays": 6
       },
       {
         "name": "Father’s Søn - Acoustic",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/3ZMIozrnoYr0wrHpBpM9aX",
-        "plays": 5
+        "plays": 6
       },
       {
         "name": "Holler from the Holler",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/4mO7kNrNYmfUtRpf4nDRgc",
-        "plays": 5
+        "plays": 6
       },
       {
         "name": "You",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/6i4Gs9CbFgjOPImQlIv0MM",
-        "plays": 5
+        "plays": 6
       },
       {
         "name": "kid",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/5sadIkuuHmGdTnROpL9ty1",
-        "plays": 5
+        "plays": 6
       },
       {
         "name": "All the Wars from Now On",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/5EAeVny7aOppdfoMXKeg4J",
-        "plays": 5
+        "plays": 6
       },
       {
         "name": "For What It's Worth",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/533gZ5b0Vtk2eMuWRbZW4K",
-        "plays": 5
+        "plays": 6
       },
       {
         "name": "Not Letting Go",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/2TvHu1tEmY6jjoZrIG37aA",
-        "plays": 5
+        "plays": 6
       },
       {
         "name": "Hometown",
         "album": "søn of dad (deluxe)",
         "spotify_url": "https://open.spotify.com/track/1WabVMzsAD4QwQOXs4X4dy",
+        "plays": 6
+      },
+      {
+        "name": "All the Wars from Now On - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/0Lx58OyE9iuXDuOAIhKhK7",
+        "plays": 5
+      },
+      {
+        "name": "American Gothic - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/2XtBdWipIu1on89Jp7IeOi",
+        "plays": 5
+      },
+      {
+        "name": "kid - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/4NObeuyXL5cYG7EpZIdy4O",
+        "plays": 5
+      },
+      {
+        "name": "patches - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/0FobYSG0mEYwGYXSjP7v7Z",
+        "plays": 5
+      },
+      {
+        "name": "Grief is Only Love - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/3hLvzro9hdVzLwjgjmQ8Sf",
+        "plays": 5
+      },
+      {
+        "name": "Year to Be Young 1994 - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/2jaE7yeDR99RL0JBzjBNLB",
+        "plays": 5
+      },
+      {
+        "name": "Cuckoo - Acoustic",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/6H35XUy74crMKkTNkgrF4G",
+        "plays": 5
+      },
+      {
+        "name": "The Beginning",
+        "album": "søn of dad (deluxe)",
+        "spotify_url": "https://open.spotify.com/track/4ayw1sI4lCCfcbaMXDP6eW",
         "plays": 5
       },
       {
@@ -20552,54 +20612,6 @@
         "name": "Hunger Strike",
         "album": "Blankets",
         "spotify_url": "https://open.spotify.com/track/1KX8lvTaPh4dHmJzqmaYmD",
-        "plays": 4
-      },
-      {
-        "name": "All the Wars from Now On - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/0Lx58OyE9iuXDuOAIhKhK7",
-        "plays": 4
-      },
-      {
-        "name": "American Gothic - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/2XtBdWipIu1on89Jp7IeOi",
-        "plays": 4
-      },
-      {
-        "name": "kid - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/4NObeuyXL5cYG7EpZIdy4O",
-        "plays": 4
-      },
-      {
-        "name": "patches - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/0FobYSG0mEYwGYXSjP7v7Z",
-        "plays": 4
-      },
-      {
-        "name": "Grief is Only Love - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/3hLvzro9hdVzLwjgjmQ8Sf",
-        "plays": 4
-      },
-      {
-        "name": "Year to Be Young 1994 - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/2jaE7yeDR99RL0JBzjBNLB",
-        "plays": 4
-      },
-      {
-        "name": "Cuckoo - Acoustic",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/6H35XUy74crMKkTNkgrF4G",
-        "plays": 4
-      },
-      {
-        "name": "The Beginning",
-        "album": "søn of dad (deluxe)",
-        "spotify_url": "https://open.spotify.com/track/4ayw1sI4lCCfcbaMXDP6eW",
         "plays": 4
       },
       {
@@ -34468,9 +34480,9 @@
     "id": "62BcWP4fzR8axESibNQEhs",
     "name": "Butthole Surfers",
     "spotify_url": "https://open.spotify.com/artist/62BcWP4fzR8axESibNQEhs",
-    "total_plays": 58,
+    "total_plays": 59,
     "first_seen": "2026-05-27",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-13",
     "genres": [
       "noise rock"
     ],
@@ -34570,6 +34582,12 @@
         "plays": 2
       },
       {
+        "name": "Pepper",
+        "album": "Electriclarryland",
+        "spotify_url": "https://open.spotify.com/track/1ng36571Iyov4HBxUClySn",
+        "plays": 2
+      },
+      {
         "name": "They Came In",
         "album": "Weird Revolution",
         "spotify_url": "https://open.spotify.com/track/1vHhLtMzDzp7LFgXDe0ThG",
@@ -34657,12 +34675,6 @@
         "name": "You Don't Know Me",
         "album": "Independent Worm Saloon",
         "spotify_url": "https://open.spotify.com/track/59UFSLNBGdiy1rKsIfJ9aj",
-        "plays": 1
-      },
-      {
-        "name": "Pepper",
-        "album": "Electriclarryland",
-        "spotify_url": "https://open.spotify.com/track/1ng36571Iyov4HBxUClySn",
         "plays": 1
       },
       {
@@ -49916,9 +49928,9 @@
     "id": "6Ff2omMMZOd8FWNqb980Ol",
     "name": "Waylon Wyatt",
     "spotify_url": "https://open.spotify.com/artist/6Ff2omMMZOd8FWNqb980Ol",
-    "total_plays": 22,
+    "total_plays": 39,
     "first_seen": "2026-09-21",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-12-08",
     "genres": [
       "country"
     ],
@@ -50052,6 +50064,108 @@
         "name": "Copperhead Road - Live from Cain's Ballroom",
         "album": "Copperhead Road (Live from Cain's Ballroom)",
         "spotify_url": "https://open.spotify.com/track/5QgiUUON83m8xN7zRRRjRv",
+        "plays": 1
+      },
+      {
+        "name": "Everything Under The Sun - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/0rENYnaDFF6GzRuVinSi1f",
+        "plays": 1
+      },
+      {
+        "name": "Jailbreak - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/5fTnC4U9dWV3gEwNTYltIa",
+        "plays": 1
+      },
+      {
+        "name": "Wishful Thinking - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/5r0CX41eBOkVB0CaXR6qRN",
+        "plays": 1
+      },
+      {
+        "name": "Call It a Night - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/30MexPDLvKqjXef3lOWlm1",
+        "plays": 1
+      },
+      {
+        "name": "Leave It Alone - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/6ipSiurxvReoJ73q1W9PA6",
+        "plays": 1
+      },
+      {
+        "name": "Smoke & Embers - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/1PlWcXS83Z3KagspxH8tTu",
+        "plays": 1
+      },
+      {
+        "name": "O.D. - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/0ifvODIVkxqtuXiFCiuD8G",
+        "plays": 1
+      },
+      {
+        "name": "Arkansas Diamond - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/0OpKe3Ph1qMcGwkQb6A52R",
+        "plays": 1
+      },
+      {
+        "name": "Dustpiles - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/5FdwjFa4OBPMn8umCz7IjA",
+        "plays": 1
+      },
+      {
+        "name": "The Dress - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/7y6a81XDeKhITxcvEDvaj9",
+        "plays": 1
+      },
+      {
+        "name": "Otherside - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/75Zj2YsZJP1mWLk5kxMX7I",
+        "plays": 1
+      },
+      {
+        "name": "Dead Man Walkin' - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/5Jf75dlmsT6GwLM6hVWNyc",
+        "plays": 1
+      },
+      {
+        "name": "Out of Place - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/7jWRsqFjla18tKXOcFJA4J",
+        "plays": 1
+      },
+      {
+        "name": "Box of Bones - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/6IoqiPvtByrV8rZPuGlSPK",
+        "plays": 1
+      },
+      {
+        "name": "Copperhead Road - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/4HlZkXUSZSouF0sIzWdxbu",
+        "plays": 1
+      },
+      {
+        "name": "In Loving Melody - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/3VegB7Jpqau2YGNABrk62d",
+        "plays": 1
+      },
+      {
+        "name": "Your Whereabouts - Live from Cain's Ballroom",
+        "album": "Live from Cain's Ballroom",
+        "spotify_url": "https://open.spotify.com/track/6UIMLOg2bLsCO5NlER6OHN",
         "plays": 1
       }
     ]
@@ -54035,9 +54149,9 @@
     "id": "5iZ49r3ayCqsUesaetPDcr",
     "name": "Max Alan",
     "spotify_url": "https://open.spotify.com/artist/5iZ49r3ayCqsUesaetPDcr",
-    "total_plays": 1,
+    "total_plays": 2,
     "first_seen": "2026-11-15",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-12-08",
     "genres": [],
     "images": [
       {
@@ -54061,6 +54175,12 @@
         "name": "Love When We Were Young",
         "album": "Love When We Were Young",
         "spotify_url": "https://open.spotify.com/track/3haPvZE96Q55DuWrtyKeWb",
+        "plays": 1
+      },
+      {
+        "name": "Living Like You Know You're Gonna Die (feat. Effie Byrd)",
+        "album": "Songs for a Rainier Day",
+        "spotify_url": "https://open.spotify.com/track/0mstvKxMfh2TatbJpmAC5K",
         "plays": 1
       }
     ]
