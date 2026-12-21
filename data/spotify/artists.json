@@ -393,9 +393,9 @@
     "id": "0nJUwPwC9Ti4vvuJ0q3MfT",
     "name": "John Prine",
     "spotify_url": "https://open.spotify.com/artist/0nJUwPwC9Ti4vvuJ0q3MfT",
-    "total_plays": 70,
+    "total_plays": 71,
     "first_seen": "2026-02-13",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-19",
     "genres": [
       "americana",
       "folk",
@@ -424,7 +424,7 @@
         "name": "In Spite of Ourselves",
         "album": "In Spite Of Ourselves",
         "spotify_url": "https://open.spotify.com/track/2K2eLVi9HJ84T1dkifkQ9O",
-        "plays": 11
+        "plays": 12
       },
       {
         "name": "Spanish Pipedream",
@@ -600,9 +600,9 @@
     "id": "2H5elA2mJKrHmqkN9GSfkz",
     "name": "Gillian Welch",
     "spotify_url": "https://open.spotify.com/artist/2H5elA2mJKrHmqkN9GSfkz",
-    "total_plays": 42,
+    "total_plays": 43,
     "first_seen": "2026-02-13",
-    "last_seen": "2026-06-10",
+    "last_seen": "2026-12-19",
     "genres": [
       "americana",
       "bluegrass",
@@ -812,7 +812,7 @@
         "name": "I'll Fly Away",
         "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
         "spotify_url": "https://open.spotify.com/track/4rJtUMlnhJzlzlnxyoc3tb",
-        "plays": 2
+        "plays": 1
       },
       {
         "name": "You Only Have Your Soul",
@@ -3095,9 +3095,9 @@
     "id": "5s6TJEuHTr9GR894wc6VfP",
     "name": "Emmylou Harris",
     "spotify_url": "https://open.spotify.com/artist/5s6TJEuHTr9GR894wc6VfP",
-    "total_plays": 3,
+    "total_plays": 4,
     "first_seen": "2026-02-16",
-    "last_seen": "2026-03-03",
+    "last_seen": "2026-12-19",
     "genres": [
       "country rock",
       "americana",
@@ -3147,7 +3147,7 @@
         "name": "Didn't Leave Nobody But The Baby",
         "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
         "spotify_url": "https://open.spotify.com/track/7ESCrKC98mNhYZY9AenRMQ",
-        "plays": 2
+        "plays": 1
       }
     ]
   },
@@ -5710,9 +5710,9 @@
     "id": "5aIqB5nVVvmFsvSdExz408",
     "name": "Johann Sebastian Bach",
     "spotify_url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408",
-    "total_plays": 79,
+    "total_plays": 80,
     "first_seen": "2026-02-28",
-    "last_seen": "2026-10-17",
+    "last_seen": "2026-12-15",
     "genres": [
       "baroque",
       "classical",
@@ -6000,6 +6000,12 @@
         "name": "The Well-Tempered Clavier, Book 1: Fugue No. 5 in D Major, BWV 850",
         "album": "Glenn Gould plays Bach: The Well-Tempered Clavier Books I & II, BWV 846-893",
         "spotify_url": "https://open.spotify.com/track/3WQu9cgltS2A5zdNPYxobk",
+        "plays": 1
+      },
+      {
+        "name": "Christmas Oratorio, BWV 248, Part VI: X. Was will der Hölle Schrecken nun",
+        "album": "Bach: Weihnachtsoratorium, BWV 248",
+        "spotify_url": "https://open.spotify.com/track/5fMd0rR8QPlT3S64MoxoIW",
         "plays": 1
       },
       {
@@ -7245,9 +7251,9 @@
     "id": "7dGJo4pcD2V6oG8kP0tJRR",
     "name": "Eminem",
     "spotify_url": "https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR",
-    "total_plays": 128,
+    "total_plays": 158,
     "first_seen": "2026-02-26",
-    "last_seen": "2026-11-17",
+    "last_seen": "2026-12-20",
     "genres": [
       "rap",
       "hip hop"
@@ -7274,7 +7280,13 @@
         "name": "Houdini",
         "album": "The Death of Slim Shady (Coup De Grâce)",
         "spotify_url": "https://open.spotify.com/track/1CDQzbCz4KSQxHe7LMEgRM",
-        "plays": 8
+        "plays": 9
+      },
+      {
+        "name": "Fuel",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/5In8B6Om5OKrhwBMB4tXSi",
+        "plays": 5
       },
       {
         "name": "Trouble",
@@ -7325,9 +7337,57 @@
         "plays": 3
       },
       {
-        "name": "Fuel",
+        "name": "Road Rage",
         "album": "The Death of Slim Shady (Coup De Grâce)",
-        "spotify_url": "https://open.spotify.com/track/5In8B6Om5OKrhwBMB4tXSi",
+        "spotify_url": "https://open.spotify.com/track/0bBnrokPXtfwXQarqCu1Gz",
+        "plays": 3
+      },
+      {
+        "name": "Antichrist",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/0DIcssPpatAMqFXLZCxZMN",
+        "plays": 3
+      },
+      {
+        "name": "Lucifer",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/50No7LiVffAJCWIChZodmU",
+        "plays": 3
+      },
+      {
+        "name": "All You Got - skit",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/7y8n4wbMzsLMzTI6Qan02f",
+        "plays": 3
+      },
+      {
+        "name": "Evil",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/21LCotDEwR7R8qOnqPVzi9",
+        "plays": 3
+      },
+      {
+        "name": "Brand New Dance",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/77pfjsq0gSZwO8bYVTVROo",
+        "plays": 3
+      },
+      {
+        "name": "Trouble",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/59151GHN7yr5g9B3bqlGdR",
+        "plays": 3
+      },
+      {
+        "name": "Habits",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/7I3RalBqE7ZE0RSxgGlGlm",
+        "plays": 3
+      },
+      {
+        "name": "Renaissance",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/55u5QIlEuzCipJBtZPdJio",
         "plays": 3
       },
       {
@@ -7451,6 +7511,30 @@
         "plays": 2
       },
       {
+        "name": "Temporary",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/6uMGHQvhZq8YyT4kdnG1L3",
+        "plays": 2
+      },
+      {
+        "name": "Somebody Save Me",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/4HMUrFl8y6rQCzEbaGEkcj",
+        "plays": 2
+      },
+      {
+        "name": "Guilty Conscience 2",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/3LkXOTWDwskwciQoARFDzu",
+        "plays": 2
+      },
+      {
+        "name": "Breaking News - skit",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/0TDXeyH0hdiz0SZQo5w1nm",
+        "plays": 2
+      },
+      {
         "name": "Love Game",
         "album": "The Marshall Mathers LP2 (Deluxe)",
         "spotify_url": "https://open.spotify.com/track/0iMN420Q45isZVNlAqzPTW",
@@ -7496,84 +7580,6 @@
         "name": "Guilty Conscience 2",
         "album": "The Death of Slim Shady (Coup De Grâce): Expanded Mourner’s Edition",
         "spotify_url": "https://open.spotify.com/track/1rDFHwb60YvuSfaCSp0Q4p",
-        "plays": 1
-      },
-      {
-        "name": "Temporary",
-        "album": "The Death of Slim Shady (Coup De Grâce)",
-        "spotify_url": "https://open.spotify.com/track/6uMGHQvhZq8YyT4kdnG1L3",
-        "plays": 1
-      },
-      {
-        "name": "Somebody Save Me",
-        "album": "The Death of Slim Shady (Coup De Grâce)",
-        "spotify_url": "https://open.spotify.com/track/4HMUrFl8y6rQCzEbaGEkcj",
-        "plays": 1
-      },
-      {
-        "name": "Guilty Conscience 2",
-        "album": "The Death of Slim Shady (Coup De Grâce)",
-        "spotify_url": "https://open.spotify.com/track/3LkXOTWDwskwciQoARFDzu",
-        "plays": 1
-      },
-      {
-        "name": "Breaking News - skit",
-        "album": "The Death of Slim Shady (Coup De Grâce)",
-        "spotify_url": "https://open.spotify.com/track/0TDXeyH0hdiz0SZQo5w1nm",
-        "plays": 1
-      },
-      {
-        "name": "Road Rage",
-        "album": "The Death of Slim Shady (Coup De Grâce)",
-        "spotify_url": "https://open.spotify.com/track/0bBnrokPXtfwXQarqCu1Gz",
-        "plays": 1
-      },
-      {
-        "name": "Antichrist",
-        "album": "The Death of Slim Shady (Coup De Grâce)",
-        "spotify_url": "https://open.spotify.com/track/0DIcssPpatAMqFXLZCxZMN",
-        "plays": 1
-      },
-      {
-        "name": "Lucifer",
-        "album": "The Death of Slim Shady (Coup De Grâce)",
-        "spotify_url": "https://open.spotify.com/track/50No7LiVffAJCWIChZodmU",
-        "plays": 1
-      },
-      {
-        "name": "All You Got - skit",
-        "album": "The Death of Slim Shady (Coup De Grâce)",
-        "spotify_url": "https://open.spotify.com/track/7y8n4wbMzsLMzTI6Qan02f",
-        "plays": 1
-      },
-      {
-        "name": "Evil",
-        "album": "The Death of Slim Shady (Coup De Grâce)",
-        "spotify_url": "https://open.spotify.com/track/21LCotDEwR7R8qOnqPVzi9",
-        "plays": 1
-      },
-      {
-        "name": "Brand New Dance",
-        "album": "The Death of Slim Shady (Coup De Grâce)",
-        "spotify_url": "https://open.spotify.com/track/77pfjsq0gSZwO8bYVTVROo",
-        "plays": 1
-      },
-      {
-        "name": "Trouble",
-        "album": "The Death of Slim Shady (Coup De Grâce)",
-        "spotify_url": "https://open.spotify.com/track/59151GHN7yr5g9B3bqlGdR",
-        "plays": 1
-      },
-      {
-        "name": "Habits",
-        "album": "The Death of Slim Shady (Coup De Grâce)",
-        "spotify_url": "https://open.spotify.com/track/7I3RalBqE7ZE0RSxgGlGlm",
-        "plays": 1
-      },
-      {
-        "name": "Renaissance",
-        "album": "The Death of Slim Shady (Coup De Grâce)",
-        "spotify_url": "https://open.spotify.com/track/55u5QIlEuzCipJBtZPdJio",
         "plays": 1
       },
       {
@@ -7748,6 +7754,36 @@
         "name": "Killer (feat. Jack Harlow & Cordae) - Remix",
         "album": "Killer (feat. Jack Harlow & Cordae) [Remix]",
         "spotify_url": "https://open.spotify.com/track/7zl7kehxesNEo2pYkKXTSe",
+        "plays": 1
+      },
+      {
+        "name": "Zeus (feat. White Gold)",
+        "album": "Music To Be Murdered By - Side B (Deluxe Edition)",
+        "spotify_url": "https://open.spotify.com/track/2lPE6W6ONJKmBE6hLjpIYo",
+        "plays": 1
+      },
+      {
+        "name": "Guess Who’s Back - skit",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/0cyN7uQYxTlqwgyh6rm1IH",
+        "plays": 1
+      },
+      {
+        "name": "Tobey (feat. Big Sean and BabyTron)",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/1ymWIr4E5x6xORlDO0bXlP",
+        "plays": 1
+      },
+      {
+        "name": "Bad One",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/15qnOSRK5HMWOgL5HURhrc",
+        "plays": 1
+      },
+      {
+        "name": "Head Honcho",
+        "album": "The Death of Slim Shady (Coup De Grâce)",
+        "spotify_url": "https://open.spotify.com/track/7GXOXYdU950eRvk5rUAE8F",
         "plays": 1
       },
       {
@@ -20146,9 +20182,9 @@
     "id": "47odibUtrN3lnWx0p0pk2P",
     "name": "Ornette Coleman",
     "spotify_url": "https://open.spotify.com/artist/47odibUtrN3lnWx0p0pk2P",
-    "total_plays": 1,
+    "total_plays": 37,
     "first_seen": "2026-03-10",
-    "last_seen": "2026-03-10",
+    "last_seen": "2026-12-17",
     "genres": [
       "free jazz",
       "jazz",
@@ -20184,13 +20220,199 @@
         "name": "Lonely Woman",
         "album": "The Shape Of Jazz To Come",
         "spotify_url": "https://open.spotify.com/track/23aDP04QX8MAHA99FLaPtN",
+        "plays": 2
+      },
+      {
+        "name": "Free Jazz - Pts. 1 & 2",
+        "album": "Free Jazz",
+        "spotify_url": "https://open.spotify.com/track/6V8P6r0oHuTorKcoDYN0mv",
+        "plays": 2
+      },
+      {
+        "name": "Giggin' - Instrumental",
+        "album": "Tomorrow Is The Question!",
+        "spotify_url": "https://open.spotify.com/track/1ihjt33C2luAAgrQfLdsed",
+        "plays": 2
+      },
+      {
+        "name": "Broad Way Blues",
+        "album": "New York Is Now!",
+        "spotify_url": "https://open.spotify.com/track/3ASbn4OVbcg1tnSjmdyREe",
+        "plays": 2
+      },
+      {
+        "name": "Mind And Time - Instrumental",
+        "album": "Tomorrow Is The Question!",
+        "spotify_url": "https://open.spotify.com/track/55bocfGbJARpi1hLhtllHF",
+        "plays": 1
+      },
+      {
+        "name": "Embraceable You",
+        "album": "This Is Our Music",
+        "spotify_url": "https://open.spotify.com/track/5Me5oapVmeRGGeva14qwhW",
+        "plays": 1
+      },
+      {
+        "name": "What Reason Could I Give",
+        "album": "The Complete Science Fiction Sessions",
+        "spotify_url": "https://open.spotify.com/track/2RgVxxX5Pve3b4y32TiFl1",
+        "plays": 1
+      },
+      {
+        "name": "Rejoicing - Instrumental",
+        "album": "Tomorrow Is The Question!",
+        "spotify_url": "https://open.spotify.com/track/2KoQh9Ojh5K1PhQKAavrPv",
+        "plays": 1
+      },
+      {
+        "name": "Poise",
+        "album": "This Is Our Music",
+        "spotify_url": "https://open.spotify.com/track/6JPZjG7D8A7UIO7xn2tS0N",
+        "plays": 1
+      },
+      {
+        "name": "The Disguise",
+        "album": "Something Else!!!!: The Music Of Ornette Coleman (Original Jazz Classics Remasters)",
+        "spotify_url": "https://open.spotify.com/track/5O69mkvVDqAEtt0FWUDPtl",
+        "plays": 1
+      },
+      {
+        "name": "Compassion - Instrumental",
+        "album": "Tomorrow Is The Question!",
+        "spotify_url": "https://open.spotify.com/track/7uNpbdrwdtWaktp917DyGC",
+        "plays": 1
+      },
+      {
+        "name": "The Military",
+        "album": "Skies Of America",
+        "spotify_url": "https://open.spotify.com/track/4tG4HOarRNyWdkObEPwDum",
+        "plays": 1
+      },
+      {
+        "name": "Chanting",
+        "album": "Virgin Beauty",
+        "spotify_url": "https://open.spotify.com/track/3r1PDPRXWzXCZJJQeiowfx",
+        "plays": 1
+      },
+      {
+        "name": "Tears Inside - Instrumental",
+        "album": "Tomorrow Is The Question!",
+        "spotify_url": "https://open.spotify.com/track/5sz5Np3pDW4fCpLC4s1AdV",
+        "plays": 1
+      },
+      {
+        "name": "Bird Food",
+        "album": "Change Of The Century",
+        "spotify_url": "https://open.spotify.com/track/74ZDVhXBegMADxv0thqBpL",
+        "plays": 1
+      },
+      {
+        "name": "Jayne",
+        "album": "Something Else!!!!: The Music Of Ornette Coleman (Original Jazz Classics Remasters)",
+        "spotify_url": "https://open.spotify.com/track/5qTgtvp1TXGPYwymeNcaX1",
+        "plays": 1
+      },
+      {
+        "name": "The Face of the Bass",
+        "album": "Change Of The Century",
+        "spotify_url": "https://open.spotify.com/track/2LyNWKPE6q4MUmQwPWc556",
+        "plays": 1
+      },
+      {
+        "name": "Chippie",
+        "album": "Something Else!!!!: The Music Of Ornette Coleman (Original Jazz Classics Remasters)",
+        "spotify_url": "https://open.spotify.com/track/1w1d7yb2Hb84aIYqvLkHLL",
+        "plays": 1
+      },
+      {
+        "name": "Forerunner",
+        "album": "Change Of The Century",
+        "spotify_url": "https://open.spotify.com/track/6dFKAQjsyP8mXKl8IjlGfj",
         "plays": 1
       },
       {
         "name": "Tomorrow Is The Question! - Instrumental",
         "album": "Tomorrow Is The Question!",
         "spotify_url": "https://open.spotify.com/track/7ql89p8OTrMIGBn1YPLxN3",
-        "plays": 2
+        "plays": 1
+      },
+      {
+        "name": "Free",
+        "album": "Change Of The Century",
+        "spotify_url": "https://open.spotify.com/track/2ebguJplrHj0H6VxzfYw2U",
+        "plays": 1
+      },
+      {
+        "name": "The New Anthem",
+        "album": "Skies Of America",
+        "spotify_url": "https://open.spotify.com/track/0gcllLTk2Eowc992mEhsCc",
+        "plays": 1
+      },
+      {
+        "name": "Invisible",
+        "album": "Something Else!!!!: The Music Of Ornette Coleman (Original Jazz Classics Remasters)",
+        "spotify_url": "https://open.spotify.com/track/2lwlScELPERmPJzsemoone",
+        "plays": 1
+      },
+      {
+        "name": "Una Muy Bonita",
+        "album": "Change Of The Century",
+        "spotify_url": "https://open.spotify.com/track/1FTxYML3zHcYKlEgLDkEYA",
+        "plays": 1
+      },
+      {
+        "name": "P.S. Unless One Has (Blues Connotation)",
+        "album": "This Is Our Music",
+        "spotify_url": "https://open.spotify.com/track/2zrlzgQa34sVExHMKqkjTA",
+        "plays": 1
+      },
+      {
+        "name": "The Blessing",
+        "album": "Something Else!!!!: The Music Of Ornette Coleman (Original Jazz Classics Remasters)",
+        "spotify_url": "https://open.spotify.com/track/09AXI44IaJq2aeIFpfueAF",
+        "plays": 1
+      },
+      {
+        "name": "Chronology",
+        "album": "The Shape Of Jazz To Come",
+        "spotify_url": "https://open.spotify.com/track/14FkDSrkQPko4YMhx6dLI2",
+        "plays": 1
+      },
+      {
+        "name": "Focus on Sanity",
+        "album": "The Shape Of Jazz To Come",
+        "spotify_url": "https://open.spotify.com/track/59OezEtep4hCy0n62Z3js5",
+        "plays": 1
+      },
+      {
+        "name": "Congeniality",
+        "album": "The Shape Of Jazz To Come",
+        "spotify_url": "https://open.spotify.com/track/20cLrU1NlLJlOhPO3CkX9G",
+        "plays": 1
+      },
+      {
+        "name": "Eventually",
+        "album": "The Shape Of Jazz To Come",
+        "spotify_url": "https://open.spotify.com/track/4m4CTIkJedguy5kK4tLPC0",
+        "plays": 1
+      },
+      {
+        "name": "When Will The Blues Leave?",
+        "album": "Something Else!!!!: The Music Of Ornette Coleman (Original Jazz Classics Remasters)",
+        "spotify_url": "https://open.spotify.com/track/4LmLxaTfPM1yrtqpX86rLx",
+        "plays": 1
+      },
+      {
+        "name": "Ramblin'",
+        "album": "Change Of The Century",
+        "spotify_url": "https://open.spotify.com/track/2pImPndG2OefK9n5kDVRWB",
+        "plays": 1
+      },
+      {
+        "name": "Peace",
+        "album": "The Shape Of Jazz To Come",
+        "spotify_url": "https://open.spotify.com/track/4TrzjMsOnd1KWkWrsDRB3u",
+        "plays": 1
       }
     ]
   },
@@ -20364,9 +20586,9 @@
     "id": "4DSDa4HvAWqvb3dMHUOAfd",
     "name": "Stephen Wilson Jr.",
     "spotify_url": "https://open.spotify.com/artist/4DSDa4HvAWqvb3dMHUOAfd",
-    "total_plays": 340,
+    "total_plays": 352,
     "first_seen": "2026-03-20",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-20",
     "genres": [],
     "images": [
       {
@@ -20645,6 +20867,18 @@
         "plays": 2
       },
       {
+        "name": "Father's Søn",
+        "album": "søn of dad",
+        "spotify_url": "https://open.spotify.com/track/6HpX1vw7fklrHFrHkWUQIT",
+        "plays": 2
+      },
+      {
+        "name": "patches",
+        "album": "søn of dad",
+        "spotify_url": "https://open.spotify.com/track/0YofiEuDlQQdV5ScKEwi2X",
+        "plays": 2
+      },
+      {
         "name": "Preacher’s Kid",
         "album": "Hardwired",
         "spotify_url": "https://open.spotify.com/track/2wBWtadwd0wQsTxnr66XOs",
@@ -20711,18 +20945,6 @@
         "plays": 1
       },
       {
-        "name": "Father's Søn",
-        "album": "søn of dad",
-        "spotify_url": "https://open.spotify.com/track/6HpX1vw7fklrHFrHkWUQIT",
-        "plays": 1
-      },
-      {
-        "name": "patches",
-        "album": "søn of dad",
-        "spotify_url": "https://open.spotify.com/track/0YofiEuDlQQdV5ScKEwi2X",
-        "plays": 1
-      },
-      {
         "name": "Hunger Strike - Live from Ohana Fest / 2026",
         "album": "Hunger Strike (Live from Ohana Fest / 2026)",
         "spotify_url": "https://open.spotify.com/track/4j3MfshlTT9PnxCvor4jwJ",
@@ -20732,6 +20954,66 @@
         "name": "I'm a Song (feat. Chris Stapleton)",
         "album": "I'm a Song",
         "spotify_url": "https://open.spotify.com/track/0v9ZnTzTMTkl4hkJT8yVGE",
+        "plays": 1
+      },
+      {
+        "name": "Hometown",
+        "album": "søn of dad",
+        "spotify_url": "https://open.spotify.com/track/7oKJH3A31yrTrevDaIpg2k",
+        "plays": 1
+      },
+      {
+        "name": "Holler from the Holler",
+        "album": "søn of dad",
+        "spotify_url": "https://open.spotify.com/track/0aRYDdWGumAY0JoMMrZd8w",
+        "plays": 1
+      },
+      {
+        "name": "Calico Creek",
+        "album": "søn of dad",
+        "spotify_url": "https://open.spotify.com/track/4Bar5PtQEAw4uF2LUwwlx5",
+        "plays": 1
+      },
+      {
+        "name": "Hang in There",
+        "album": "søn of dad",
+        "spotify_url": "https://open.spotify.com/track/3ANno8pR6tSqHEnZgKvI3O",
+        "plays": 1
+      },
+      {
+        "name": "Grief is Only Love",
+        "album": "søn of dad",
+        "spotify_url": "https://open.spotify.com/track/4aYkF6dXd4tNGYXxCeb8eP",
+        "plays": 1
+      },
+      {
+        "name": "twisted",
+        "album": "søn of dad",
+        "spotify_url": "https://open.spotify.com/track/0r69rD5kUBvXBk0jE4JHsw",
+        "plays": 1
+      },
+      {
+        "name": "Year to Be Young 1994",
+        "album": "søn of dad",
+        "spotify_url": "https://open.spotify.com/track/54AGuPFt1U5HUk2Xr4DGhR",
+        "plays": 1
+      },
+      {
+        "name": "Mighty Beast",
+        "album": "søn of dad",
+        "spotify_url": "https://open.spotify.com/track/7aAeb3U4m2zhoCqSAX4eCJ",
+        "plays": 1
+      },
+      {
+        "name": "Werewolf",
+        "album": "søn of dad",
+        "spotify_url": "https://open.spotify.com/track/6u3z3BEL2hbxYkWHMNSIdT",
+        "plays": 1
+      },
+      {
+        "name": "American Gothic",
+        "album": "søn of dad",
+        "spotify_url": "https://open.spotify.com/track/45IdTQijzMoY6evAD7RBsG",
         "plays": 1
       },
       {
@@ -23658,9 +23940,9 @@
     "id": "1ZN1c1qWEGZNX1pGeKCPpf",
     "name": "Billy Strings",
     "spotify_url": "https://open.spotify.com/artist/1ZN1c1qWEGZNX1pGeKCPpf",
-    "total_plays": 110,
+    "total_plays": 195,
     "first_seen": "2026-03-28",
-    "last_seen": "2026-10-16",
+    "last_seen": "2026-12-20",
     "genres": [
       "bluegrass",
       "newgrass",
@@ -23689,6 +23971,12 @@
         "name": "Gild the Lily",
         "album": "Highway Prayers",
         "spotify_url": "https://open.spotify.com/track/181YsWsKwhTmoHYZ4xtiuZ",
+        "plays": 12
+      },
+      {
+        "name": "Don't Be Calling Me (at 4AM)",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/6CFo1E3PgvY75aDXBfEJyp",
         "plays": 7
       },
       {
@@ -23698,21 +23986,81 @@
         "plays": 6
       },
       {
+        "name": "My Alice",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/3FuaU7DREr1IxW2mdVL2er",
+        "plays": 6
+      },
+      {
+        "name": "Seven Weeks In County",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/11QaIfFgR5UABW4BkKEoeL",
+        "plays": 6
+      },
+      {
+        "name": "In the Clear",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/1OHUFbsydldp8XYYgl11zk",
+        "plays": 6
+      },
+      {
+        "name": "Leaning on a Travelin' Song",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/0Frqa2RKGM1D3JfOlIK133",
+        "plays": 6
+      },
+      {
+        "name": "Escanaba",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/0TR6IW2Wk8NQCAsU0ecAc7",
+        "plays": 6
+      },
+      {
+        "name": "Cabin Song",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/0HOvCDkrJt0EV9zUblj2jd",
+        "plays": 5
+      },
+      {
+        "name": "Stratosphere Blues / I Believe in You",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/4V2hqEB9RNoa2OBZP3tDhL",
+        "plays": 5
+      },
+      {
         "name": "Carry Us Home",
         "album": "So Much For Goodbyes",
         "spotify_url": "https://open.spotify.com/track/6bOvkth6LOFrJbywr4JQJt",
         "plays": 4
       },
       {
+        "name": "Richard Petty",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/77vfp7HY2M3d1KZTPgFBfF",
+        "plays": 4
+      },
+      {
+        "name": "Gone a Long Time",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/4xdTtglX6GUyseNIG5WQYz",
+        "plays": 4
+      },
+      {
+        "name": "Be Your Man",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/6GiJfHYMNpvrFKzzHzm4RU",
+        "plays": 4
+      },
+      {
+        "name": "Malfunction Junction",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/70TpmiBQ53x2WZLQb2JJGI",
+        "plays": 4
+      },
+      {
         "name": "Away From The Mire",
         "album": "Home",
         "spotify_url": "https://open.spotify.com/track/6oPDKGwBri4OLQX5IYu02T",
-        "plays": 3
-      },
-      {
-        "name": "My Alice",
-        "album": "Highway Prayers",
-        "spotify_url": "https://open.spotify.com/track/3FuaU7DREr1IxW2mdVL2er",
         "plays": 3
       },
       {
@@ -23761,6 +24109,48 @@
         "name": "Mill Town Flood",
         "album": "So Much For Goodbyes",
         "spotify_url": "https://open.spotify.com/track/45n4v0BSKMU4YnFClTSfux",
+        "plays": 3
+      },
+      {
+        "name": "The Beginning of the End",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/1aZxYOru8gKFDYg4DyP2DR",
+        "plays": 3
+      },
+      {
+        "name": "Happy Hollow",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/2eaKMZH1l0WnAn2v0XzfMT",
+        "plays": 3
+      },
+      {
+        "name": "Leadfoot",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/7437AlcaybAuvOGrLOhrg5",
+        "plays": 3
+      },
+      {
+        "name": "MORBUD4ME",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/31QGCBpetbobYK7w5vEddE",
+        "plays": 3
+      },
+      {
+        "name": "Seney Stretch",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/5Rv5AHQvRLDTsOzT1hdlpy",
+        "plays": 3
+      },
+      {
+        "name": "It Ain't Before",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/3PIe6g0dZ7QmKd41zrAekj",
+        "plays": 3
+      },
+      {
+        "name": "Catch and Release",
+        "album": "Highway Prayers",
+        "spotify_url": "https://open.spotify.com/track/6CNSTLAbObYVlH5s5TbNFn",
         "plays": 3
       },
       {
@@ -23896,6 +24286,12 @@
         "plays": 2
       },
       {
+        "name": "Dust in a Baggie",
+        "album": "Billy Strings - EP",
+        "spotify_url": "https://open.spotify.com/track/2Lk8XTulavagQOrYqFpGB8",
+        "plays": 2
+      },
+      {
         "name": "Highway Hypnosis",
         "album": "Home",
         "spotify_url": "https://open.spotify.com/track/2KcRgaIPQII64xPLyS4cPG",
@@ -23968,12 +24364,6 @@
         "plays": 1
       },
       {
-        "name": "Seven Weeks In County",
-        "album": "Highway Prayers",
-        "spotify_url": "https://open.spotify.com/track/11QaIfFgR5UABW4BkKEoeL",
-        "plays": 1
-      },
-      {
         "name": "Enough To Leave",
         "album": "Home",
         "spotify_url": "https://open.spotify.com/track/5lTtP7bCPxFbOdqoVja1WT",
@@ -23986,27 +24376,15 @@
         "plays": 1
       },
       {
-        "name": "In the Clear",
-        "album": "Highway Prayers",
-        "spotify_url": "https://open.spotify.com/track/1OHUFbsydldp8XYYgl11zk",
+        "name": "Listen To The Radio",
+        "album": "Listen To The Radio",
+        "spotify_url": "https://open.spotify.com/track/6n9PvbAoQtDe3AEMbS8v70",
         "plays": 1
       },
       {
-        "name": "Dust in a Baggie",
-        "album": "Billy Strings - EP",
-        "spotify_url": "https://open.spotify.com/track/2Lk8XTulavagQOrYqFpGB8",
-        "plays": 1
-      },
-      {
-        "name": "Leaning on a Travelin' Song",
-        "album": "Highway Prayers",
-        "spotify_url": "https://open.spotify.com/track/0Frqa2RKGM1D3JfOlIK133",
-        "plays": 1
-      },
-      {
-        "name": "Richard Petty",
-        "album": "Highway Prayers",
-        "spotify_url": "https://open.spotify.com/track/77vfp7HY2M3d1KZTPgFBfF",
+        "name": "Hellbender",
+        "album": "Renewal",
+        "spotify_url": "https://open.spotify.com/track/7iq9NlSaGxx4gTT7lJkaR8",
         "plays": 1
       }
     ]
@@ -27101,9 +27479,9 @@
     "id": "5J6L7N6B4nI1M5cwa29mQG",
     "name": "Alison Krauss",
     "spotify_url": "https://open.spotify.com/artist/5J6L7N6B4nI1M5cwa29mQG",
-    "total_plays": 1,
+    "total_plays": 2,
     "first_seen": "2026-04-25",
-    "last_seen": "2026-04-25",
+    "last_seen": "2026-12-19",
     "genres": [
       "bluegrass",
       "christian bluegrass",
@@ -27132,6 +27510,12 @@
         "name": "And When I Die",
         "album": "Map to the Treasure: Reimagining Laura Nyro",
         "spotify_url": "https://open.spotify.com/track/1GTnxPtYGhwZXvGR0C8i78",
+        "plays": 1
+      },
+      {
+        "name": "Down To The River To Pray",
+        "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
+        "spotify_url": "https://open.spotify.com/track/79x6uDDP9EAT5c35zOZhXv",
         "plays": 1
       },
       {
@@ -28348,9 +28732,9 @@
     "id": "1rXr1ZnvbRoYBaedIl9v4v",
     "name": "Drive-By Truckers",
     "spotify_url": "https://open.spotify.com/artist/1rXr1ZnvbRoYBaedIl9v4v",
-    "total_plays": 3,
+    "total_plays": 4,
     "first_seen": "2026-05-03",
-    "last_seen": "2026-08-08",
+    "last_seen": "2026-12-15",
     "genres": [
       "alt country",
       "southern rock",
@@ -28387,6 +28771,12 @@
         "name": "Gravity's Gone",
         "album": "A Blessing and a Curse",
         "spotify_url": "https://open.spotify.com/track/09n5OiITfOYyL5s4zTn9PE",
+        "plays": 1
+      },
+      {
+        "name": "Goddamn Lonely Love - Remastered",
+        "album": "The Complete Dirty South",
+        "spotify_url": "https://open.spotify.com/track/3WleDaSpM6TdoAnJVlBuoQ",
         "plays": 1
       }
     ]
@@ -28485,9 +28875,9 @@
     "id": "3vDpQbGnzRbRVirXlfQagB",
     "name": "Sturgill Simpson",
     "spotify_url": "https://open.spotify.com/artist/3vDpQbGnzRbRVirXlfQagB",
-    "total_plays": 33,
+    "total_plays": 36,
     "first_seen": "2026-05-03",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-19",
     "genres": [
       "outlaw country",
       "alt country",
@@ -28516,15 +28906,15 @@
     ],
     "top_tracks": [
       {
-        "name": "Ol' Dood (Pt. II)",
-        "album": "The Ballad of Dood & Juanita",
-        "spotify_url": "https://open.spotify.com/track/1jmCpYafZoV4vPms0oBJuJ",
-        "plays": 3
-      },
-      {
         "name": "Sam",
         "album": "The Ballad of Dood & Juanita",
         "spotify_url": "https://open.spotify.com/track/6G6CnnD1hu6oEZosbYa8jU",
+        "plays": 4
+      },
+      {
+        "name": "Ol' Dood (Pt. II)",
+        "album": "The Ballad of Dood & Juanita",
+        "spotify_url": "https://open.spotify.com/track/1jmCpYafZoV4vPms0oBJuJ",
         "plays": 3
       },
       {
@@ -28639,6 +29029,18 @@
         "name": "Living the Dream",
         "album": "Metamodern Sounds in Country Music",
         "spotify_url": "https://open.spotify.com/track/5QWCAA46QPczllv7BkF5tj",
+        "plays": 1
+      },
+      {
+        "name": "Breakers Roar",
+        "album": "Cuttin' Grass - Vol. 1 (Butcher Shoppe Sessions)",
+        "spotify_url": "https://open.spotify.com/track/25Nw1MIzPbDHBvXiuoL5ML",
+        "plays": 1
+      },
+      {
+        "name": "Panbowl - Bonus Track",
+        "album": "Metamodern Sounds in Country Music",
+        "spotify_url": "https://open.spotify.com/track/0u9vTQC8S116B34ftis1pa",
         "plays": 1
       }
     ]
@@ -34005,9 +34407,9 @@
     "id": "2VAvhf61GgLYmC6C8anyX1",
     "name": "Boards of Canada",
     "spotify_url": "https://open.spotify.com/artist/2VAvhf61GgLYmC6C8anyX1",
-    "total_plays": 10,
+    "total_plays": 26,
     "first_seen": "2026-05-30",
-    "last_seen": "2026-05-31",
+    "last_seen": "2026-12-18",
     "genres": [
       "idm",
       "ambient",
@@ -34037,7 +34439,13 @@
         "name": "Peacock Tail",
         "album": "The Campfire Headphase",
         "spotify_url": "https://open.spotify.com/track/2DQlQcYponGtEwvEHRHYvu",
-        "plays": 1
+        "plays": 3
+      },
+      {
+        "name": "Dayvan Cowboy",
+        "album": "The Campfire Headphase",
+        "spotify_url": "https://open.spotify.com/track/2J4lJMCuFCA0zlwFOjePD5",
+        "plays": 2
       },
       {
         "name": "Beware The Friendly Stranger",
@@ -34064,12 +34472,6 @@
         "plays": 1
       },
       {
-        "name": "Dayvan Cowboy",
-        "album": "The Campfire Headphase",
-        "spotify_url": "https://open.spotify.com/track/2J4lJMCuFCA0zlwFOjePD5",
-        "plays": 1
-      },
-      {
         "name": "Introit",
         "album": "Prophecy At 1420 MHz",
         "spotify_url": "https://open.spotify.com/track/68j6NKcGW2oCHZ0V2FDMbo",
@@ -34091,6 +34493,84 @@
         "name": "Prophecy At 1420 MHz",
         "album": "Prophecy At 1420 MHz",
         "spotify_url": "https://open.spotify.com/track/4gYaI1S9Qug6B96E2HwxeN",
+        "plays": 1
+      },
+      {
+        "name": "Farewell Fire",
+        "album": "The Campfire Headphase",
+        "spotify_url": "https://open.spotify.com/track/7nGcvTc6L3wETzGELw5qrT",
+        "plays": 1
+      },
+      {
+        "name": "Tears From The Compound Eye",
+        "album": "The Campfire Headphase",
+        "spotify_url": "https://open.spotify.com/track/4G794o3M8KSCqO9QXpPYar",
+        "plays": 1
+      },
+      {
+        "name": "Slow This Bird Down",
+        "album": "The Campfire Headphase",
+        "spotify_url": "https://open.spotify.com/track/09iE6JolmQBpsp8bFaqsOI",
+        "plays": 1
+      },
+      {
+        "name": "Constants Are Changing",
+        "album": "The Campfire Headphase",
+        "spotify_url": "https://open.spotify.com/track/5ivVLMrixj6Qtw9HgX8EuD",
+        "plays": 1
+      },
+      {
+        "name": "Hey Saturday Sun",
+        "album": "The Campfire Headphase",
+        "spotify_url": "https://open.spotify.com/track/4X2dM6tNHJ3xWQvH30QzAE",
+        "plays": 1
+      },
+      {
+        "name": "Ataronchronon",
+        "album": "The Campfire Headphase",
+        "spotify_url": "https://open.spotify.com/track/3xGBxNYkOxADllwnLR4arr",
+        "plays": 1
+      },
+      {
+        "name": "Oscar See Through Red Eye",
+        "album": "The Campfire Headphase",
+        "spotify_url": "https://open.spotify.com/track/62In8NQKlFB34uMQf7oz1v",
+        "plays": 1
+      },
+      {
+        "name": "Sherbet Head",
+        "album": "The Campfire Headphase",
+        "spotify_url": "https://open.spotify.com/track/4A14Tvo2k0Ty2RWHdwj1ZD",
+        "plays": 1
+      },
+      {
+        "name": "84 Pontiac Dream",
+        "album": "The Campfire Headphase",
+        "spotify_url": "https://open.spotify.com/track/3OCdESWPOKid5hAZ4wP0q1",
+        "plays": 1
+      },
+      {
+        "name": "A Moment Of Clarity",
+        "album": "The Campfire Headphase",
+        "spotify_url": "https://open.spotify.com/track/1MMsn8AfguMOJMvSDxy6wo",
+        "plays": 1
+      },
+      {
+        "name": "Satellite Anthem Icarus",
+        "album": "The Campfire Headphase",
+        "spotify_url": "https://open.spotify.com/track/4b3i2rXFZx9JqQQq9KuVAj",
+        "plays": 1
+      },
+      {
+        "name": "Chromakey Dreamcoat",
+        "album": "The Campfire Headphase",
+        "spotify_url": "https://open.spotify.com/track/6ebsOJuLxaE2ArKhm1DMqP",
+        "plays": 1
+      },
+      {
+        "name": "Into The Rainbow Vein",
+        "album": "The Campfire Headphase",
+        "spotify_url": "https://open.spotify.com/track/2Wo9U9sM6oi6hl5ZSBSA0B",
         "plays": 1
       }
     ]
@@ -38047,9 +38527,9 @@
     "id": "0NAr5zThPfMx26ISgooQK6",
     "name": "John Hartford",
     "spotify_url": "https://open.spotify.com/artist/0NAr5zThPfMx26ISgooQK6",
-    "total_plays": 1,
+    "total_plays": 3,
     "first_seen": "2026-06-17",
-    "last_seen": "2026-06-17",
+    "last_seen": "2026-12-19",
     "genres": [
       "bluegrass",
       "newgrass",
@@ -38082,6 +38562,18 @@
         "name": "In Tall Buildings",
         "album": "Nobody Knows What You Do",
         "spotify_url": "https://open.spotify.com/track/2XRwHP0xxXbkPPFj1p5mId",
+        "plays": 1
+      },
+      {
+        "name": "Indian War Whoop",
+        "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
+        "spotify_url": "https://open.spotify.com/track/24KOm6f014u1lN5hdONqCb",
+        "plays": 1
+      },
+      {
+        "name": "I Am A Man Of Constant Sorrow - Instrumental",
+        "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
+        "spotify_url": "https://open.spotify.com/track/39CbxPVnwNbbiHsen4NrxL",
         "plays": 1
       }
     ]
@@ -38156,9 +38648,9 @@
     "id": "3oVcF3VdpMuvMvLLyHPT4t",
     "name": "Sierra Ferrell",
     "spotify_url": "https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t",
-    "total_plays": 4,
+    "total_plays": 5,
     "first_seen": "2026-06-17",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-14",
     "genres": [
       "americana",
       "bluegrass",
@@ -38198,6 +38690,12 @@
         "name": "American Dreaming",
         "album": "Trail Of Flowers",
         "spotify_url": "https://open.spotify.com/track/00cGNx0otxcMeD4GZHAJtq",
+        "plays": 1
+      },
+      {
+        "name": "American Dreaming - Alternative Version",
+        "album": "American Dreaming (Alternative Version)",
+        "spotify_url": "https://open.spotify.com/track/6a0JMe2oYyHaoG3IZWByTK",
         "plays": 1
       },
       {
@@ -38836,9 +39334,9 @@
     "id": "5R55ruC73ANyzDSOzIZjNc",
     "name": "Johnny Blue Skies",
     "spotify_url": "https://open.spotify.com/artist/5R55ruC73ANyzDSOzIZjNc",
-    "total_plays": 4,
+    "total_plays": 6,
     "first_seen": "2026-06-23",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-15",
     "genres": [
       "alt country"
     ],
@@ -38882,6 +39380,18 @@
         "name": "Jupiter's Faerie",
         "album": "Passage Du Desir",
         "spotify_url": "https://open.spotify.com/track/1WweH9wK4YYNlGmYO4FHTQ",
+        "plays": 1
+      },
+      {
+        "name": "One For The Road",
+        "album": "Passage Du Desir",
+        "spotify_url": "https://open.spotify.com/track/7ihtYx3nhirCyZtV8CC5Rx",
+        "plays": 1
+      },
+      {
+        "name": "Swamp of Sadness",
+        "album": "Passage Du Desir",
+        "spotify_url": "https://open.spotify.com/track/4YaCsWMznftA6hW5l6ghZ8",
         "plays": 1
       }
     ]
@@ -43507,9 +44017,9 @@
     "id": "675tsBPpaZtqyiBwEf3ZEP",
     "name": "Watchhouse",
     "spotify_url": "https://open.spotify.com/artist/675tsBPpaZtqyiBwEf3ZEP",
-    "total_plays": 2,
+    "total_plays": 3,
     "first_seen": "2026-08-02",
-    "last_seen": "2026-09-08",
+    "last_seen": "2026-12-15",
     "genres": [
       "bluegrass",
       "americana",
@@ -43539,6 +44049,12 @@
         "album": "Blindfaller",
         "spotify_url": "https://open.spotify.com/track/0EIS2zaB3aQGtKOvzrodOU",
         "plays": 2
+      },
+      {
+        "name": "The Wolves - Live",
+        "album": "Live on Mountain Stage: Outlaws and Outliers",
+        "spotify_url": "https://open.spotify.com/track/6bdPTsv3jjST5ypLAyVh1Q",
+        "plays": 1
       }
     ]
   },
@@ -43546,9 +44062,9 @@
     "id": "3bLSAQPeix7Xm2e5Gtn48R",
     "name": "The Steeldrivers",
     "spotify_url": "https://open.spotify.com/artist/3bLSAQPeix7Xm2e5Gtn48R",
-    "total_plays": 3,
+    "total_plays": 4,
     "first_seen": "2026-08-02",
-    "last_seen": "2026-09-08",
+    "last_seen": "2026-12-15",
     "genres": [
       "bluegrass",
       "newgrass",
@@ -43577,6 +44093,12 @@
     ],
     "top_tracks": [
       {
+        "name": "Where Rainbows Never Die",
+        "album": "Reckless",
+        "spotify_url": "https://open.spotify.com/track/2gE58DQyqgsvsK87SWUN62",
+        "plays": 2
+      },
+      {
         "name": "Drinkin' Dark Whiskey",
         "album": "The SteelDrivers",
         "spotify_url": "https://open.spotify.com/track/2Kh2C5PbekvEilbCOTzTt1",
@@ -43586,12 +44108,6 @@
         "name": "Blue Side Of The Mountain",
         "album": "The SteelDrivers",
         "spotify_url": "https://open.spotify.com/track/5RQsNib1m9Hxo2AIjJcdpK",
-        "plays": 1
-      },
-      {
-        "name": "Where Rainbows Never Die",
-        "album": "Reckless",
-        "spotify_url": "https://open.spotify.com/track/2gE58DQyqgsvsK87SWUN62",
         "plays": 1
       }
     ]
@@ -46520,9 +47036,9 @@
     "id": "3T0CG1MKkAu9rxA2ezgyLC",
     "name": "The Soggy Bottom Boys",
     "spotify_url": "https://open.spotify.com/artist/3T0CG1MKkAu9rxA2ezgyLC",
-    "total_plays": 2,
+    "total_plays": 6,
     "first_seen": "2026-08-03",
-    "last_seen": "2026-08-03",
+    "last_seen": "2026-12-19",
     "genres": [
       "bluegrass",
       "outlaw country"
@@ -46544,13 +47060,19 @@
         "name": "In The Jailhouse Now",
         "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
         "spotify_url": "https://open.spotify.com/track/7nCfgsjUCQUogw3MY5tEeR",
-        "plays": 1
+        "plays": 2
       },
       {
         "name": "I Am A Man Of Constant Sorrow - Radio Edit",
         "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
         "spotify_url": "https://open.spotify.com/track/0YwNdeDFbGP6AGwsQrtzdY",
-        "plays": 1
+        "plays": 2
+      },
+      {
+        "name": "I Am A Man Of Constant Sorrow - With Band",
+        "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
+        "spotify_url": "https://open.spotify.com/track/6NfXJzeyMsV48pM6zegv0s",
+        "plays": 2
       }
     ]
   },
@@ -46598,9 +47120,9 @@
     "id": "75d2SGqtUsggybmf1BlbPd",
     "name": "The Whites",
     "spotify_url": "https://open.spotify.com/artist/75d2SGqtUsggybmf1BlbPd",
-    "total_plays": 1,
+    "total_plays": 2,
     "first_seen": "2026-08-03",
-    "last_seen": "2026-08-03",
+    "last_seen": "2026-12-19",
     "genres": [
       "bluegrass",
       "christian bluegrass"
@@ -46632,7 +47154,7 @@
         "name": "Keep On The Sunny Side",
         "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
         "spotify_url": "https://open.spotify.com/track/3uHV4rbEWjIkNTn3qTPt0d",
-        "plays": 1
+        "plays": 2
       }
     ]
   },
@@ -49368,9 +49890,9 @@
     "id": "1YSA4byX5AL1zoTsSTlB03",
     "name": "Turnpike Troubadours",
     "spotify_url": "https://open.spotify.com/artist/1YSA4byX5AL1zoTsSTlB03",
-    "total_plays": 4,
+    "total_plays": 5,
     "first_seen": "2026-09-08",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-15",
     "genres": [
       "red dirt",
       "texas country",
@@ -49419,6 +49941,12 @@
         "name": "Good Lord Lorrie",
         "album": "Goodbye Normal Street",
         "spotify_url": "https://open.spotify.com/track/0pghPocTwFg6ckBUs52SQ8",
+        "plays": 1
+      },
+      {
+        "name": "Mean Old Sun",
+        "album": "A Cat in the Rain",
+        "spotify_url": "https://open.spotify.com/track/1DFAVRFF65zqaOUQtLoEtx",
         "plays": 1
       }
     ]
@@ -51733,9 +52261,9 @@
     "id": "5dmMpIyAVaH6b9FLFgWPrF",
     "name": "Arcangelo Corelli",
     "spotify_url": "https://open.spotify.com/artist/5dmMpIyAVaH6b9FLFgWPrF",
-    "total_plays": 1,
+    "total_plays": 2,
     "first_seen": "2026-10-17",
-    "last_seen": "2026-10-17",
+    "last_seen": "2026-12-15",
     "genres": [
       "baroque",
       "classical",
@@ -51768,6 +52296,12 @@
         "name": "Corelli: Concerto grosso in D Major, Op. 6 No. 4: II. Adagio (Arr. Diluka for Piano)",
         "album": "Winter Adagios",
         "spotify_url": "https://open.spotify.com/track/21fNsp4O7fFplyjiY5b6Wl",
+        "plays": 1
+      },
+      {
+        "name": "Concerto grosso in G Minor, Op. 6 No. 8 \"Christmas Concerto\": III. Adagio - Allegro - Adagio",
+        "album": "Corelli: 12 Concerti Grossi Op.6",
+        "spotify_url": "https://open.spotify.com/track/6FTAGcPAFCgVx0UoOG2sD0",
         "plays": 1
       },
       {
@@ -55826,9 +56360,9 @@
     "id": "02seUFsFQP7TH4hLrTj77o",
     "name": "Nathaniel Rateliff & The Night Sweats",
     "spotify_url": "https://open.spotify.com/artist/02seUFsFQP7TH4hLrTj77o",
-    "total_plays": 3,
+    "total_plays": 5,
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-15",
     "genres": [],
     "images": [
       {
@@ -55858,6 +56392,18 @@
         "name": "South of Here",
         "album": "South of Here",
         "spotify_url": "https://open.spotify.com/track/6eEYejebuJbI9mKhNBdZAn",
+        "plays": 1
+      },
+      {
+        "name": "The Future",
+        "album": "The Future",
+        "spotify_url": "https://open.spotify.com/track/36cwk73qYTnXCxxEZuQ8Lw",
+        "plays": 1
+      },
+      {
+        "name": "Heartless",
+        "album": "South of Here",
+        "spotify_url": "https://open.spotify.com/track/6ZM9dKXH5iWJ08KEa0FDh8",
         "plays": 1
       }
     ]
@@ -58534,9 +59080,9 @@
     "id": "3Q8wgwyVVv0z4UEh1HB0KY",
     "name": "Jason Isbell",
     "spotify_url": "https://open.spotify.com/artist/3Q8wgwyVVv0z4UEh1HB0KY",
-    "total_plays": 1,
+    "total_plays": 3,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-15",
     "genres": [
       "alt country",
       "americana",
@@ -58565,6 +59111,1542 @@
         "name": "Ride to Robert's",
         "album": "Foxes in the Snow",
         "spotify_url": "https://open.spotify.com/track/3szegj9WoDdLzt1fK1VZ2c",
+        "plays": 1
+      },
+      {
+        "name": "Chicago Promenade",
+        "album": "Sirens Of The Ditch",
+        "spotify_url": "https://open.spotify.com/track/3X62JYdJ2UTjOyVxOyRVeW",
+        "plays": 1
+      },
+      {
+        "name": "If It Takes a Lifetime",
+        "album": "Something More Than Free",
+        "spotify_url": "https://open.spotify.com/track/2hsf7VvrBm44soR5rtDVXw",
+        "plays": 1
+      }
+    ]
+  },
+  "cordae": {
+    "id": "0huGjMyP507tBCARyzSkrv",
+    "name": "Cordae",
+    "spotify_url": "https://open.spotify.com/artist/0huGjMyP507tBCARyzSkrv",
+    "total_plays": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "genres": [],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb0d2d5c9f2eecc77e43275715",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051740d2d5c9f2eecc77e43275715",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1780d2d5c9f2eecc77e43275715",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Parables (Remix) [feat. Eminem]",
+        "album": "From a Birds Eye View",
+        "spotify_url": "https://open.spotify.com/track/0DUsAwAHvHl6CdvtQIS27x",
+        "plays": 1
+      },
+      {
+        "name": "Gone [Feat. YBN Cordae, Bilal, Herbie Hancock]",
+        "album": "Fuck Yo Feelings",
+        "spotify_url": "https://open.spotify.com/track/5Dc2XqowT9KluHHGTA8nIN",
+        "plays": 1
+      }
+    ]
+  },
+  "bigxthaplug": {
+    "id": "6qxpnaukVayrQn6ViNvu9I",
+    "name": "BigXthaPlug",
+    "spotify_url": "https://open.spotify.com/artist/6qxpnaukVayrQn6ViNvu9I",
+    "total_plays": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "genres": [
+      "southern hip hop"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebcaecec918fd007e143100ed0",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174caecec918fd007e143100ed0",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178caecec918fd007e143100ed0",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Back On My BS",
+        "album": "THE BIGGEST",
+        "spotify_url": "https://open.spotify.com/track/7hrFCoyWwKep7qp1lP4oga",
+        "plays": 1
+      }
+    ]
+  },
+  "idk": {
+    "id": "6aiFCgyKNwF9Rv5TOxnE8E",
+    "name": "IDK",
+    "spotify_url": "https://open.spotify.com/artist/6aiFCgyKNwF9Rv5TOxnE8E",
+    "total_plays": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "genres": [],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebb65c48d21096f752f217f2e9",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174b65c48d21096f752f217f2e9",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178b65c48d21096f752f217f2e9",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "WELCOME (feat. Eminem)",
+        "album": "WELCOME (feat. Eminem)",
+        "spotify_url": "https://open.spotify.com/track/5xYS6MQKWWdMYg63hrwIiM",
+        "plays": 1
+      }
+    ]
+  },
+  "royce-da-59": {
+    "id": "6DVipHzYsPlIoA0DW8Gmns",
+    "name": "Royce Da 5'9\"",
+    "spotify_url": "https://open.spotify.com/artist/6DVipHzYsPlIoA0DW8Gmns",
+    "total_plays": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "genres": [],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb1111efbdf1cd6abd9f6fc5f0",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051741111efbdf1cd6abd9f6fc5f0",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1781111efbdf1cd6abd9f6fc5f0",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Caterpillar (feat. Eminem & King Green)",
+        "album": "Book of Ryan (Bonus Track Edition)",
+        "spotify_url": "https://open.spotify.com/track/6krtZNyv0XGF6A8Rwc39yC",
+        "plays": 1
+      }
+    ]
+  },
+  "ralph-stanley": {
+    "id": "4fMhmL6pvw61o0C1z8Bdib",
+    "name": "Ralph Stanley",
+    "spotify_url": "https://open.spotify.com/artist/4fMhmL6pvw61o0C1z8Bdib",
+    "total_plays": 2,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "genres": [
+      "bluegrass",
+      "christian bluegrass",
+      "country christian",
+      "southern gospel",
+      "newgrass",
+      "southern gothic"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/5941463ad492060324e068001a878ddab72fbfef",
+        "height": 1104,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/623011d7abe8e1c4f3a114762f0aad45951c25fb",
+        "height": 706,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/bba52f0fff4a957ec0f087e0f904dec45ef6f54e",
+        "height": 221,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/6faa3d57c9dc14874ba2464884f6f9907a76420e",
+        "height": 71,
+        "width": 64
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "I'll Fly Away",
+        "album": "Shine On",
+        "spotify_url": "https://open.spotify.com/track/4Jc7T8kakQXnPxIbdiGpn6",
+        "plays": 1
+      },
+      {
+        "name": "O Death",
+        "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
+        "spotify_url": "https://open.spotify.com/track/16jWQYb9YpzdaOLG8DeHOB",
+        "plays": 1
+      }
+    ]
+  },
+  "the-stanley-brothers": {
+    "id": "0qqGnmHBX2yVvCITRAvuRD",
+    "name": "The Stanley Brothers",
+    "spotify_url": "https://open.spotify.com/artist/0qqGnmHBX2yVvCITRAvuRD",
+    "total_plays": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "genres": [
+      "bluegrass",
+      "christian bluegrass",
+      "country christian",
+      "traditional country",
+      "southern gospel",
+      "newgrass"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/915f0df6337f9d65b58cf00f44af14d140a526fc",
+        "height": 1414,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/523ed7f9cd3f497694d11c655def430edb7029d1",
+        "height": 905,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/2c896b5cf455e66deb4417dd842200c6a3e3eeb3",
+        "height": 283,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/abebea48bf4451cb5cc6ea23b30ba112fd7b428e",
+        "height": 91,
+        "width": 64
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Angel Band",
+        "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
+        "spotify_url": "https://open.spotify.com/track/7oX4aM6C6xGSaweMtqapXS",
+        "plays": 1
+      },
+      {
+        "name": "Angel Band",
+        "album": "Angel Band: The Classic Mercury Recordings",
+        "spotify_url": "https://open.spotify.com/track/1lyjDwd1N7n6OQdYzapr6g",
+        "plays": 2
+      }
+    ]
+  },
+  "the-fairfield-four": {
+    "id": "2QbOmHGXuu6YicESTiz3ck",
+    "name": "The Fairfield Four",
+    "spotify_url": "https://open.spotify.com/artist/2QbOmHGXuu6YicESTiz3ck",
+    "total_plays": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "genres": [
+      "traditional gospel",
+      "southern gospel",
+      "bluegrass"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/7c86bcba8752d34b925ee2eff400e16cc860c311",
+        "height": 611,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/bb135f360694cee1c5a5a55831285f1fbf1fcfc0",
+        "height": 391,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/1ee2cfaec1099edc21821eaedcc521524730864f",
+        "height": 122,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/70901babf46a785f65ace9e875849931cf8cabd2",
+        "height": 39,
+        "width": 64
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Lonesome Valley",
+        "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
+        "spotify_url": "https://open.spotify.com/track/3t3c70vtCfM9PwBjy4v4XH",
+        "plays": 1
+      }
+    ]
+  },
+  "the-cox-family": {
+    "id": "5fu3Po5z59bTfUgbcaE0ay",
+    "name": "The Cox Family",
+    "spotify_url": "https://open.spotify.com/artist/5fu3Po5z59bTfUgbcaE0ay",
+    "total_plays": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "genres": [
+      "christian bluegrass",
+      "bluegrass",
+      "country christian",
+      "southern gospel",
+      "hymns"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebe065d9566be226859d66505c",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174e065d9566be226859d66505c",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178e065d9566be226859d66505c",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "I Am Weary (Let Me Rest)",
+        "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
+        "spotify_url": "https://open.spotify.com/track/2q6vKKi78GYvMtPT2eJMx6",
+        "plays": 1
+      }
+    ]
+  },
+  "the-peasall-sisters": {
+    "id": "683lE3PgdanngWCkm4za5n",
+    "name": "The Peasall Sisters",
+    "spotify_url": "https://open.spotify.com/artist/683lE3PgdanngWCkm4za5n",
+    "total_plays": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "genres": [
+      "bluegrass",
+      "christian bluegrass",
+      "country christian"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab67616d0000b2734d488c68b02815257a37eb20",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616d00001e024d488c68b02815257a37eb20",
+        "height": 300,
+        "width": 300
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616d000048514d488c68b02815257a37eb20",
+        "height": 64,
+        "width": 64
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "In The Highways",
+        "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
+        "spotify_url": "https://open.spotify.com/track/49rEKkP4P0nKhxMdPxaYzP",
+        "plays": 1
+      }
+    ]
+  },
+  "norman-blake": {
+    "id": "5kA86jQnoaPaM57DUsQOWG",
+    "name": "Norman Blake",
+    "spotify_url": "https://open.spotify.com/artist/5kA86jQnoaPaM57DUsQOWG",
+    "total_plays": 2,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "genres": [
+      "bluegrass",
+      "newgrass",
+      "americana"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/494e91e7f1e8c24a4acf3fa10d507822ae714517",
+        "height": 667,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/c9634a45f89d5fc1c4091a8c969a8ed2eb62c235",
+        "height": 427,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/46a53aabe23357140901d5f34fcbfc9829a52e70",
+        "height": 133,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/2d185cb8d4fe705eeb4b8eeda05f037e27974f54",
+        "height": 43,
+        "width": 64
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "I Am A Man Of Constant Sorrow - Instrumental",
+        "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
+        "spotify_url": "https://open.spotify.com/track/1UfCzxEkLWPVKlNe49NiJG",
+        "plays": 1
+      },
+      {
+        "name": "You Are My Sunshine",
+        "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
+        "spotify_url": "https://open.spotify.com/track/18L7Wu5zpWR5SH95apWaGk",
+        "plays": 1
+      },
+      {
+        "name": "Church St. Blues",
+        "album": "Whiskey Before Breakfast",
+        "spotify_url": "https://open.spotify.com/track/7IWD1wWQxoVtLEOEzXqcOB",
+        "plays": 1
+      }
+    ]
+  },
+  "chris-thomas-king": {
+    "id": "3azQ4yZ4Dt6hPbyNeOOMLN",
+    "name": "Chris Thomas King",
+    "spotify_url": "https://open.spotify.com/artist/3azQ4yZ4Dt6hPbyNeOOMLN",
+    "total_plays": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "genres": [
+      "blues",
+      "modern blues",
+      "country blues",
+      "bluegrass"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb6ca116159230f66f21993ba3",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051746ca116159230f66f21993ba3",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1786ca116159230f66f21993ba3",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Hard Time Killing Floor Blues",
+        "album": "O Brother, Where Art Thou? (Original Motion Picture Soundtrack)",
+        "spotify_url": "https://open.spotify.com/track/3rlPaBlRjyNKHzJsvKV6dP",
+        "plays": 1
+      }
+    ]
+  },
+  "harry-mcclintock": {
+    "id": "5ehQsvqbiNAVZADhzHy5JO",
+    "name": "Harry McClintock",
+    "spotify_url": "https://open.spotify.com/artist/5ehQsvqbiNAVZADhzHy5JO",
+    "total_plays": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "genres": [
+      "bluegrass",
+      "traditional folk"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab67616d0000b2733b21a8bdca36c2e6a9f89c80",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616d00001e023b21a8bdca36c2e6a9f89c80",
+        "height": 300,
+        "width": 300
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616d000048513b21a8bdca36c2e6a9f89c80",
+        "height": 64,
+        "width": 64
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "The Big Rock Candy Mountain",
+        "album": "Bona Fide Bluegrass and Mountain Music",
+        "spotify_url": "https://open.spotify.com/track/6PIEE443qM0IS279RdW24q",
+        "plays": 1
+      }
+    ]
+  },
+  "richard-houghten": {
+    "id": "1CsZ0ihKPWBDUERlQt8ekr",
+    "name": "Richard Houghten",
+    "spotify_url": "https://open.spotify.com/artist/1CsZ0ihKPWBDUERlQt8ekr",
+    "total_plays": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "genres": [],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb5b6c79c6a75fabd108ed907b",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051745b6c79c6a75fabd108ed907b",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1785b6c79c6a75fabd108ed907b",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "My Workout Routine",
+        "album": "Sonata De Grillo",
+        "spotify_url": "https://open.spotify.com/track/7JEVM40ihjl7iCLCeCEtCH",
+        "plays": 1
+      },
+      {
+        "name": "Ink Splash",
+        "album": "Parallel Dreaming",
+        "spotify_url": "https://open.spotify.com/track/1pcCNXHFNdkI4gGQkpNG1M",
+        "plays": 2
+      },
+      {
+        "name": "The Palermo Incident",
+        "album": "The Palermo Incident",
+        "spotify_url": "https://open.spotify.com/track/2KsHukre1ujHj5XZSwlPqw",
+        "plays": 2
+      },
+      {
+        "name": "Ours To Forget",
+        "album": "Parallel Dreaming",
+        "spotify_url": "https://open.spotify.com/track/2hOywxbXPefXKhnn8WsD3g",
+        "plays": 1
+      },
+      {
+        "name": "Just Woke Up Here - Rework",
+        "album": "Just Woke Up Here (Rework)",
+        "spotify_url": "https://open.spotify.com/track/4n0EXH5UZOwAGkikw4fkrH",
+        "plays": 1
+      }
+    ]
+  },
+  "kloyd": {
+    "id": "2KF47WT2Ju9B5tFlNU7Uz7",
+    "name": "Kloyd",
+    "spotify_url": "https://open.spotify.com/artist/2KF47WT2Ju9B5tFlNU7Uz7",
+    "total_plays": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "genres": [],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb7e6853d0b63813b6778b5d02",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051747e6853d0b63813b6778b5d02",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1787e6853d0b63813b6778b5d02",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "New Love",
+        "album": "New Love",
+        "spotify_url": "https://open.spotify.com/track/2qogZc4tI3MTyJF5WFNqd2",
+        "plays": 1
+      }
+    ]
+  },
+  "rival-consoles": {
+    "id": "05lIUgmmsmTX2N9dCKc8rC",
+    "name": "Rival Consoles",
+    "spotify_url": "https://open.spotify.com/artist/05lIUgmmsmTX2N9dCKc8rC",
+    "total_plays": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "genres": [
+      "idm",
+      "electronica",
+      "ambient"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebdf10426e6353edde061c73a4",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174df10426e6353edde061c73a4",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178df10426e6353edde061c73a4",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "3 Chords",
+        "album": "Odyssey / Sonne",
+        "spotify_url": "https://open.spotify.com/track/2po03Gf38islq4iqM2YVR7",
+        "plays": 1
+      }
+    ]
+  },
+  "modeselektor": {
+    "id": "2jYMYP2SVifgmzNRQJx3SJ",
+    "name": "Modeselektor",
+    "spotify_url": "https://open.spotify.com/artist/2jYMYP2SVifgmzNRQJx3SJ",
+    "total_plays": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "genres": [
+      "idm"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebefa7241f9675cf3ea768830c",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174efa7241f9675cf3ea768830c",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178efa7241f9675cf3ea768830c",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "This - Radio Edit",
+        "album": "This",
+        "spotify_url": "https://open.spotify.com/track/7x3pzBo6cpFVMy6g1pO5vE",
+        "plays": 1
+      }
+    ]
+  },
+  "biffpowbang": {
+    "id": "1kG5WKLiiKHwMBkzqiFybL",
+    "name": "biff!pow!bang!",
+    "spotify_url": "https://open.spotify.com/artist/1kG5WKLiiKHwMBkzqiFybL",
+    "total_plays": 7,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "genres": [],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebf08811c92b035ef160031763",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174f08811c92b035ef160031763",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178f08811c92b035ef160031763",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Stryofmylyf",
+        "album": "Story of My Life",
+        "spotify_url": "https://open.spotify.com/track/2GPWee1TNyBAFnZYtDPKr7",
+        "plays": 2
+      },
+      {
+        "name": "Yah/know",
+        "album": "Yah/know",
+        "spotify_url": "https://open.spotify.com/track/2z1IhigO5JQB5Nx5GFV5IB",
+        "plays": 1
+      },
+      {
+        "name": "Prplhzn",
+        "album": "Story of My Life",
+        "spotify_url": "https://open.spotify.com/track/0LpXl9n1YzTOyJacak8T3V",
+        "plays": 1
+      },
+      {
+        "name": "Iwaswrong",
+        "album": "Story of My Life",
+        "spotify_url": "https://open.spotify.com/track/2k1TeUbHb14JCDPqwQJ5sv",
+        "plays": 1
+      },
+      {
+        "name": "dreamin",
+        "album": "Story of My Life",
+        "spotify_url": "https://open.spotify.com/track/5NiW6SopvS8qay719yTJQX",
+        "plays": 1
+      },
+      {
+        "name": "What if",
+        "album": "What if",
+        "spotify_url": "https://open.spotify.com/track/2U7QRyV4lFt3ZJ8XuBwj0y",
+        "plays": 1
+      }
+    ]
+  },
+  "howard-shore": {
+    "id": "0OcclcP5o8VKH2TRqSY2A7",
+    "name": "Howard Shore",
+    "spotify_url": "https://open.spotify.com/artist/0OcclcP5o8VKH2TRqSY2A7",
+    "total_plays": 5,
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "genres": [
+      "soundtrack",
+      "score"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb845fb635fad84bdcda4bf51f",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174845fb635fad84bdcda4bf51f",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178845fb635fad84bdcda4bf51f",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "The Black Meat",
+        "album": "Naked Lunch (The Complete Original Soundtrack Remastered) [Collector's Edition Vol. 6]",
+        "spotify_url": "https://open.spotify.com/track/7BnM0nZTYZQDUYbwUNZ36Q",
+        "plays": 1
+      },
+      {
+        "name": "Centipede",
+        "album": "Naked Lunch (The Complete Original Soundtrack Remastered) [Collector's Edition Vol. 6]",
+        "spotify_url": "https://open.spotify.com/track/7L1BH1AR9c622qLvat1y8M",
+        "plays": 1
+      },
+      {
+        "name": "Fadela's Coven",
+        "album": "Naked Lunch (The Complete Original Soundtrack Remastered) [Collector's Edition Vol. 6]",
+        "spotify_url": "https://open.spotify.com/track/00N76Heai4MJdhmXw0ir9d",
+        "plays": 1
+      },
+      {
+        "name": "A. Simpatico B. Misterioso",
+        "album": "Naked Lunch (The Complete Original Soundtrack Remastered) [Collector's Edition Vol. 6]",
+        "spotify_url": "https://open.spotify.com/track/7uGIFahWPkPO1DyyZr6ppl",
+        "plays": 1
+      },
+      {
+        "name": "William Tell (Complete)",
+        "album": "Naked Lunch (The Complete Original Soundtrack Remastered) [Collector's Edition Vol. 6]",
+        "spotify_url": "https://open.spotify.com/track/58M6uKl6bpbOkuRwwq4XRG",
+        "plays": 1
+      }
+    ]
+  },
+  "mike-cooley": {
+    "id": "2EWc9JObJEzv9ob1hRXU6M",
+    "name": "Mike Cooley",
+    "spotify_url": "https://open.spotify.com/artist/2EWc9JObJEzv9ob1hRXU6M",
+    "total_plays": 2,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "genres": [
+      "alt country",
+      "americana"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6772690000c46c83893044b1ece088b26a7ed5",
+        "height": 1000,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6772690000dd2283893044b1ece088b26a7ed5",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6772690000bac383893044b1ece088b26a7ed5",
+        "height": 200,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67726900008f7483893044b1ece088b26a7ed5",
+        "height": 64,
+        "width": 64
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Cover Me Up - Live",
+        "album": "Live at the Shoals Theatre",
+        "spotify_url": "https://open.spotify.com/track/3fsYuweNsOdiOl26sfrdlF",
+        "plays": 1
+      },
+      {
+        "name": "Alabama Pines - Live",
+        "album": "Live at the Shoals Theatre",
+        "spotify_url": "https://open.spotify.com/track/77AV9f9rzRNW6lOfEaIdDo",
+        "plays": 1
+      }
+    ]
+  },
+  "james-mcmurtry": {
+    "id": "52BKc9OtCbQstAAPTIvLGH",
+    "name": "James McMurtry",
+    "spotify_url": "https://open.spotify.com/artist/52BKc9OtCbQstAAPTIvLGH",
+    "total_plays": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "genres": [
+      "alt country",
+      "americana",
+      "outlaw country",
+      "red dirt",
+      "texas country",
+      "roots rock"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebcdb24f2ab31c0739c346dacf",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174cdb24f2ab31c0739c346dacf",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178cdb24f2ab31c0739c346dacf",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Canola Fields",
+        "album": "The Horses and the Hounds (On Tour Edition)",
+        "spotify_url": "https://open.spotify.com/track/2OD6w5yuEflBSnuXfYZm4z",
+        "plays": 1
+      }
+    ]
+  },
+  "jason-isbell-and-the-400-unit": {
+    "id": "3Lg3FGwBxOGuefqekQzRUf",
+    "name": "Jason Isbell and the 400 Unit",
+    "spotify_url": "https://open.spotify.com/artist/3Lg3FGwBxOGuefqekQzRUf",
+    "total_plays": 16,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "genres": [
+      "alt country",
+      "americana"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebbd5ffed84abc55085599e2b3",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174bd5ffed84abc55085599e2b3",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178bd5ffed84abc55085599e2b3",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "This Ain't It",
+        "album": "Weathervanes",
+        "spotify_url": "https://open.spotify.com/track/6B14xfqJG4JCzf0gaFkQ21",
+        "plays": 2
+      },
+      {
+        "name": "Codeine",
+        "album": "Here We Rest",
+        "spotify_url": "https://open.spotify.com/track/6UOnE8VcMBzp5kcwFKpMRm",
+        "plays": 1
+      },
+      {
+        "name": "Dreamsicle",
+        "album": "Reunions",
+        "spotify_url": "https://open.spotify.com/track/68wI8QNqMeIraj7Ix16hS3",
+        "plays": 1
+      },
+      {
+        "name": "Miles",
+        "album": "Weathervanes",
+        "spotify_url": "https://open.spotify.com/track/1AI3MduL3CSvxrIaADHdl8",
+        "plays": 1
+      },
+      {
+        "name": "White Beretta",
+        "album": "Weathervanes",
+        "spotify_url": "https://open.spotify.com/track/33UcRp7H7NbPK6XVaOQOF2",
+        "plays": 1
+      },
+      {
+        "name": "Vestavia Hills",
+        "album": "Weathervanes",
+        "spotify_url": "https://open.spotify.com/track/0y6gC61Hl3gUmSZ0ZuoiUF",
+        "plays": 1
+      },
+      {
+        "name": "Volunteer",
+        "album": "Weathervanes",
+        "spotify_url": "https://open.spotify.com/track/3nuVsL4Ue5n6FGhl1Tj3L4",
+        "plays": 1
+      },
+      {
+        "name": "When We Were Close",
+        "album": "Weathervanes",
+        "spotify_url": "https://open.spotify.com/track/4QsXlCYFMNpVUzSR9UwWup",
+        "plays": 1
+      },
+      {
+        "name": "Cast Iron Skillet",
+        "album": "Weathervanes",
+        "spotify_url": "https://open.spotify.com/track/30xTTsQlMrkhisyvxzEIpX",
+        "plays": 1
+      },
+      {
+        "name": "If You Insist",
+        "album": "Weathervanes",
+        "spotify_url": "https://open.spotify.com/track/4BmmZ59okdXzw4Jr6kvbuA",
+        "plays": 1
+      },
+      {
+        "name": "Save the World",
+        "album": "Weathervanes",
+        "spotify_url": "https://open.spotify.com/track/4krzKsaIXGglmeACrq9GZF",
+        "plays": 1
+      },
+      {
+        "name": "Middle of the Morning",
+        "album": "Weathervanes",
+        "spotify_url": "https://open.spotify.com/track/7LQWSJaHKYMSGmffJSujdu",
+        "plays": 1
+      },
+      {
+        "name": "Strawberry Woman",
+        "album": "Weathervanes",
+        "spotify_url": "https://open.spotify.com/track/4ABeiTbfMPzISpIeehvxRg",
+        "plays": 1
+      },
+      {
+        "name": "King of Oklahoma",
+        "album": "Weathervanes",
+        "spotify_url": "https://open.spotify.com/track/1Tf49ilCMmzkhoyI2uJZSV",
+        "plays": 1
+      },
+      {
+        "name": "Death Wish",
+        "album": "Weathervanes",
+        "spotify_url": "https://open.spotify.com/track/7pcI3En42dUc6HV6XmhbGx",
+        "plays": 1
+      }
+    ]
+  },
+  "thomanerchor-leipzig": {
+    "id": "76HODsD07qiiAFoxCaMVIz",
+    "name": "Thomanerchor Leipzig",
+    "spotify_url": "https://open.spotify.com/artist/76HODsD07qiiAFoxCaMVIz",
+    "total_plays": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "genres": [
+      "christmas",
+      "choral"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebeb6ae1dfcbfd9237ad43859a",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174eb6ae1dfcbfd9237ad43859a",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178eb6ae1dfcbfd9237ad43859a",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Weihnachtsoratorium, BWV 248: No. 24, Herrscher des Himmels, erhöre das Lallen",
+        "album": "Johann Sebastian Bach: Weihnachtsoratorium / Christmas Oratorio (BWV 248) Highlights",
+        "spotify_url": "https://open.spotify.com/track/0ovusDqVuJrx11N2hkFfSA",
+        "plays": 1
+      }
+    ]
+  },
+  "samuel-scheidt": {
+    "id": "4KXA4ubR6aX1CzacM8zmtr",
+    "name": "Samuel Scheidt",
+    "spotify_url": "https://open.spotify.com/artist/4KXA4ubR6aX1CzacM8zmtr",
+    "total_plays": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "genres": [
+      "baroque",
+      "early music",
+      "renaissance"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/1879715c8ba64771546ad22d29f0b45938b68c49",
+        "height": 1000,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/274feda091e69ee691690c69cd3dd44605e0c29c",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/910ed0bf78aa3719dbd57bc841927eb7a3259f92",
+        "height": 200,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/592f162fa8d54a735c377ab9c7c449870e68ee03",
+        "height": 64,
+        "width": 64
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "In dulci jubilo",
+        "album": "Cambridge Singers Christmas Album",
+        "spotify_url": "https://open.spotify.com/track/6xdMMtaFrRArrpK6xx8JsK",
+        "plays": 1
+      }
+    ]
+  },
+  "georg-philipp-telemann": {
+    "id": "2fg5h5pzleqI4RjFopWroj",
+    "name": "Georg Philipp Telemann",
+    "spotify_url": "https://open.spotify.com/artist/2fg5h5pzleqI4RjFopWroj",
+    "total_plays": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "genres": [
+      "baroque",
+      "concerto",
+      "classical",
+      "chamber music"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/1bfb64dffe1596f4efda1384007d15338e255446",
+        "height": 1174,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/ce74f8a9c9d6a6dd5aa59b5b54a618a6c58df6f1",
+        "height": 752,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/bfd350130bcdad90819611e8956c9e741a70ae3b",
+        "height": 235,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/4f774f556ec2c3ba1a492bd34f95b0b75ed47a73",
+        "height": 75,
+        "width": 64
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Nun komm der Heiden Heiland, TWV 1:1174: I. Chorus & Recit. Nun komm, der Heiden Heiland",
+        "album": "Telemann: Machet die Tore weit. Advents- und Weihnachtskantaten (Carus Classics)",
+        "spotify_url": "https://open.spotify.com/track/7kzX74jGPWsqZoTcz9Ytyn",
+        "plays": 1
+      }
+    ]
+  },
+  "camille-saint-saens": {
+    "id": "436sYg6CZhNefQJogaXeK0",
+    "name": "Camille Saint-Saëns",
+    "spotify_url": "https://open.spotify.com/artist/436sYg6CZhNefQJogaXeK0",
+    "total_plays": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "genres": [
+      "classical",
+      "concerto"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/f565d81f8dcfdec438207f6d8b34689f3489232a",
+        "height": 1000,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/8be8940092279bc9d3bd3aef715b830ff4324585",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/8f678a5306adb0c8d446a20b1bf524ea21220e8a",
+        "height": 200,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/be213cf31a1adbdacc67df8b455cbe46e5513bdb",
+        "height": 64,
+        "width": 64
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Oratorio de Noël, Op. 12: Quintet and Chorus. Consurge, Filia Sion (Soprano, Soprano, Alto, Basso, Chorus)",
+        "album": "Saint-Saens: Oratorio De Noel (Christmas Oratorio), Op. 12",
+        "spotify_url": "https://open.spotify.com/track/1iSQSAgwNeWk77JbtZrr4U",
+        "plays": 1
+      },
+      {
+        "name": "Carnival of the Animals, R. 125: VII. Aquarium",
+        "album": "A Dawn of Spring",
+        "spotify_url": "https://open.spotify.com/track/0HA8BpI8CpVsTmTCWl8LGU",
+        "plays": 2
+      },
+      {
+        "name": "Clarinet Sonata in E-Flat Major, Op. 167: I. Allegretto",
+        "album": "Saint-Saens: Music for Wind Instruments",
+        "spotify_url": "https://open.spotify.com/track/0dJSRCncn0QSA4wH3lEE7O",
+        "plays": 2
+      },
+      {
+        "name": "Carnival of the Animals, R. 125: VII. Aquarium",
+        "album": "Classical Composure: Piano Works",
+        "spotify_url": "https://open.spotify.com/track/5muAovfDB3A9VMQKxSLdKM",
+        "plays": 1
+      },
+      {
+        "name": "Symphony No. 3 in C Minor, Op. 78 \"Organ\": I. Adagio",
+        "album": "Saint-Saëns: Organ Symphony; Bacchanale; Danse Macabre; Carnaval des Animaux",
+        "spotify_url": "https://open.spotify.com/track/36a4ozKjdMRRNAVMcvuaiw",
+        "plays": 1
+      },
+      {
+        "name": "Le carnaval des animaux: Saint-Saens - Carnival of the Animals: XIII. Le Cygne (The Swan)",
+        "album": "Godowsky: Piano Music, Vol. 13",
+        "spotify_url": "https://open.spotify.com/track/6w0XODWTyBojzkM3J32Ukp",
+        "plays": 1
+      }
+    ]
+  },
+  "george-frideric-handel": {
+    "id": "1QL7yTHrdahRMpvNtn6rI2",
+    "name": "George Frideric Handel",
+    "spotify_url": "https://open.spotify.com/artist/1QL7yTHrdahRMpvNtn6rI2",
+    "total_plays": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "genres": [
+      "baroque",
+      "classical",
+      "choral",
+      "opera",
+      "early music"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/6391390229a5fb88e8e0d71e3e942b427d12d9a8",
+        "height": 1209,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/80e4fa2aac467af1b0a13201b585ae0ca27367dc",
+        "height": 774,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/28e3224e9ba32cc880794fc6192b1836b1bcb09a",
+        "height": 242,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/ce62fd096aa0cc8cd91b12814adde9fb98463c1a",
+        "height": 77,
+        "width": 64
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Messiah, HWV 56, Pt. 1: No. 12, Chorus. For Unto Us a Child Is Born",
+        "album": "Handel: Messiah",
+        "spotify_url": "https://open.spotify.com/track/4DeFPU8TdDVK1QCB0cq42R",
+        "plays": 1
+      },
+      {
+        "name": "Suite No. 3 in D minor HWV 428: Variation 1",
+        "album": "Handel: Suites for Harpsichord and J.S. Bach: Selections from The Well Tempered Clavier, Book II",
+        "spotify_url": "https://open.spotify.com/track/2ZEuGGb27dG4RvkFoWcgQo",
+        "plays": 2
+      },
+      {
+        "name": "Suite No. 5 in E Major, HWV 430: III. Courante",
+        "album": "Murray Perahia plays Handel and Scarlatti",
+        "spotify_url": "https://open.spotify.com/track/05ZzEZTgHBvLmDhrV0UKvP",
+        "plays": 2
+      },
+      {
+        "name": "Suite in D Minor, HWV 447: Allemande",
+        "album": "Baroque Conversations",
+        "spotify_url": "https://open.spotify.com/track/6k0PPC5BDLBvkBcikB3BBv",
+        "plays": 2
+      },
+      {
+        "name": "Suite No. 2 in F Major, HWV 427: I. Adagio",
+        "album": "Handel: Suite No. 2 in F Major, HWV 427: I. Adagio",
+        "spotify_url": "https://open.spotify.com/track/76PT3Wp1xEYDkMFeLj5H8d",
+        "plays": 2
+      },
+      {
+        "name": "Suite No. 1 in A Major, HWV 426: I. Prelude",
+        "album": "Handel: Suites for Harpsichord and J.S. Bach: Selections from The Well Tempered Clavier, Book II",
+        "spotify_url": "https://open.spotify.com/track/1C1SBA9KGJHp0ZjSyAhfVN",
+        "plays": 1
+      },
+      {
+        "name": "Suite in G minor: IV. Bourree II (Arr. A. Camden)",
+        "album": "HANDEL: Oboe Concertos Nos. 1- 3 / Suite in G Minor",
+        "spotify_url": "https://open.spotify.com/track/4POh6BtxX9K6c8SlhGUOaL",
+        "plays": 1
+      }
+    ]
+  },
+  "gewandhausorchester": {
+    "id": "0SlNRZ8zBLAgyB1lsoYxAa",
+    "name": "Gewandhausorchester",
+    "spotify_url": "https://open.spotify.com/artist/0SlNRZ8zBLAgyB1lsoYxAa",
+    "total_plays": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "genres": [
+      "classical",
+      "concerto",
+      "orchestral"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb2621532f53c862da5e7d50ba",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051742621532f53c862da5e7d50ba",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1782621532f53c862da5e7d50ba",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Weihnachtsoratorium, BWV 248: No. 2, Es begab sich aber zu der Zeit",
+        "album": "Johann Sebastian Bach: Weihnachtsoratorium / Christmas Oratorio (BWV 248) Highlights",
+        "spotify_url": "https://open.spotify.com/track/3OOo7hip3iO2Sst9iXbQ4E",
+        "plays": 1
+      },
+      {
+        "name": "Carnival of the Animals, R. 125: VII. Aquarium",
+        "album": "A Dawn of Spring",
+        "spotify_url": "https://open.spotify.com/track/0HA8BpI8CpVsTmTCWl8LGU",
+        "plays": 2
+      },
+      {
+        "name": "Carnival of the Animals, R. 125: VII. Aquarium",
+        "album": "Classical Composure: Piano Works",
+        "spotify_url": "https://open.spotify.com/track/5muAovfDB3A9VMQKxSLdKM",
+        "plays": 1
+      },
+      {
+        "name": "8 Slavonic Dances, Op. 72: No. 2 in E Minor (Allegretto grazioso)",
+        "album": "19th Century Classical",
+        "spotify_url": "https://open.spotify.com/track/4fSWvXMaynj0bODeLX7RMP",
+        "plays": 1
+      }
+    ]
+  },
+  "hector-berlioz": {
+    "id": "11T8SOX82xraocZzUXzkvM",
+    "name": "Hector Berlioz",
+    "spotify_url": "https://open.spotify.com/artist/11T8SOX82xraocZzUXzkvM",
+    "total_plays": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "genres": [
+      "classical",
+      "orchestral"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ce6a6553ca7cbb5df088af82745a7fe63c06f511",
+        "height": 1000,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/412fa089dc7c1b0a9a49d0bbac2f219203b5701d",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/5643c5b349807254ba38e03c86f1daa950008692",
+        "height": 200,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/dbc9e386aa8d0b455d4058d8c98e86303c33c050",
+        "height": 64,
+        "width": 64
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "L'enfance du Christ, Op. 25, Pt. 2, La fuite en Égypte, H. 130: II. The Shepherd’s Farewell - Remastered 2023",
+        "album": "A Christmas Concert with Robert Shaw (Remastered 2023)",
+        "spotify_url": "https://open.spotify.com/track/3OkoGY941bBEZF88O3VXyX",
+        "plays": 1
+      }
+    ]
+  },
+  "traditional": {
+    "id": "1U5zgr455OGyIkLNXvDdrf",
+    "name": "Traditional",
+    "spotify_url": "https://open.spotify.com/artist/1U5zgr455OGyIkLNXvDdrf",
+    "total_plays": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "genres": [
+      "devotional",
+      "bhajan",
+      "early music",
+      "marathi pop"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb32f3182f3e8339aa0eba4fb3",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000517432f3182f3e8339aa0eba4fb3",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f17832f3182f3e8339aa0eba4fb3",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "War Gott nicht mit uns diese Zeit",
+        "album": "Weihnachten mit dem Thomanerchor",
+        "spotify_url": "https://open.spotify.com/track/1xqDgpZUZJwVSyQwfliZSC",
+        "plays": 1
+      }
+    ]
+  },
+  "dresdner-kreuzchor-martin-flamig-dresdner-philharmonie": {
+    "id": "5yQZdiQYT2YeWeK8Ja8bPa",
+    "name": "Dresdner Kreuzchor, Martin Flämig & Dresdner Philharmonie",
+    "spotify_url": "https://open.spotify.com/artist/5yQZdiQYT2YeWeK8Ja8bPa",
+    "total_plays": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "genres": [],
+    "top_tracks": [
+      {
+        "name": "Teil I - \"Wie soll ich dich empfangen\"",
+        "album": "In dulci jubilo (Lieder und Chöre zur Weihnachtszeit)",
+        "spotify_url": "https://open.spotify.com/track/09byxWzOh3ycwI1TZH49Ga",
+        "plays": 1
+      }
+    ]
+  },
+  "tony-trischka": {
+    "id": "1NjpWti9GnUtjjC2XV7UJK",
+    "name": "Tony Trischka",
+    "spotify_url": "https://open.spotify.com/artist/1NjpWti9GnUtjjC2XV7UJK",
+    "total_plays": 1,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "genres": [
+      "bluegrass",
+      "newgrass",
+      "americana"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb40281372c1253cfca1a307b9",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000517440281372c1253cfca1a307b9",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f17840281372c1253cfca1a307b9",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "Gentle On My Mind",
+        "album": "Earl Jam 2",
+        "spotify_url": "https://open.spotify.com/track/3VW4QymJ4NtqmR8yUconLO",
+        "plays": 1
+      },
+      {
+        "name": "This Land is Your Land",
+        "album": "Woody Guthrie: At 100! (Live At The Kennedy Center)",
+        "spotify_url": "https://open.spotify.com/track/5hF5VODEuBVFNTVu7j3NrL",
+        "plays": 2
+      },
+      {
+        "name": "This Train is Bound for Glory",
+        "album": "Woody Guthrie: At 100! (Live At The Kennedy Center)",
+        "spotify_url": "https://open.spotify.com/track/7mfn1O2YQifrW5nZhAhCGL",
+        "plays": 1
+      }
+    ]
+  },
+  "bryan-sutton": {
+    "id": "1LFHqGsLJjUP2jqIAznlLm",
+    "name": "Bryan Sutton",
+    "spotify_url": "https://open.spotify.com/artist/1LFHqGsLJjUP2jqIAznlLm",
+    "total_plays": 1,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "genres": [
+      "bluegrass",
+      "newgrass"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6772690000c46cf4cc197aab645568d17c4b3b",
+        "height": 1000,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6772690000dd22f4cc197aab645568d17c4b3b",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6772690000bac3f4cc197aab645568d17c4b3b",
+        "height": 200,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67726900008f74f4cc197aab645568d17c4b3b",
+        "height": 64,
+        "width": 64
+      }
+    ],
+    "top_tracks": [
+      {
+        "name": "The Devil Went Down to Deep Gap",
+        "album": "From Roots to Branches (Vol. 1)",
+        "spotify_url": "https://open.spotify.com/track/4OyUXryxZbi6cKHN06aiyO",
         "plays": 1
       }
     ]

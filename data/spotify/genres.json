@@ -180,6 +180,32 @@
     ],
     "last_updated": "2026-04-05"
   },
+  "05lIUgmmsmTX2N9dCKc8rC": {
+    "name": "Rival Consoles",
+    "genres": [
+      "idm",
+      "electronica",
+      "ambient"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebdf10426e6353edde061c73a4",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174df10426e6353edde061c73a4",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178df10426e6353edde061c73a4",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-19"
+  },
   "05o2ENqv0CV8aD6BWKEaBD": {
     "name": "Drayton Farley",
     "genres": [
@@ -1118,6 +1144,31 @@
     ],
     "last_updated": "2026-05-28"
   },
+  "0OcclcP5o8VKH2TRqSY2A7": {
+    "name": "Howard Shore",
+    "genres": [
+      "soundtrack",
+      "score"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb845fb635fad84bdcda4bf51f",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174845fb635fad84bdcda4bf51f",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178845fb635fad84bdcda4bf51f",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-17"
+  },
   "0RYyGExpy57GLGa1GtFoVo": {
     "name": "Nino Rota",
     "genres": [],
@@ -1168,6 +1219,32 @@
       }
     ],
     "last_updated": "2026-03-18"
+  },
+  "0SlNRZ8zBLAgyB1lsoYxAa": {
+    "name": "Gewandhausorchester",
+    "genres": [
+      "classical",
+      "concerto",
+      "orchestral"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb2621532f53c862da5e7d50ba",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051742621532f53c862da5e7d50ba",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1782621532f53c862da5e7d50ba",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-15"
   },
   "0TEaL7Y50jr7N3mjxqFGBK": {
     "name": "annie omalley",
@@ -1905,6 +1982,28 @@
     ],
     "last_updated": "2026-04-21"
   },
+  "0huGjMyP507tBCARyzSkrv": {
+    "name": "Cordae",
+    "genres": [],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb0d2d5c9f2eecc77e43275715",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051740d2d5c9f2eecc77e43275715",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1780d2d5c9f2eecc77e43275715",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-20"
+  },
   "0jCfyvVAM43XDoID5AH1Rd": {
     "name": "Strawberry Farm",
     "genres": [],
@@ -2402,6 +2501,40 @@
     ],
     "last_updated": "2026-06-12"
   },
+  "0qqGnmHBX2yVvCITRAvuRD": {
+    "name": "The Stanley Brothers",
+    "genres": [
+      "bluegrass",
+      "christian bluegrass",
+      "country christian",
+      "traditional country",
+      "southern gospel",
+      "newgrass"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/915f0df6337f9d65b58cf00f44af14d140a526fc",
+        "height": 1414,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/523ed7f9cd3f497694d11c655def430edb7029d1",
+        "height": 905,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/2c896b5cf455e66deb4417dd842200c6a3e3eeb3",
+        "height": 283,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/abebea48bf4451cb5cc6ea23b30ba112fd7b428e",
+        "height": 91,
+        "width": 64
+      }
+    ],
+    "last_updated": "2026-12-19"
+  },
   "0rfAzeDV3F6jn9Hd0r6CrQ": {
     "name": "Remy Sher",
     "genres": [],
@@ -2701,6 +2834,36 @@
       }
     ],
     "last_updated": "2026-11-12"
+  },
+  "11T8SOX82xraocZzUXzkvM": {
+    "name": "Hector Berlioz",
+    "genres": [
+      "classical",
+      "orchestral"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ce6a6553ca7cbb5df088af82745a7fe63c06f511",
+        "height": 1000,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/412fa089dc7c1b0a9a49d0bbac2f219203b5701d",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/5643c5b349807254ba38e03c86f1daa950008692",
+        "height": 200,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/dbc9e386aa8d0b455d4058d8c98e86303c33c050",
+        "height": 64,
+        "width": 64
+      }
+    ],
+    "last_updated": "2026-12-15"
   },
   "11zHPjHnZN0ACA50rSnTcy": {
     "name": "Nada Surf",
@@ -3211,6 +3374,28 @@
     ],
     "last_updated": "2026-03-18"
   },
+  "1CsZ0ihKPWBDUERlQt8ekr": {
+    "name": "Richard Houghten",
+    "genres": [],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb5b6c79c6a75fabd108ed907b",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051745b6c79c6a75fabd108ed907b",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1785b6c79c6a75fabd108ed907b",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-19"
+  },
   "1FClsNYBUoNFtGgzeG74dW": {
     "name": "Hank Williams",
     "genres": [
@@ -3595,6 +3780,39 @@
     ],
     "last_updated": "2026-11-21"
   },
+  "1QL7yTHrdahRMpvNtn6rI2": {
+    "name": "George Frideric Handel",
+    "genres": [
+      "baroque",
+      "classical",
+      "choral",
+      "opera",
+      "early music"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/6391390229a5fb88e8e0d71e3e942b427d12d9a8",
+        "height": 1209,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/80e4fa2aac467af1b0a13201b585ae0ca27367dc",
+        "height": 774,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/28e3224e9ba32cc880794fc6192b1836b1bcb09a",
+        "height": 242,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/ce62fd096aa0cc8cd91b12814adde9fb98463c1a",
+        "height": 77,
+        "width": 64
+      }
+    ],
+    "last_updated": "2026-12-15"
+  },
   "1QVfnmiJuStWWhpLM0mt7F": {
     "name": "Beach for Tiger",
     "genres": [
@@ -3813,6 +4031,33 @@
       }
     ],
     "last_updated": "2026-06-11"
+  },
+  "1U5zgr455OGyIkLNXvDdrf": {
+    "name": "Traditional",
+    "genres": [
+      "devotional",
+      "bhajan",
+      "early music",
+      "marathi pop"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb32f3182f3e8339aa0eba4fb3",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000517432f3182f3e8339aa0eba4fb3",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f17832f3182f3e8339aa0eba4fb3",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-15"
   },
   "1Um2jYfcrBnrDlqvW2KGw8": {
     "name": "Mike D",
@@ -4609,6 +4854,28 @@
       }
     ],
     "last_updated": "2026-08-08"
+  },
+  "1kG5WKLiiKHwMBkzqiFybL": {
+    "name": "biff!pow!bang!",
+    "genres": [],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebf08811c92b035ef160031763",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174f08811c92b035ef160031763",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178f08811c92b035ef160031763",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-19"
   },
   "1kkpNi8Ii5MhBMxmUhN5g9": {
     "name": "The Electric Prunes",
@@ -5735,6 +6002,36 @@
     ],
     "last_updated": "2026-04-25"
   },
+  "2EWc9JObJEzv9ob1hRXU6M": {
+    "name": "Mike Cooley",
+    "genres": [
+      "alt country",
+      "americana"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6772690000c46c83893044b1ece088b26a7ed5",
+        "height": 1000,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6772690000dd2283893044b1ece088b26a7ed5",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6772690000bac383893044b1ece088b26a7ed5",
+        "height": 200,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67726900008f7483893044b1ece088b26a7ed5",
+        "height": 64,
+        "width": 64
+      }
+    ],
+    "last_updated": "2026-12-15"
+  },
   "2ErsJAz6qJ5cqjoVAvfvaC": {
     "name": "Charles Wesley Godwin",
     "genres": [
@@ -5960,6 +6257,28 @@
     ],
     "last_updated": "2026-11-18"
   },
+  "2KF47WT2Ju9B5tFlNU7Uz7": {
+    "name": "Kloyd",
+    "genres": [],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb7e6853d0b63813b6778b5d02",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051747e6853d0b63813b6778b5d02",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1787e6853d0b63813b6778b5d02",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-19"
+  },
   "2Kx7MNY7cI1ENniW7vT30N": {
     "name": "Norah Jones",
     "genres": [
@@ -6139,6 +6458,37 @@
       }
     ],
     "last_updated": "2026-09-05"
+  },
+  "2QbOmHGXuu6YicESTiz3ck": {
+    "name": "The Fairfield Four",
+    "genres": [
+      "traditional gospel",
+      "southern gospel",
+      "bluegrass"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/7c86bcba8752d34b925ee2eff400e16cc860c311",
+        "height": 611,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/bb135f360694cee1c5a5a55831285f1fbf1fcfc0",
+        "height": 391,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/1ee2cfaec1099edc21821eaedcc521524730864f",
+        "height": 122,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/70901babf46a785f65ace9e875849931cf8cabd2",
+        "height": 39,
+        "width": 64
+      }
+    ],
+    "last_updated": "2026-12-19"
   },
   "2QsynagSdAqZj3U9HgDzjD": {
     "name": "Bob Marley \u0026 The Wailers",
@@ -6896,6 +7246,38 @@
     ],
     "last_updated": "2026-08-23"
   },
+  "2fg5h5pzleqI4RjFopWroj": {
+    "name": "Georg Philipp Telemann",
+    "genres": [
+      "baroque",
+      "concerto",
+      "classical",
+      "chamber music"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/1bfb64dffe1596f4efda1384007d15338e255446",
+        "height": 1174,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/ce74f8a9c9d6a6dd5aa59b5b54a618a6c58df6f1",
+        "height": 752,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/bfd350130bcdad90819611e8956c9e741a70ae3b",
+        "height": 235,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/4f774f556ec2c3ba1a492bd34f95b0b75ed47a73",
+        "height": 75,
+        "width": 64
+      }
+    ],
+    "last_updated": "2026-12-15"
+  },
   "2gClsBep1tt1rv1CN210SO": {
     "name": "Gabriel Fauré",
     "genres": [
@@ -7086,6 +7468,30 @@
       }
     ],
     "last_updated": "2026-06-11"
+  },
+  "2jYMYP2SVifgmzNRQJx3SJ": {
+    "name": "Modeselektor",
+    "genres": [
+      "idm"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebefa7241f9675cf3ea768830c",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174efa7241f9675cf3ea768830c",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178efa7241f9675cf3ea768830c",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-19"
   },
   "2jiQ4lRvpc4ZTtUFMB3dGF": {
     "name": "Billy Taylor",
@@ -8874,6 +9280,31 @@
     ],
     "last_updated": "2026-11-18"
   },
+  "3Lg3FGwBxOGuefqekQzRUf": {
+    "name": "Jason Isbell and the 400 Unit",
+    "genres": [
+      "alt country",
+      "americana"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebbd5ffed84abc55085599e2b3",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174bd5ffed84abc55085599e2b3",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178bd5ffed84abc55085599e2b3",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-15"
+  },
   "3Mcii5XWf6E0lrY3Uky4cA": {
     "name": "Ice Cube",
     "genres": [
@@ -9678,6 +10109,33 @@
       }
     ],
     "last_updated": "2026-04-05"
+  },
+  "3azQ4yZ4Dt6hPbyNeOOMLN": {
+    "name": "Chris Thomas King",
+    "genres": [
+      "blues",
+      "modern blues",
+      "country blues",
+      "bluegrass"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb6ca116159230f66f21993ba3",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051746ca116159230f66f21993ba3",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1786ca116159230f66f21993ba3",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-19"
   },
   "3bLSAQPeix7Xm2e5Gtn48R": {
     "name": "The Steeldrivers",
@@ -11031,6 +11489,36 @@
     ],
     "last_updated": "2026-10-10"
   },
+  "436sYg6CZhNefQJogaXeK0": {
+    "name": "Camille Saint-Saëns",
+    "genres": [
+      "classical",
+      "concerto"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/f565d81f8dcfdec438207f6d8b34689f3489232a",
+        "height": 1000,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/8be8940092279bc9d3bd3aef715b830ff4324585",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/8f678a5306adb0c8d446a20b1bf524ea21220e8a",
+        "height": 200,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/be213cf31a1adbdacc67df8b455cbe46e5513bdb",
+        "height": 64,
+        "width": 64
+      }
+    ],
+    "last_updated": "2026-12-15"
+  },
   "43O3c6wewpzPKwVaGEEtBM": {
     "name": "My Morning Jacket",
     "genres": [
@@ -11556,6 +12044,37 @@
       }
     ],
     "last_updated": "2026-09-14"
+  },
+  "4KXA4ubR6aX1CzacM8zmtr": {
+    "name": "Samuel Scheidt",
+    "genres": [
+      "baroque",
+      "early music",
+      "renaissance"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/1879715c8ba64771546ad22d29f0b45938b68c49",
+        "height": 1000,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/274feda091e69ee691690c69cd3dd44605e0c29c",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/910ed0bf78aa3719dbd57bc841927eb7a3259f92",
+        "height": 200,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/592f162fa8d54a735c377ab9c7c449870e68ee03",
+        "height": 64,
+        "width": 64
+      }
+    ],
+    "last_updated": "2026-12-15"
   },
   "4L9xEztn5PKQIO5WnI5W3u": {
     "name": "Art Farmer",
@@ -12510,6 +13029,40 @@
     ],
     "last_updated": "2026-03-26"
   },
+  "4fMhmL6pvw61o0C1z8Bdib": {
+    "name": "Ralph Stanley",
+    "genres": [
+      "bluegrass",
+      "christian bluegrass",
+      "country christian",
+      "southern gospel",
+      "newgrass",
+      "southern gothic"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/5941463ad492060324e068001a878ddab72fbfef",
+        "height": 1104,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/623011d7abe8e1c4f3a114762f0aad45951c25fb",
+        "height": 706,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/bba52f0fff4a957ec0f087e0f904dec45ef6f54e",
+        "height": 221,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/6faa3d57c9dc14874ba2464884f6f9907a76420e",
+        "height": 71,
+        "width": 64
+      }
+    ],
+    "last_updated": "2026-12-19"
+  },
   "4gQ8biCMcMrOuBdJx639Q0": {
     "name": "Ray Wylie Hubbard",
     "genres": [
@@ -13104,6 +13657,35 @@
       }
     ],
     "last_updated": "2026-07-10"
+  },
+  "52BKc9OtCbQstAAPTIvLGH": {
+    "name": "James McMurtry",
+    "genres": [
+      "alt country",
+      "americana",
+      "outlaw country",
+      "red dirt",
+      "texas country",
+      "roots rock"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebcdb24f2ab31c0739c346dacf",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174cdb24f2ab31c0739c346dacf",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178cdb24f2ab31c0739c346dacf",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-15"
   },
   "536pTabXNhaK7O7VfjOk7P": {
     "name": "Charlie Brown",
@@ -14440,6 +15022,59 @@
     ],
     "last_updated": "2026-04-24"
   },
+  "5ehQsvqbiNAVZADhzHy5JO": {
+    "name": "Harry McClintock",
+    "genres": [
+      "bluegrass",
+      "traditional folk"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab67616d0000b2733b21a8bdca36c2e6a9f89c80",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616d00001e023b21a8bdca36c2e6a9f89c80",
+        "height": 300,
+        "width": 300
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616d000048513b21a8bdca36c2e6a9f89c80",
+        "height": 64,
+        "width": 64
+      }
+    ],
+    "last_updated": "2026-12-19"
+  },
+  "5fu3Po5z59bTfUgbcaE0ay": {
+    "name": "The Cox Family",
+    "genres": [
+      "christian bluegrass",
+      "bluegrass",
+      "country christian",
+      "southern gospel",
+      "hymns"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebe065d9566be226859d66505c",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174e065d9566be226859d66505c",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178e065d9566be226859d66505c",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-19"
+  },
   "5hW4L92KnC6dX9t7tYM4Ve": {
     "name": "Joni Mitchell",
     "genres": [
@@ -14640,6 +15275,37 @@
       }
     ],
     "last_updated": "2026-12-06"
+  },
+  "5kA86jQnoaPaM57DUsQOWG": {
+    "name": "Norman Blake",
+    "genres": [
+      "bluegrass",
+      "newgrass",
+      "americana"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/494e91e7f1e8c24a4acf3fa10d507822ae714517",
+        "height": 667,
+        "width": 1000
+      },
+      {
+        "url": "https://i.scdn.co/image/c9634a45f89d5fc1c4091a8c969a8ed2eb62c235",
+        "height": 427,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/46a53aabe23357140901d5f34fcbfc9829a52e70",
+        "height": 133,
+        "width": 200
+      },
+      {
+        "url": "https://i.scdn.co/image/2d185cb8d4fe705eeb4b8eeda05f037e27974f54",
+        "height": 43,
+        "width": 64
+      }
+    ],
+    "last_updated": "2026-12-19"
   },
   "5kuJibJcwOC53s3OkoGMRA": {
     "name": "The Revivalists",
@@ -15176,6 +15842,11 @@
     ],
     "last_updated": "2026-04-29"
   },
+  "5yQZdiQYT2YeWeK8Ja8bPa": {
+    "name": "Dresdner Kreuzchor, Martin Flämig \u0026 Dresdner Philharmonie",
+    "genres": [],
+    "last_updated": "2026-12-15"
+  },
   "5yXAFDZNUNyO92l5WTImkO": {
     "name": "Billy Bragg",
     "genres": [
@@ -15683,6 +16354,32 @@
     ],
     "last_updated": "2026-08-03"
   },
+  "683lE3PgdanngWCkm4za5n": {
+    "name": "The Peasall Sisters",
+    "genres": [
+      "bluegrass",
+      "christian bluegrass",
+      "country christian"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab67616d0000b2734d488c68b02815257a37eb20",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616d00001e024d488c68b02815257a37eb20",
+        "height": 300,
+        "width": 300
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616d000048514d488c68b02815257a37eb20",
+        "height": 64,
+        "width": 64
+      }
+    ],
+    "last_updated": "2026-12-19"
+  },
   "68YD0oUAF8k1NqEFAIx60M": {
     "name": "Thandii",
     "genres": [
@@ -16009,6 +16706,28 @@
       }
     ],
     "last_updated": "2026-03-18"
+  },
+  "6DVipHzYsPlIoA0DW8Gmns": {
+    "name": "Royce Da 5'9\"",
+    "genres": [],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5eb1111efbdf1cd6abd9f6fc5f0",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab676161000051741111efbdf1cd6abd9f6fc5f0",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f1781111efbdf1cd6abd9f6fc5f0",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-20"
   },
   "6EDLWCpiBEWX51V16atdRN": {
     "name": "Hampton Hawes Trio",
@@ -17000,6 +17719,28 @@
     ],
     "last_updated": "2026-07-08"
   },
+  "6aiFCgyKNwF9Rv5TOxnE8E": {
+    "name": "IDK",
+    "genres": [],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebb65c48d21096f752f217f2e9",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174b65c48d21096f752f217f2e9",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178b65c48d21096f752f217f2e9",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-20"
+  },
   "6clbbhnIqpHnqxwtOWcilg": {
     "name": "Little River Band",
     "genres": [
@@ -17676,6 +18417,30 @@
     ],
     "last_updated": "2026-08-14"
   },
+  "6qxpnaukVayrQn6ViNvu9I": {
+    "name": "BigXthaPlug",
+    "genres": [
+      "southern hip hop"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebcaecec918fd007e143100ed0",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174caecec918fd007e143100ed0",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178caecec918fd007e143100ed0",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-20"
+  },
   "6r8q8GAOrshD9tuwY2rWwL": {
     "name": "Jaco Jaco",
     "genres": [
@@ -18350,6 +19115,31 @@
       }
     ],
     "last_updated": "2026-08-03"
+  },
+  "76HODsD07qiiAFoxCaMVIz": {
+    "name": "Thomanerchor Leipzig",
+    "genres": [
+      "christmas",
+      "choral"
+    ],
+    "images": [
+      {
+        "url": "https://i.scdn.co/image/ab6761610000e5ebeb6ae1dfcbfd9237ad43859a",
+        "height": 640,
+        "width": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616100005174eb6ae1dfcbfd9237ad43859a",
+        "height": 320,
+        "width": 320
+      },
+      {
+        "url": "https://i.scdn.co/image/ab6761610000f178eb6ae1dfcbfd9237ad43859a",
+        "height": 160,
+        "width": 160
+      }
+    ],
+    "last_updated": "2026-12-15"
   },
   "776Uo845nYHJpNaStv1Ds4": {
     "name": "Jimi Hendrix",
