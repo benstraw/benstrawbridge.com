@@ -65,7 +65,8 @@ not templates — several are decided by fallback chains.
   BreadcrumbList for pages that hide the visible trail (`showBreadCrumbs =
   false`, which drops the theme's) but set `schemaBreadcrumbs = true`: the
   playlists and Shazam pages, whose compact header has a "← Listening" link
-  instead. Validate with Google's Rich
+  instead. `breadcrumbHome = false` drops Home from the visible trail only,
+  because the logo links home; every BreadcrumbList still starts with Home. Validate with Google's Rich
   Results test after changing it.
 - **`/llms.txt`** is a home output format (`LLMSTxt`). Keep it in
   `[outputs] home` — outputs aren't inherited from the theme.

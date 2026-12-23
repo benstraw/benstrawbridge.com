@@ -1,13 +1,16 @@
 {{- define "main" -}}
-  {{- /* Home » Listening (» Genres): see partials/utils/genre-crumbs.html.
-         Same markup and spot as the theme's trail (baseof.html). */ -}}
+  {{- /* Listening (» Genres): see partials/utils/genre-crumbs.html. Same markup,
+         spot and breadcrumbHome handling as the theme's partials/breadcrumb.html. */ -}}
+  {{- $showHome := .Param "breadcrumbHome" | default true }}
   <div class="mx-auto max-w-screen-lg px-3 md:px-8 lg:px-12">
     <nav aria-label="breadcrumb" class="flex items-center justify-between pt-3">
       <ol class="flex space-x-2 ml-2">
+        {{- if $showHome }}
         <li><a href="{{ site.Home.RelPermalink }}" class="text-md">Home</a></li>
-        {{- range partial "utils/genre-crumbs.html" . }}
+        {{- end }}
+        {{- range $i, $_ := partial "utils/genre-crumbs.html" . }}
         <li>
-          <i class="text-base fa-solid fa-angles-right" aria-hidden="true"></i>
+          {{ if or $showHome $i }}<i class="text-base fa-solid fa-angles-right" aria-hidden="true"></i>{{ end }}
           <a href="{{ .page.RelPermalink }}" class="text-md">{{ .name }}</a>
         </li>
         {{- end }}

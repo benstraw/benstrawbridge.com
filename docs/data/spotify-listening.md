@@ -132,8 +132,9 @@ As of 2026-10-04: 940 artists, 7,354 total plays, weekly shards 2026-W07 →
 - Breadcrumbs on genre pages: Hugo puts a taxonomy under home whatever its
   URL, so the theme's trail is off there (`showBreadCrumbs = false` in
   `content/musical-genres/_index.md`), and `layouts/musical-genres/list.html`
-  and `head/schema-extra.html` draw Home » Listening » Genres from
-  `partials/utils/genre-crumbs.html`.
+  and `head/schema-extra.html` draw the trail from
+  `partials/utils/genre-crumbs.html`: Listening » Genres on the page, Home »
+  Listening » Genres in the JSON-LD.
 - Tagline: everything under `/listening/` (genres included) shows
   `logo_tagline = "MUSIC BRAIN"` under the wordmark, in the header and on OG
   cards (decided 2026-11-29). It's set in both section `_index.md` files and

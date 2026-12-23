@@ -65,6 +65,7 @@ copyright = '<i class="fa-regular fa-copyright"></i>  2026 benstrawbridge.com'
   showDarkToggle = true
   showShareButtons = true
   showSummaryMeta = false
+  breadcrumbHome = false # the logo links home; the BreadcrumbList JSON-LD keeps Home
   og_image_default = '/images/og/og_image_default.jpg'
   # Generated cards (assets/images/og/generated/, reviewable at /og-tests/)
   # are selected in page OG/Twitter/schema metadata. Approved 2026-09-25.
