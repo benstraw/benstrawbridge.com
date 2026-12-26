@@ -15,11 +15,11 @@ tags = [
 
 ![Spotify Wrapped story card reading "Your listening place: A street market after dark", over a dim market alley hung with woven baskets and lanterns. Below: "Because you listened to wanderlust sounds and unexpected rhythms. Stay curious."](spotify-listening-place.jpg)
 
-## Why a market
+## The wanderlust
 
-A market is a lot of stalls that have nothing to do with each other, and that's my year. My most-played artists in 2026 were Stephen Wilson Jr., Beastie Boys, Eminem, Sublime, Billy Strings and the Grateful Dead, with Johann Sebastian Bach right behind them. Further down: Talking Heads, John Prine, Butthole Surfers, Wu-Tang Clan, Gillian Welch, Steely Dan.
+My most-played artists in 2026 were Stephen Wilson Jr., Beastie Boys, Eminem, Sublime, Billy Strings and the Grateful Dead, with Johann Sebastian Bach right behind them. Further down: Talking Heads, John Prine, Butthole Surfers, Wu-Tang Clan, Gillian Welch, Steely Dan.
 
-By genre it's old school and East Coast hip hop on top, then Americana, jazz, alt country, jam band, red dirt, bluegrass and hard bop. That's the wanderlust.
+By genre it's old school and East Coast hip hop on top, then Americana, jazz, alt country, jam band, red dirt, bluegrass and hard bop.
 
 ## The unexpected rhythms
 
